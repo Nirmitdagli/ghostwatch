@@ -1,6 +1,10 @@
 # ghostwatch
 
-**Live report:** https://nirmitdagli.github.io/ghostwatch/ (rebuilt every morning)
+**Reads 12 companies' public job boards every day and flags dead postings, with the evidence for each.**
+On the 2026-12-07 scan: 2,413 open postings, 24 open two years or more, Glean's oldest open for 1,704 days.
+Built by Nirmit Dagli with an AI coding assistant, and recalibrated each round against live data.
+
+**Live report:** https://nirmitdagli.github.io/ghostwatch/ (rebuilt every morning, so its numbers move day to day)
 
 ![ghostwatch report: findings, companies and flagged postings](docs/screenshot.png)
 
@@ -23,20 +27,21 @@ It has two jobs:
    carries, how long its postings usually stay up, and whether it lists pay where the law requires it.
 2. **Match audit.** Takes a list of job-search matches (for example from a job search engine) and
    checks each one against the company's own board: is it still open, is the posted date right, is
-   the apply link legitimate?
+   the apply link legitimate? *Status: built and unit-tested, not yet run on a real set of matches.*
 
 Standard library only (Python 3.9+). No ML model: the rules are in `ghostwatch/signals.py`.
 
 ## What it found (scan of 2026-12-07)
 
-12 companies, 2,415 open postings:
+12 companies, 2,413 open postings. Every count here and on the live page is a count of postings: a role
+listed in two cities is two postings.
 
 | Verdict | Count | What it means |
 |---|---|---|
 | Likely ghost | 2 | OpenAI postings that describe themselves as a talent pool, not a vacancy |
 | Evergreen | 24 | Open two years or more; 9 of them three-plus. Glean has 4 engineering roles all published on 2022-04-08, open 1,704 days, 17x Glean's typical posting |
 | Going stale | 89 | Several times older than both the company's and the team's typical posting |
-| OK | 2,300 | |
+| OK | 2,298 | |
 
 Pay transparency, for postings in places with a pay-range law (CA, NY, CO, WA, IL and others): most
 companies list a range on every one. ClickHouse lists one on 68%: 6 of its 19 such postings have
@@ -84,7 +89,7 @@ Verdicts, in this order:
 
 Age has no flat cap: 741 days and 1,704 days score differently. Measuring against the team as
 well as the company means a slow-hiring team (research, leadership) isn't flagged for being slow.
-On the 2026-12-07 scan of 2,415 postings that cut "going stale" from 190 to 89.
+On the 2026-12-07 data that cut "going stale" from 190 to 89.
 
 ## Match audit checks
 
@@ -102,10 +107,11 @@ only trusts a "live" hit. Put the real token in an optional `board` CSV column t
 
 Anything else is reported as "not checked" with the reason, never as a problem.
 
-## How we got here
+## How it got here
 
-ghostwatch was built in short loops: change the engine, run it on live data, read the output, find
-what is wrong, fix it. Each round, real boards showed a problem that the synthetic demo data hid.
+I built ghostwatch with an AI coding assistant (Claude) in short loops: change the engine, run it on
+live data, read the output, find what is wrong, fix it. I set the direction and reviewed each round;
+the assistant wrote most of the code. Each round, real boards showed a problem that the synthetic demo data hid.
 
 **v0.2: the starting point.** It had a working collector and scorer, but a review found real gaps.
 The audit couldn't read EU Greenhouse links, Greenhouse embeds or company-hosted `?gh_jid=` links.
@@ -134,9 +140,9 @@ A list where everything scores the same says nothing. So:
   Reasons now read "9.4x ClickHouse's median; the oldest of its 212 postings".
 - **Bumped this week**: an old posting edited in the last 7 days. This only counts on boards that
   edit selectively; MongoDB, Sony and Schrödinger touch every posting weekly, so there it means nothing.
-- **Pay transparency** as its own check. This caught a bug in our own collector: Ashby keeps pay in a
-  field we weren't requesting (`includeCompensation=false`), which made every Ashby company look like
-  it hid pay. We also added Greenhouse `pay_input_ranges`, and taught the text matcher the formats
+- **Pay transparency** as its own check. This caught a bug in my own collector: Ashby keeps pay in a
+  field the collector wasn't requesting (`includeCompensation=false`), which made every Ashby company look like
+  it hid pay. I also added Greenhouse `pay_input_ranges`, and taught the text matcher the formats
   live postings actually use ("$41/hr to $63/hr", "$200-230K", "USD 120k-150k").
 
 **"Why is everything stale?"** Verified against the data: 210 of 214 stale flags were age only,
@@ -155,7 +161,7 @@ And since "going stale" was still mostly age, two pieces of evidence were added:
   623 days).
 
 Going stale fell from 190 to 89. Likely ghost fell from 4 to 2: two old postings edited this week
-no longer cross 50 on age plus the edit alone. We think that's right, since a quiet edit is
+no longer cross 50 on age plus the edit alone. I think that's right, since a quiet edit is
 suspicious but not proof.
 
 **The design.** The report moved from generic cards to an instrument-style page. A sentence at the top
@@ -163,14 +169,14 @@ carries the day's numbers, findings are written from that morning's data, and ea
 segmented score meter with the stale and ghost lines marked. A second bar compares its age with the
 company's typical posting. Every number links back to its evidence.
 
-### What we learned
+### What I learned
 
 - Synthetic data tells you the code runs. Only live data tells you whether the rules are right; every
   major fix came from reading real output.
 - If most flags share one score, the score is broken, even when each flag is technically true.
 - Age is the weakest signal and the easiest one to over-trust. It needs context (company, team) and
   a ceiling, and it should never decide "ghost" alone.
-- Check your own collector before blaming the companies: the "Ashby hides pay" finding was our bug.
+- Check your own collector before blaming the companies: the "Ashby hides pay" finding was my bug.
 
 ## Known limits
 
@@ -187,9 +193,10 @@ company's typical posting. Every number links back to its evidence.
 
 ## Next
 
+- Run the match audit on a real set of job-search matches and publish the result.
 - Let the history build: reposts and fake "updated" dates need a week or more of snapshots.
 - Hand-label a sample of flagged and unflagged postings and publish precision and recall from real data.
 - Add Workday and iCIMS, where many large companies post.
 - Add more boards.
 
-Built with AI assistance; design, labels and evaluation by Nirmit Dagli.
+Design and review by Nirmit Dagli; code written with an AI coding assistant (Claude).

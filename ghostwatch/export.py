@@ -49,14 +49,13 @@ def board_rows(scored_by_board):
 
 
 def flagged_rows(scored_by_board, today, min_score=STALE):
-    rows, seen = [], set()
+    """One row per flagged posting. Same-title postings are kept as separate rows, so every count on
+    the page (headline, filters, cards) counts the same thing."""
+    rows = []
     items = [(s["score"], key, jid, s) for key, scored in scored_by_board.items()
              for jid, s in scored.items() if s["score"] >= min_score or s.get("label") == "evergreen"]
     for score, (source, board), jid, s in sorted(items, key=lambda x: (-x[0], x[1], x[3]["job"]["title"])):
         j = s["job"]
-        if (board, j["title"]) in seen:
-            continue  # multi-location copies are shown once
-        seen.add((board, j["title"]))
         pay = s.get("pay") or {}
         rows.append({"id": "%s:%s:%s" % (source, board, jid), "score": score,
                      "verdict": s.get("label") or ("likely ghost" if score >= LIKELY_GHOST else "stale, verify"),

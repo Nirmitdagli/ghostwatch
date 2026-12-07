@@ -296,9 +296,12 @@ def _findings(scored_by_board, boards, names):
     if bumped:
         (_, b), s = bumped[0]
         cos = sorted({_display(k[1], names) for k, _ in bumped})
+        nf = sum(1 for _, x in bumped if x.get("label") != "ok")
+        flagged_note = "" if nf == len(bumped) else " (%d of them flagged; the rest are too young for the company)" % nf
         out.append(("Kept alive", "--s-bumped",
-                    "<b>%d</b> postings open 120+ days were edited this week. Longest: %s's &ldquo;%s&rdquo;, open "
-                    "<b>%s</b> days." % (len(bumped), _e(_display(b, names)), _e(s["job"]["title"]), _fmt(s["days_open"])),
+                    "<b>%d</b> postings open 120+ days were edited this week%s. Longest: %s's &ldquo;%s&rdquo;, open "
+                    "<b>%s</b> days." % (len(bumped), flagged_note, _e(_display(b, names)), _e(s["job"]["title"]),
+                                         _fmt(s["days_open"])),
                     "At %s, boards that edit only a few postings a week." % _e(", ".join(cos))))
 
     ever = [(k, s) for k, s in allj if s.get("label") == "evergreen"]
