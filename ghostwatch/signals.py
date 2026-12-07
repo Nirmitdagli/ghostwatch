@@ -94,9 +94,15 @@ def same_location(a, b):
     return na <= nb or nb <= na  # one is a more specific spelling of the other
 
 
+_PAY_NUM = r"\d{1,3}(?:[,.]\d{3})*(?:\.\d+)?\s?[kKmM]?"
+_PAY_CUR = r"(?:[$£€]|USD\s?|US\$)"
+# a currency amount, a dash or "to", then a second amount: "$150,000 - $200,000", "$200-230K",
+# "$65 to $85/hour", "USD 120k-150k". A lone amount ("$500 home office stipend") does not count.
+_PAY_UNIT = r"(?:\s?(?:/\s?(?:hr|hour|yr|year)|per hour|an? hour|hourly))?"
 _PAY_IN_TEXT = re.compile(
-    r"(?:[$£€]\s?\d{2,3}(?:[,.]\d{3})+|[$£€]\s?\d{2,3}(?:\.\d)?\s?[kK])\s*(?:-|–|—|to)\s*"
-    r"(?:[$£€]\s?)?\d{2,3}(?:[,.]\d{3})*(?:\.\d)?\s?[kK]?", re.I)
+    _PAY_CUR + r"\s?" + _PAY_NUM + _PAY_UNIT + r"\s*(?:-|–|—|to)\s*" + _PAY_CUR + r"?\s?" + _PAY_NUM
+    # a single hourly rate ("$41 an hour", "$41/hr") also discloses pay
+    + r"|" + _PAY_CUR + r"\s?\d{1,3}(?:\.\d+)?\s?(?:/\s?(?:hr|hour)|per hour|an? hour)", re.I)
 # US places with a pay-transparency law for job postings (CA, NY, CO, WA, IL, MD, MA, HI, MN, VT, NJ, DC)
 _PAY_LAW = re.compile(
     r"\b(california|san francisco|los angeles|bay area|palo alto|mountain view|sunnyvale|san mateo|san jose|"
@@ -105,6 +111,21 @@ _PAY_LAW = re.compile(
     r"minnesota|minneapolis|vermont|new jersey|jersey city)\b|,\s*(ca|ny|co|wa|il|md|ma|hi|mn|vt|nj|dc)\b", re.I)
 
 AGE_CAP = 45         # age alone never reaches LIKELY_GHOST
+EVERGREEN_DAYS = 730  # open two years or more: a pipeline posting that never closes, whatever the score
+
+VERDICTS = ("likely ghost", "evergreen", "stale, verify", "ok")
+
+
+def verdict(points, days_open):
+    """Ghost needs evidence beyond age (talent pool, reposts, bumps). Evergreen is age past two years.
+    Stale is old for the company. Order matters: evidence of a ghost wins over age."""
+    if points >= LIKELY_GHOST:
+        return "likely ghost"
+    if days_open >= EVERGREEN_DAYS:
+        return "evergreen"
+    if points >= STALE:
+        return "stale, verify"
+    return "ok"
 BUMP_POINTS = 15
 BUMP_MIN_DAYS = 120
 SELECTIVE_UPDATES = 0.5  # boards touching fewer than half their postings in a week update selectively
@@ -238,7 +259,7 @@ def score_board(history, today=None, company=None):
                           "detail": "the same posting is listed in %d locations" % n_loc})
 
         pts = sum(c["points"] for c in comps)
-        label = "likely ghost or evergreen" if pts >= LIKELY_GHOST else ("stale, verify" if pts >= STALE else "ok")
+        label = verdict(pts, days)
         out[jid] = {"job": j, "score": pts, "label": label, "components": comps,
                     "reasons": ["%s +%d" % (c["detail"], c["points"]) for c in comps],
                     "reposts": len(reposts), "days_open": days, "age_pctile": pct, "age_ratio": ratio,
@@ -247,9 +268,9 @@ def score_board(history, today=None, company=None):
 
 
 def company_rate(scored):
-    """Share of a board's current jobs that look like ghosts / stale."""
+    """Share of a board's current jobs by verdict."""
     n = len(scored) or 1
-    ghost = sum(1 for s in scored.values() if s["score"] >= LIKELY_GHOST)
-    stale = sum(1 for s in scored.values() if STALE <= s["score"] < LIKELY_GHOST)
-    return {"jobs": len(scored), "ghost": ghost, "stale": stale,
-            "ghost_pct": round(100.0 * ghost / n, 1), "stale_pct": round(100.0 * stale / n, 1)}
+    c = {v: sum(1 for s in scored.values() if s["label"] == v) for v in VERDICTS}
+    return {"jobs": len(scored), "ghost": c["likely ghost"], "evergreen": c["evergreen"], "stale": c["stale, verify"],
+            "ghost_pct": round(100.0 * c["likely ghost"] / n, 1), "evergreen_pct": round(100.0 * c["evergreen"] / n, 1),
+            "stale_pct": round(100.0 * c["stale, verify"] / n, 1)}

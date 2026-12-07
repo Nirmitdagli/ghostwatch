@@ -76,4 +76,4 @@ Anything else is reported as "not checked" with the reason, never as a problem.
 - The demo's precision/recall uses synthetic data with labels written for it. It checks the code
   runs; it is not an accuracy claim. Use `eval --labels` on postings you labeled yourself.
 
-Built with AI assistance design, labels and evaluation by Nirmit Dagli.
+Built with AI assistance; design, labels and evaluation by Nirmit Dagli.

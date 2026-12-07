@@ -148,6 +148,15 @@ class TestSignals(unittest.TestCase):
         blk = signals.score_board([("2026-12-07", {j["id"]: j for j in [old_bumped] + bulk})])
         self.assertNotIn("bumped", [c["key"] for c in blk["a"]["components"]])
 
+    def test_verdicts(self):
+        V = signals.verdict
+        self.assertEqual(V(55, 40), "likely ghost")
+        self.assertEqual(V(55, 900), "likely ghost")   # evidence of a ghost wins over age
+        self.assertEqual(V(45, 800), "evergreen")
+        self.assertEqual(V(10, 800), "evergreen")      # two years open is evergreen whatever the score
+        self.assertEqual(V(35, 400), "stale, verify")
+        self.assertEqual(V(10, 100), "ok")
+
     def test_pay_status(self):
         P = signals.pay_status
         self.assertEqual(P({"location": "San Francisco, CA", "text": "Pay: $180,000 - $220,000", "pay_summary": ""}),
@@ -156,6 +165,13 @@ class TestSignals(unittest.TestCase):
                          {"required": True, "disclosed": False})
         self.assertEqual(P({"location": "London, UK", "text": "x", "pay_summary": ""})["required"], False)
         self.assertEqual(P({"location": "New York", "text": "x", "pay_summary": "$200K - $250K"})["disclosed"], True)
+        # formats seen on live boards
+        for t in ["base salary range is: $200-230K + equity", "range is $65-$85/ hour", "$65 to $85/ hour",
+                  "USD 120k-150k", "$147K - $238K", "$142,200 - $216,500",
+                  "hourly rate for this role is $41/hr to $63/hr", "hourly rate for this role is $41 a hour"]:
+            self.assertTrue(P({"location": "NYC", "text": t, "pay_summary": ""})["disclosed"], t)
+        for t in ["A USD$500 Home office setup", "we consider several factors when setting each role's base pay range"]:
+            self.assertFalse(P({"location": "NYC", "text": t, "pay_summary": ""})["disclosed"], t)
         # old snapshot without the field: unknown, never 'hidden'
         self.assertIsNone(P({"location": "New York", "text": "x"})["disclosed"])
 
@@ -164,11 +180,11 @@ class TestSignals(unittest.TestCase):
 
     def test_repost_detected(self):
         self.assertEqual(self.acme["a3c"]["reposts"], 2)
-        self.assertEqual(self.acme["a3c"]["label"], "likely ghost or evergreen")
+        self.assertEqual(self.acme["a3c"]["label"], "likely ghost")
 
     def test_talent_pool(self):
         self.assertEqual([c["key"] for c in self.acme["a4"]["components"]].count("talent"), 1)
-        self.assertEqual(self.acme["a4"]["label"], "likely ghost or evergreen")
+        self.assertEqual(self.acme["a4"]["label"], "likely ghost")
 
     def test_updated_refresh(self):
         c = [c for c in self.acme["a5"]["components"] if c["key"] == "refreshed"][0]

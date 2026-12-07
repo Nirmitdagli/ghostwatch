@@ -38,7 +38,8 @@ def board_rows(scored_by_board):
         req = [p for p in pays if p.get("required")]
         known = [p for p in req if p.get("disclosed") is not None] if collected else []
         rows.append({"board": board, "source": source, "jobs": r["jobs"], "likely_ghost": r["ghost"],
-                     "stale": r["stale"], "ghost_pct": r["ghost_pct"], "stale_pct": r["stale_pct"],
+                     "evergreen": r["evergreen"], "stale": r["stale"], "ghost_pct": r["ghost_pct"],
+                     "evergreen_pct": r["evergreen_pct"], "stale_pct": r["stale_pct"],
                      "median_days_open": ages[len(ages) // 2] if ages else None,
                      "pay_law_postings": len(req),
                      # None = this snapshot predates pay collection for this board: unknown, not 'hidden'
@@ -50,7 +51,7 @@ def board_rows(scored_by_board):
 def flagged_rows(scored_by_board, today, min_score=STALE):
     rows, seen = [], set()
     items = [(s["score"], key, jid, s) for key, scored in scored_by_board.items()
-             for jid, s in scored.items() if s["score"] >= min_score]
+             for jid, s in scored.items() if s["score"] >= min_score or s.get("label") == "evergreen"]
     for score, (source, board), jid, s in sorted(items, key=lambda x: (-x[0], x[1], x[3]["job"]["title"])):
         j = s["job"]
         if (board, j["title"]) in seen:
@@ -58,7 +59,7 @@ def flagged_rows(scored_by_board, today, min_score=STALE):
         seen.add((board, j["title"]))
         pay = s.get("pay") or {}
         rows.append({"id": "%s:%s:%s" % (source, board, jid), "score": score,
-                     "verdict": "likely ghost" if score >= LIKELY_GHOST else "stale, verify",
+                     "verdict": s.get("label") or ("likely ghost" if score >= LIKELY_GHOST else "stale, verify"),
                      "title": j["title"], "location": j.get("location") or "", "board": board,
                      "department": j.get("department") or "",
                      "days_open": s.get("days_open", _days_open(j, today)),
