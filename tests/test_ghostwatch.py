@@ -1,0 +1,248 @@
+import os
+import tempfile
+import unittest
+
+from ghostwatch import audit, demo, evaluate, signals, sources, store
+
+
+class TestSources(unittest.TestCase):
+    def test_parse_greenhouse(self):
+        payload = {"jobs": [{"id": 1, "title": "SRE", "location": {"name": "Austin"},
+                             "absolute_url": "https://x/1", "first_published": "2026-10-01T00:00:00Z",
+                             "updated_at": "2026-11-01T00:00:00Z", "content": "&lt;p&gt;Hello &amp;amp; welcome&lt;/p&gt;"}]}
+        j = sources.parse_greenhouse("acme", payload)[0]
+        self.assertEqual(j["id"], "1")
+        self.assertEqual(j["location"], "Austin")
+        self.assertEqual(j["text"], "Hello & welcome")
+
+    def test_parse_ashby_skips_unlisted(self):
+        payload = {"jobs": [{"id": "a", "title": "A", "isListed": True, "publishedAt": "2026-11-01"},
+                            {"id": "b", "title": "B", "isListed": False}]}
+        self.assertEqual([j["id"] for j in sources.parse_ashby("x", payload)], ["a"])
+
+    def test_parse_lever_dates(self):
+        j = sources.parse_lever("x", [{"id": "u", "text": "Eng", "createdAt": 1764547200000,
+                                       "categories": {"location": "NYC"}}])[0]
+        self.assertTrue(j["published_at"].startswith("2025-12-01"))
+
+    def test_parse_apply_url(self):
+        P = sources.parse_apply_url
+        self.assertEqual(P("https://job-boards.greenhouse.io/gleanwork/jobs/4651991005?gh_src=x"),
+                         ("greenhouse", "gleanwork", "4651991005", None))
+        self.assertEqual(P("https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4"),
+                         ("ashby", "cohere", "735f26a3-9456-49e2-8f84-23804534cfe4", None))
+        self.assertEqual(P("https://jobs.ashbyhq.com/openai/735F26A3-9456-49e2-8f84-23804534cfe4/application"),
+                         ("ashby", "openai", "735f26a3-9456-49e2-8f84-23804534cfe4", None))
+        self.assertIsNone(P("https://careers.example.com/job/1"))
+        self.assertIsNone(P(""))
+
+    def test_parse_apply_url_more_shapes(self):
+        P = sources.parse_apply_url
+        self.assertEqual(P("https://job-boards.eu.greenhouse.io/acme/jobs/123"), ("greenhouse", "acme", "123", "eu"))
+        self.assertEqual(P("https://boards.greenhouse.io/embed/job_app?for=acme&token=456"),
+                         ("greenhouse", "acme", "456", None))
+        self.assertEqual(P("https://boards.greenhouse.io/embed/job_app?token=456"), ("greenhouse", None, "456", None))
+        self.assertEqual(P("https://www.mongodb.com/careers/job/?gh_jid=789"), ("greenhouse", None, "789", None))
+        self.assertEqual(P("https://acme.com/careers?ashby_jid=735f26a3-9456-49e2-8f84-23804534cfe4"),
+                         ("ashby", None, "735f26a3-9456-49e2-8f84-23804534cfe4", None))
+        self.assertEqual(P("https://jobs.eu.lever.co/acme/735f26a3-9456-49e2-8f84-23804534cfe4"),
+                         ("lever", "acme", "735f26a3-9456-49e2-8f84-23804534cfe4", "eu"))
+
+    def test_board_guesses(self):
+        g = sources.board_guesses("https://careers.mongodb.com/x?gh_jid=1", "MongoDB Inc")
+        self.assertEqual(g[0], "mongodb")
+        self.assertIn("sonyinteractiveentertainment",
+                      sources.board_guesses("https://x.sie.com/?gh_jid=1", "Sony Interactive Entertainment"))
+
+    def test_job_404_board_exists_is_closed(self):
+        def get(url):
+            if url.endswith("/v1/boards/a"):
+                return {"name": "A"}
+            raise sources.NotFound(url)
+        self.assertEqual(sources.fetch_job_status("greenhouse", "a", "1", get=get), ("closed", None))
+
+    def test_job_404_board_missing_is_unknown_not_closed(self):
+        def get(url):
+            raise sources.NotFound(url)
+        st, _, reason = sources.Checker(get).status("greenhouse", "gone", "1")
+        self.assertEqual(st, "unknown")
+        self.assertIn("not found", reason)
+
+    def test_ashby_board_missing_is_unknown(self):
+        def get404(url):
+            raise sources.NotFound(url)
+        def get_err_body(url):
+            return {"success": False, "errors": ["not found"]}
+        for get in (get404, get_err_body):
+            self.assertEqual(sources.Checker(get).status("ashby", "gone", "x")[0], "unknown")
+
+    def test_ashby_board_fetched_once(self):
+        calls = []
+        def get(url):
+            calls.append(url)
+            return {"jobs": [{"id": "j1", "title": "A", "publishedAt": "2026-11-01"}]}
+        c = sources.Checker(get)
+        self.assertEqual(c.status("ashby", "b", "j1")[0], "live")
+        self.assertEqual(c.status("ashby", "b", "j2")[0], "closed")
+        self.assertEqual(len(calls), 1)
+
+    def test_greenhouse_date_ignores_updated_at(self):
+        def get(url):
+            return {"id": 1, "updated_at": "2026-12-01T00:00:00Z"}  # no first_published
+        self.assertEqual(sources.fetch_job_status("greenhouse", "a", "1", get=get), ("live", None))
+
+    def test_guessed_board_404_is_never_closed(self):
+        def get(url):
+            if "/jobs/" in url:
+                raise sources.NotFound(url)
+            return {"name": "some other company's board"}
+        link = ("greenhouse", None, "9", None)
+        st, _, reason, board = sources.Checker(get).check_link(link, "https://careers.sony.com/?gh_jid=9", "Sony")
+        self.assertEqual((st, board), ("unknown", None))
+        self.assertIn("board", reason)
+
+    def test_board_hint_is_trusted(self):
+        def get(url):
+            if url.endswith("/v1/boards/realtoken"):
+                return {"name": "x"}
+            raise sources.NotFound(url)
+        link = ("greenhouse", None, "9", None)
+        st = sources.Checker(get).check_link(link, "https://careers.sony.com/?gh_jid=9", "Sony", "realtoken")
+        self.assertEqual(st[0], "closed")
+
+    def test_fetch_job_status_unknown_on_error(self):
+        def get(url):
+            raise TimeoutError()
+        self.assertEqual(sources.fetch_job_status("lever", "a", "1", get=get)[0], "unknown")
+
+
+class TestSignals(unittest.TestCase):
+    def setUp(self):
+        self.scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
+        self.acme = self.scored[("greenhouse", "acme")]
+        self.globex = self.scored[("greenhouse", "globex")]
+
+    def test_age_points(self):
+        self.assertEqual([signals.age_points(d) for d in (10, 30, 60, 90, 180)], [0, 5, 15, 25, 35])
+        self.assertLess(signals.age_points(10000), signals.LIKELY_GHOST)  # age alone never says ghost
+
+    def test_fresh_job_ok(self):
+        self.assertEqual(self.acme["a1"]["label"], "ok")
+
+    def test_repost_detected(self):
+        self.assertEqual(self.acme["a3c"]["reposts"], 2)
+        self.assertEqual(self.acme["a3c"]["label"], "likely ghost or evergreen")
+
+    def test_talent_pool(self):
+        self.assertTrue(any("talent-pool" in r for r in self.acme["a4"]["reasons"]))
+        self.assertEqual(self.acme["a4"]["label"], "likely ghost or evergreen")
+
+    def test_updated_refresh(self):
+        self.assertTrue(any("refreshed 2 time" in r for r in self.acme["a5"]["reasons"]))
+
+    def test_multi_location(self):
+        self.assertTrue(any("6 locations" in r for r in self.globex["g30"]["reasons"]))
+
+    def test_known_false_alarm(self):
+        # always-hiring role open 200 days is still flagged for review (a false alarm at the
+        # 25 threshold) but no longer called a ghost on age alone
+        self.assertEqual(self.acme["a2"]["label"], "stale, verify")
+
+    def test_overlap(self):
+        a, b = signals.shingles("one two three four five"), signals.shingles("one two three four six")
+        self.assertAlmostEqual(signals.overlap(a, b), 2 / 3)
+
+    def test_same_location(self):
+        self.assertTrue(signals.same_location("Remote - US", "Remote (United States)"))
+        self.assertTrue(signals.same_location("New York, NY", "New York, NY, USA"))
+        self.assertFalse(signals.same_location("Austin, TX", "Denver, CO"))
+        self.assertFalse(signals.same_location("Austin, TX", ""))
+
+    def test_repost_with_reworded_location(self):
+        text = "Build and run the data platform at scale with Kafka Spark and Airflow for analytics teams"
+        job = lambda jid, loc: {"id": jid, "title": "Data Engineer", "location": loc, "text": text,
+                                "published_at": None, "updated_at": None, "url": jid}
+        h = [("2026-12-01", {"x1": job("x1", "Remote - US")}), ("2026-12-08", {"x2": job("x2", "Remote (United States)")})]
+        self.assertEqual(signals.score_board(h)["x2"]["reposts"], 1)
+
+    def test_company_rate(self):
+        r = signals.company_rate(self.acme)
+        self.assertEqual(r["jobs"], 5)
+        self.assertEqual(r["ghost"], 2)
+
+
+class TestEvaluate(unittest.TestCase):
+    def test_demo_eval(self):
+        scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
+        m = evaluate.evaluate(scored, demo.LABELS)
+        self.assertEqual((m["tp"], m["fp"], m["fn"]), (4, 1, 0))
+        self.assertEqual(m["precision"], 0.8)
+        self.assertEqual(m["recall"], 1.0)
+
+
+class TestAudit(unittest.TestCase):
+    def test_audit_demo(self):
+        res = audit.audit_rows(demo.AUDIT_ROWS, get=demo.fake_get)
+        self.assertEqual([r["status"] for r in res], ["live", "live", "closed", "unknown", "live"])
+        self.assertEqual(res[4]["resolved_board"], "initrode")
+        self.assertEqual(res[1]["date_gap_days"], 188)
+        s = audit.summarize(res)
+        self.assertEqual((s["closed"], s["looks_fresher"], s["domain_mismatch"]), (1, 1, 1))
+
+    def test_domain_mismatch(self):
+        self.assertFalse(audit.domain_mismatch("https://careers.acme.com/1", "Acme Inc"))
+        self.assertFalse(audit.domain_mismatch("https://acme.wd5.myworkdayjobs.com/x", "Acme"))
+        self.assertTrue(audit.domain_mismatch("https://bobshandyman.com/apply", "Globex Corp"))
+        # acronym domains
+        self.assertFalse(audit.domain_mismatch("https://jobs.sie.com/x", "Sony Interactive Entertainment"))
+        # ATS allow-list is on a dot boundary
+        self.assertTrue(audit.domain_mismatch("https://evil-greenhouse.io/apply", "Acme"))
+        self.assertTrue(audit.domain_mismatch("https://greenhouse.io.evil.com/apply", "Acme"))
+        self.assertFalse(audit.domain_mismatch("https://greenhouse.io/x", "Acme"))
+
+    def test_render(self):
+        out = audit.render(audit.audit_rows(demo.AUDIT_ROWS, get=demo.fake_get))
+        self.assertIn("Already closed", out)
+        weird = audit.render([{"company": "A|B", "title": "t", "status": "live", "date_gap_days": None, "flags": []}])
+        self.assertIn("A\\|B", weird)
+
+
+class TestStore(unittest.TestCase):
+    def test_roundtrip(self):
+        with tempfile.TemporaryDirectory() as d:
+            store.save_snapshot("2026-12-01", "greenhouse", "acme", [{"id": "1", "title": "x"}], d)
+            store.save_snapshot("2026-12-02", "greenhouse", "acme", [{"id": "2", "title": "y"}], d)
+            h = store.load_history(d)[("greenhouse", "acme")]
+            self.assertEqual([day for day, _ in h], ["2026-12-01", "2026-12-02"])
+
+    def test_text_stored_once_and_rehydrated(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = os.path.join(d, "snapshots")
+            job = {"id": "1", "title": "x", "text": "same long description"}
+            for day in ("2026-12-01", "2026-12-02", "2026-12-03"):
+                store.save_snapshot(day, "greenhouse", "acme", [dict(job)], root)
+            texts = [f for _, _, fs in os.walk(os.path.join(d, "texts")) for f in fs]
+            self.assertEqual(len(texts), 1)
+            with open(os.path.join(root, "2026-12-01", "greenhouse__acme.json")) as f:
+                self.assertNotIn("same long description", f.read())
+            h = store.load_history(root)[("greenhouse", "acme")]
+            self.assertEqual(h[-1][1]["1"]["text"], "same long description")
+
+    def test_old_inline_text_snapshots_still_load(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "2026-11-01"))
+            with open(os.path.join(d, "2026-11-01", "greenhouse__acme.json"), "w") as f:
+                json.dump([{"id": "1", "title": "x", "text": "inline"}], f)
+            self.assertEqual(store.load_history(d)[("greenhouse", "acme")][0][1]["1"]["text"], "inline")
+
+    def test_read_boards(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "b.txt")
+            with open(p, "w") as f:
+                f.write("# comment\ngreenhouse gleanwork  # Glean\n\nashby cohere\n")
+            self.assertEqual(store.read_boards(p), [("greenhouse", "gleanwork"), ("ashby", "cohere")])
+
+
+if __name__ == "__main__":
+    unittest.main()
