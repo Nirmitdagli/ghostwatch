@@ -7,7 +7,7 @@
 | clickhouse (ashby) | 212 | 0 (0.0%) | 10 (4.7%) |
 | cohere (ashby) | 112 | 0 (0.0%) | 11 (9.8%) |
 | liveramp-inc (ashby) | 45 | 0 (0.0%) | 0 (0.0%) |
-| openai (ashby) | 887 | 2 (0.2%) | 50 (5.6%) |
+| openai (ashby) | 886 | 2 (0.2%) | 50 (5.6%) |
 | ramp (ashby) | 185 | 0 (0.0%) | 5 (2.7%) |
 | replit (ashby) | 36 | 0 (0.0%) | 0 (0.0%) |
 | gleanwork (greenhouse) | 116 | 0 (0.0%) | 22 (19.0%) |
@@ -313,9 +313,9 @@
 - **25** [stale, verify] Enterprise Account Executive, Federal, Tysons (mongodb)
     - open 522 days (published date) +25
     - https://www.mongodb.com/careers/job/?gh_jid=7028355
-- **25** [stale, verify] Enterprise Account Executive, Growth, Beijing; Shanghai; Shenzhen (mongodb)
-    - open 623 days (published date) +25
-    - https://www.mongodb.com/careers/job/?gh_jid=6740470
+- **25** [stale, verify] Enterprise Account Executive, Growth, Poland (mongodb)
+    - open 539 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=6987968
 - **25** [stale, verify] Enterprise Account Executive, Growth (Digital Native), Tel Aviv (mongodb)
     - open 658 days (published date) +25
     - https://www.mongodb.com/careers/job/?gh_jid=6640101
