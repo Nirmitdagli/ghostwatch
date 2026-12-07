@@ -9271,21 +9271,6 @@
  },
  {
   "board": "openai",
-  "department": "Finance / Finance",
-  "employment_type": "FullTime",
-  "id": "7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
-  "is_remote": true,
-  "location": "San Francisco",
-  "pay_summary": "$205K - $225K",
-  "published_at": "2026-10-26T20:29:14.099+00:00",
-  "source": "ashby",
-  "text_sha1": "a7953f469b6ad83a6ff4d45422916f4bd469e358",
-  "title": "Project Manager, Design and Construction - R&D/Lab Buildouts",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/openai/7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9"
- },
- {
-  "board": "openai",
   "department": "Technical Program Management / Technical Program Management",
   "employment_type": "FullTime",
   "id": "533659ff-2272-4683-87c9-b07d00feea4c",
@@ -9568,21 +9553,6 @@
   "title": "Applied AI Delivery Lead - London",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85"
- },
- {
-  "board": "openai",
-  "department": "OpenAI for Gov / OpenAI for Gov",
-  "employment_type": "FullTime",
-  "id": "88d4dce1-a3ef-495f-b711-54988812336b",
-  "is_remote": true,
-  "location": "Washington, DC",
-  "pay_summary": "$261K - $305K",
-  "published_at": "2026-10-29T17:52:30.432+00:00",
-  "source": "ashby",
-  "text_sha1": "22b4a31f32293b4a46f4b80172a210dcace8ba5e",
-  "title": "Account Director, Federal Partnerships (Defense)",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/openai/88d4dce1-a3ef-495f-b711-54988812336b"
  },
  {
   "board": "openai",
