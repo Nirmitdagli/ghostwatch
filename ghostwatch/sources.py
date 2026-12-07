@@ -15,8 +15,8 @@ from urllib.parse import parse_qs, urlparse
 USER_AGENT = "ghostwatch/0.3 (+https://github.com/Nirmitdagli/ghostwatch)"
 TIMEOUT = 20
 
-GREENHOUSE_BOARD = "https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true"
-ASHBY_BOARD = "https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=false"
+GREENHOUSE_BOARD = "https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true&pay_transparency=true"
+ASHBY_BOARD = "https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=true"
 LEVER_BOARD = "https://api.lever.co/v0/postings/{board}?mode=json"
 
 
@@ -52,6 +52,20 @@ def _ms_to_iso(ms):
     return datetime.fromtimestamp(ms / 1000, tz=timezone.utc).isoformat()
 
 
+def _names(items):
+    return ", ".join(sorted({(i or {}).get("name") or "" for i in (items or []) if (i or {}).get("name")}))
+
+
+def _gh_pay(ranges):
+    """Greenhouse pay_input_ranges (only with ?pay_transparency=true) -> '$120,000 - $150,000 USD'."""
+    out = []
+    for r in ranges or []:
+        lo, hi, cur = r.get("min_cents"), r.get("max_cents"), r.get("currency_type") or ""
+        if isinstance(lo, (int, float)) and isinstance(hi, (int, float)) and hi > 0:
+            out.append("%s - %s %s" % ("{:,.0f}".format(lo / 100), "{:,.0f}".format(hi / 100), cur))
+    return "; ".join(out)
+
+
 def parse_greenhouse(board, payload):
     out = []
     for j in payload.get("jobs", []):
@@ -62,9 +76,21 @@ def parse_greenhouse(board, payload):
             "url": j.get("absolute_url") or "",
             "published_at": j.get("first_published"),
             "updated_at": j.get("updated_at"),
+            "department": _names(j.get("departments")),
+            "pay_summary": _gh_pay(j.get("pay_input_ranges")),
             "text": strip_html(j.get("content")),
         })
     return out
+
+
+def _ashby_pay(comp):
+    if not isinstance(comp, dict):
+        return ""
+    for key in ("scrapeableCompensationSalarySummary", "compensationTierSummary"):
+        v = comp.get(key)
+        if isinstance(v, str) and re.search(r"\d", v):
+            return v.strip()
+    return ""
 
 
 def parse_ashby(board, payload):
@@ -78,6 +104,11 @@ def parse_ashby(board, payload):
             "url": j.get("jobUrl") or j.get("applyUrl") or "",
             "published_at": j.get("publishedAt"),
             "updated_at": j.get("updatedAt"),
+            "department": " / ".join(x for x in (j.get("department"), j.get("team")) if x and isinstance(x, str)),
+            "employment_type": j.get("employmentType") or "",
+            "is_remote": bool(j.get("isRemote")),
+            # structured pay lives here, not in the description (needs includeCompensation=true)
+            "pay_summary": _ashby_pay(j.get("compensation")),
             "text": j.get("descriptionPlain") or strip_html(j.get("descriptionHtml")),
         })
     return out

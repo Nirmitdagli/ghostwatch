@@ -15,8 +15,9 @@ from datetime import date
 from . import audit, demo, evaluate, export, report, signals, site, sources, store
 
 
-def _score_all(hist, today=None):
-    return {key: signals.score_board(h, today) for key, h in hist.items()}
+def _score_all(hist, today=None, names=None):
+    names = names if names is not None else store.read_board_names()
+    return {key: signals.score_board(h, today, names.get(key[1], key[1])) for key, h in hist.items()}
 
 
 def _write(text, out):
@@ -41,7 +42,7 @@ def main(argv=None):
     args = p.parse_args(argv)
 
     if args.cmd == "demo":
-        scored = _score_all(demo.history(), demo.TODAY.isoformat())
+        scored = _score_all(demo.history(), demo.TODAY.isoformat(), {})
         print(report.render(scored))
         print("## Eval vs the demo's own labels (flagged = score >= 25)\n")
         print("Synthetic data with labels written for it: this checks the code runs, it is NOT evidence\n"

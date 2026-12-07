@@ -1,13 +1,15 @@
-"""Precision / recall of ghostwatch flags (score >= 25 by default) against hand labels.
+"""Precision / recall of ghostwatch flags (score >= STALE by default) against hand labels.
 
 Labels CSV: url,label  (label 'ghost' or 'stale' = positive, anything else = negative)
 """
 import csv
 
+from .signals import STALE
+
 POSITIVE = {"ghost", "stale", "evergreen"}
 
 
-def evaluate(scored_by_board, labels, threshold=25):
+def evaluate(scored_by_board, labels, threshold=STALE):
     by_url = {s["job"].get("url"): s for scored in scored_by_board.values() for s in scored.values()}
     tp = fp = fn = tn = 0
     missing = 0

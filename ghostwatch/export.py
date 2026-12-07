@@ -30,8 +30,20 @@ def board_rows(scored_by_board):
     rows = []
     for (source, board), scored in sorted(scored_by_board.items()):
         r = company_rate(scored)
+        ages = sorted(s.get("days_open", 0) for s in scored.values())
+        # Only judge pay on snapshots that collected it: on older ones a posting counts as 'known'
+        # only when pay is in the text, which would make every board look 100% transparent.
+        collected = any("pay_summary" in s["job"] for s in scored.values())
+        pays = [s.get("pay") or {} for s in scored.values()]
+        req = [p for p in pays if p.get("required")]
+        known = [p for p in req if p.get("disclosed") is not None] if collected else []
         rows.append({"board": board, "source": source, "jobs": r["jobs"], "likely_ghost": r["ghost"],
-                     "stale": r["stale"], "ghost_pct": r["ghost_pct"], "stale_pct": r["stale_pct"]})
+                     "stale": r["stale"], "ghost_pct": r["ghost_pct"], "stale_pct": r["stale_pct"],
+                     "median_days_open": ages[len(ages) // 2] if ages else None,
+                     "pay_law_postings": len(req),
+                     # None = this snapshot predates pay collection for this board: unknown, not 'hidden'
+                     "pay_disclosed_pct": round(100.0 * sum(1 for p in known if p["disclosed"]) / len(known), 1)
+                     if known else None})
     return rows
 
 
@@ -44,10 +56,18 @@ def flagged_rows(scored_by_board, today, min_score=STALE):
         if (board, j["title"]) in seen:
             continue  # multi-location copies are shown once
         seen.add((board, j["title"]))
+        pay = s.get("pay") or {}
         rows.append({"id": "%s:%s:%s" % (source, board, jid), "score": score,
                      "verdict": "likely ghost" if score >= LIKELY_GHOST else "stale, verify",
                      "title": j["title"], "location": j.get("location") or "", "board": board,
-                     "days_open": _days_open(j, today), "reasons": "; ".join(s["reasons"]),
+                     "department": j.get("department") or "",
+                     "days_open": s.get("days_open", _days_open(j, today)),
+                     "age_ratio": round(s.get("age_ratio", 0), 1),
+                     "reasons": "; ".join(s["reasons"]),
+                     "components": [{"key": c["key"], "label": c["label"], "points": c["points"],
+                                     "detail": c["detail"]} for c in s.get("components", [])],
+                     "pay_required": bool(pay.get("required")), "pay_disclosed": pay.get("disclosed"),
+                     "pay_summary": j.get("pay_summary") or "",
                      "url": j.get("url") or ""})
     return rows
 

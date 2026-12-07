@@ -4,7 +4,7 @@ import re
 from datetime import date
 
 LIKELY_GHOST = 50
-STALE = 25
+STALE = 30
 
 # Talent-pool wording must describe the posting itself. Bare phrases like "evergreen",
 # "talent pool" or "future opportunities" fire on ordinary job text (marketing "evergreen
@@ -94,22 +94,70 @@ def same_location(a, b):
     return na <= nb or nb <= na  # one is a more specific spelling of the other
 
 
-def score_board(history, today=None):
+_PAY_IN_TEXT = re.compile(
+    r"(?:[$£€]\s?\d{2,3}(?:[,.]\d{3})+|[$£€]\s?\d{2,3}(?:\.\d)?\s?[kK])\s*(?:-|–|—|to)\s*"
+    r"(?:[$£€]\s?)?\d{2,3}(?:[,.]\d{3})*(?:\.\d)?\s?[kK]?", re.I)
+# US places with a pay-transparency law for job postings (CA, NY, CO, WA, IL, MD, MA, HI, MN, VT, NJ, DC)
+_PAY_LAW = re.compile(
+    r"\b(california|san francisco|los angeles|bay area|palo alto|mountain view|sunnyvale|san mateo|san jose|"
+    r"oakland|san diego|irvine|new york|nyc|brooklyn|colorado|denver|boulder|washington|seattle|bellevue|"
+    r"redmond|illinois|chicago|maryland|baltimore|massachusetts|boston|cambridge, ma|hawaii|honolulu|"
+    r"minnesota|minneapolis|vermont|new jersey|jersey city)\b|,\s*(ca|ny|co|wa|il|md|ma|hi|mn|vt|nj|dc)\b", re.I)
+
+AGE_CAP = 45         # age alone never reaches LIKELY_GHOST
+BUMP_POINTS = 15
+BUMP_MIN_DAYS = 120
+SELECTIVE_UPDATES = 0.5  # boards touching fewer than half their postings in a week update selectively
+
+
+def pay_status(job):
+    """{'required': bool, 'disclosed': bool|None}. None = unknown (snapshot predates pay collection)."""
+    required = bool(_PAY_LAW.search(job.get("location") or ""))
+    if _PAY_IN_TEXT.search(job.get("text") or "") or job.get("pay_summary"):
+        return {"required": required, "disclosed": True}
+    if "pay_summary" not in job:
+        return {"required": required, "disclosed": None}
+    return {"required": required, "disclosed": False}
+
+
+def _pctile(sorted_vals, v):
+    """Share of values strictly below v."""
+    import bisect
+    return bisect.bisect_left(sorted_vals, v) / len(sorted_vals) if sorted_vals else 0.0
+
+
+def age_component(days, company_median):
+    """Points for being old *for this company* plus being old in absolute terms.
+
+    relative: 10 * log2(days / company median), up to 30 (8x the median)
+    absolute: 10 * log2(days / 180), up to 25 (about 6 years)
+    Only from 90 days; capped at AGE_CAP so age alone is never 'likely ghost'."""
+    import math
+    if days < 90:
+        return 0
+    m = max(company_median, 14)
+    rel = max(0, min(30, round(10 * math.log2(days / m))))
+    ab = max(0, min(25, round(10 * math.log2(days / 180)))) if days > 180 else 0
+    return min(AGE_CAP, rel + ab)
+
+
+def score_board(history, today=None, company=None):
     """history: [(day, {id: job})] for one board, sorted. Scores jobs in the last snapshot.
 
-    Returns {job_id: {"job", "score", "label", "reasons", "reposts"}}.
+    Returns {job_id: {"job", "score", "label", "reasons", "components", "reposts", "days_open",
+                      "age_pctile", "age_ratio", "pay"}}.
+    Each component is {"key", "label", "points", "detail"}; reasons are the same in one line each.
     """
     if not history:
         return {}
     last_day, current = history[-1]
     today = _day(today) if today else _day(last_day)
+    company = company or "this company"
 
-    first_seen = {}
-    updates = {}
+    first_seen, updates = {}, {}
     for day, jobs in history:
-        for jid, j in jobs.items():
+        for jid in jobs:
             first_seen.setdefault(jid, day)
-    # updated_at refreshed while text stayed identical
     for (d0, j0), (d1, j1) in zip(history, history[1:]):
         for jid, job in j1.items():
             prev = j0.get(jid)
@@ -117,7 +165,6 @@ def score_board(history, today=None):
                     text_hash(prev.get("text")) == text_hash(job.get("text")):
                 updates[jid] = updates.get(jid, 0) + 1
 
-    # jobs that existed earlier but are gone now (candidates for "reposted as a new id")
     gone = {}
     for day, jobs in history[:-1]:
         for jid, j in jobs.items():
@@ -125,22 +172,44 @@ def score_board(history, today=None):
                 gone[jid] = j
     gone_sh = {jid: shingles(j.get("text")) for jid, j in gone.items()}
 
-    # same posting copied to many locations
     copies = {}
     for jid, j in current.items():
-        key = (norm_title(j["title"]), text_hash(j.get("text")))
-        copies.setdefault(key, set()).add(j.get("location"))
+        copies.setdefault((norm_title(j["title"]), text_hash(j.get("text"))), set()).add(j.get("location"))
+
+    def open_days(jid, j):
+        pub = _day(j.get("published_at")) or _day(first_seen[jid])
+        return (today - pub).days if pub else 0
+
+    ages = {jid: open_days(jid, j) for jid, j in current.items()}
+    sorted_ages = sorted(ages.values())
+    median = sorted_ages[len(sorted_ages) // 2] if sorted_ages else 0
+
+    # does this board touch 'updated_at' selectively (meaningful) or in bulk (noise)?
+    with_upd = [j for j in current.values() if j.get("updated_at")]
+    recent = [j for j in with_upd if 0 <= (today - _day(j["updated_at"])).days <= 7]
+    share_recent = len(recent) / len(with_upd) if with_upd else 1.0
+    selective = bool(with_upd) and share_recent < SELECTIVE_UPDATES
 
     out = {}
     for jid, j in current.items():
-        pts, reasons = 0, []
-        pub = _day(j.get("published_at")) or _day(first_seen[jid])
-        days = (today - pub).days if pub else 0
-        p = age_points(days)
+        comps = []
+        days = ages[jid]
+        src = "published" if j.get("published_at") else "first seen"
+        pct = _pctile(sorted_ages, days)
+        ratio = days / max(median, 1)
+        p = age_component(days, median)
         if p:
-            src = "published date" if j.get("published_at") else "first seen by ghostwatch"
-            pts += p
-            reasons.append("open %d days (%s) +%d" % (days, src, p))
+            rank = ("the oldest of its %d postings" % len(sorted_ages) if days >= sorted_ages[-1]
+                    else "older than %d%% of its postings" % min(99, int(100 * pct)))
+            comps.append({"key": "age", "label": "Old for %s" % company, "points": p,
+                          "detail": "open %d days (%s), %.1fx %s's median of %d days; %s"
+                                    % (days, src, ratio, company, median, rank)})
+
+        if selective and j.get("updated_at") and days >= BUMP_MIN_DAYS and \
+                0 <= (today - _day(j["updated_at"])).days <= 7:
+            comps.append({"key": "bumped", "label": "Bumped this week", "points": BUMP_POINTS,
+                          "detail": "edited in the last 7 days despite being open %d days (%s touched only %d%% of "
+                                    "its postings this week)" % (days, company, round(100 * share_recent))})
 
         sh = shingles(j.get("text"))
         reposts = [gid for gid, g in gone.items()
@@ -149,26 +218,31 @@ def score_board(history, today=None):
                    and overlap(gone_sh[gid], sh) >= 0.8]
         if reposts:
             p = 50 if len(reposts) >= 2 else 30
-            pts += p
-            reasons.append("reposted as a new id %d time(s), same title/location/text +%d" % (len(reposts), p))
+            comps.append({"key": "repost", "label": "Reposted", "points": p,
+                          "detail": "taken down and reposted as a new listing %d time(s), same title, place and text"
+                                    % len(reposts)})
 
         u = updates.get(jid, 0)
         if u:
             p = 15 if u >= 2 else 5
-            pts += p
-            reasons.append("'updated' date refreshed %d time(s) with identical text +%d" % (u, p))
+            comps.append({"key": "refreshed", "label": "Fake freshness", "points": p,
+                          "detail": "'updated' date moved %d time(s) while the text stayed identical" % u})
 
         if is_talent_pool(j.get("title"), j.get("text")):
-            pts += TALENT_POINTS
-            reasons.append("talent-pool posting: says it is not a specific vacancy +%d" % TALENT_POINTS)
+            comps.append({"key": "talent", "label": "Talent pool", "points": TALENT_POINTS,
+                          "detail": "the posting says it is a talent pool, not a specific vacancy"})
 
         n_loc = len(copies[(norm_title(j["title"]), text_hash(j.get("text")))])
         if n_loc >= 5:
-            pts += 10
-            reasons.append("same posting copied to %d locations +10" % n_loc)
+            comps.append({"key": "copies", "label": "Copied everywhere", "points": 10,
+                          "detail": "the same posting is listed in %d locations" % n_loc})
 
+        pts = sum(c["points"] for c in comps)
         label = "likely ghost or evergreen" if pts >= LIKELY_GHOST else ("stale, verify" if pts >= STALE else "ok")
-        out[jid] = {"job": j, "score": pts, "label": label, "reasons": reasons, "reposts": len(reposts)}
+        out[jid] = {"job": j, "score": pts, "label": label, "components": comps,
+                    "reasons": ["%s +%d" % (c["detail"], c["points"]) for c in comps],
+                    "reposts": len(reposts), "days_open": days, "age_pctile": pct, "age_ratio": ratio,
+                    "pay": pay_status(j)}
     return out
 
 

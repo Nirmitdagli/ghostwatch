@@ -122,9 +122,42 @@ class TestSignals(unittest.TestCase):
         self.acme = self.scored[("greenhouse", "acme")]
         self.globex = self.scored[("greenhouse", "globex")]
 
-    def test_age_points(self):
-        self.assertEqual([signals.age_points(d) for d in (10, 60, 90, 180, 365)], [0, 5, 10, 15, 25])
-        self.assertLess(signals.age_points(10000), signals.LIKELY_GHOST)  # age alone never says ghost
+    def test_age_component(self):
+        A = signals.age_component
+        self.assertEqual(A(60, 30), 0)              # under 90 days: nothing
+        self.assertEqual(A(120, 30), 20)            # 4x the company median
+        self.assertEqual(A(120, 120), 0)            # typical for this company
+        self.assertGreater(A(400, 31), A(400, 100))  # same age, more unusual at a fast-hiring company
+        self.assertLess(A(10000, 10), signals.LIKELY_GHOST)  # age alone never says ghost
+
+    def test_age_detail_is_company_relative(self):
+        c = [c for c in self.acme["a2"]["components"] if c["key"] == "age"][0]
+        self.assertIn("median", c["detail"])
+        self.assertIn("oldest of its 5 postings", c["detail"])
+
+    def test_bumped_only_on_selective_boards(self):
+        text = "Run our data platform with Kafka Spark Airflow and dbt for every analytics team here"
+        def job(jid, pub, upd):
+            return {"id": jid, "title": "T" + jid, "location": "X", "text": text + jid, "url": jid,
+                    "published_at": pub, "updated_at": upd}
+        old_bumped = job("a", "2025-06-01", "2026-12-05")
+        quiet = [job(str(i), "2026-10-01", "2026-10-02") for i in range(5)]
+        sel = signals.score_board([("2026-12-07", {j["id"]: j for j in [old_bumped] + quiet})])
+        self.assertIn("bumped", [c["key"] for c in sel["a"]["components"]])
+        bulk = [job(str(i), "2026-10-01", "2026-12-06") for i in range(5)]  # board touches everything weekly
+        blk = signals.score_board([("2026-12-07", {j["id"]: j for j in [old_bumped] + bulk})])
+        self.assertNotIn("bumped", [c["key"] for c in blk["a"]["components"]])
+
+    def test_pay_status(self):
+        P = signals.pay_status
+        self.assertEqual(P({"location": "San Francisco, CA", "text": "Pay: $180,000 - $220,000", "pay_summary": ""}),
+                         {"required": True, "disclosed": True})
+        self.assertEqual(P({"location": "Seattle", "text": "no numbers", "pay_summary": ""}),
+                         {"required": True, "disclosed": False})
+        self.assertEqual(P({"location": "London, UK", "text": "x", "pay_summary": ""})["required"], False)
+        self.assertEqual(P({"location": "New York", "text": "x", "pay_summary": "$200K - $250K"})["disclosed"], True)
+        # old snapshot without the field: unknown, never 'hidden'
+        self.assertIsNone(P({"location": "New York", "text": "x"})["disclosed"])
 
     def test_fresh_job_ok(self):
         self.assertEqual(self.acme["a1"]["label"], "ok")
@@ -134,14 +167,16 @@ class TestSignals(unittest.TestCase):
         self.assertEqual(self.acme["a3c"]["label"], "likely ghost or evergreen")
 
     def test_talent_pool(self):
-        self.assertTrue(any("talent-pool" in r for r in self.acme["a4"]["reasons"]))
+        self.assertEqual([c["key"] for c in self.acme["a4"]["components"]].count("talent"), 1)
         self.assertEqual(self.acme["a4"]["label"], "likely ghost or evergreen")
 
     def test_updated_refresh(self):
-        self.assertTrue(any("refreshed 2 time" in r for r in self.acme["a5"]["reasons"]))
+        c = [c for c in self.acme["a5"]["components"] if c["key"] == "refreshed"][0]
+        self.assertEqual(c["points"], 15)
+        self.assertIn("2 time", c["detail"])
 
     def test_multi_location(self):
-        self.assertTrue(any("6 locations" in r for r in self.globex["g30"]["reasons"]))
+        self.assertTrue(any("6 locations" in c["detail"] for c in self.globex["g30"]["components"]))
 
     def test_known_false_alarm(self):
         # always-hiring role open 200 days: age alone no longer flags it
@@ -191,9 +226,9 @@ class TestEvaluate(unittest.TestCase):
     def test_demo_eval(self):
         scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
         m = evaluate.evaluate(scored, demo.LABELS)
-        # g30 (6-city copy, 70 days) is labeled stale but scores 15 after the age recalibration:
-        # a known miss, deliberately not tuned away to flatter the synthetic eval
-        self.assertEqual((m["tp"], m["fp"], m["fn"]), (3, 0, 1))
+        # Known misses, deliberately not tuned away to flatter the synthetic eval:
+        # g30 (6-city copy, 70 days) and a5 (95 days, 2 fake refreshes, scores 27 < STALE 30)
+        self.assertEqual((m["tp"], m["fp"], m["fn"]), (2, 0, 2))
 
 
 class TestAudit(unittest.TestCase):
@@ -259,6 +294,24 @@ class TestSiteHelpers(unittest.TestCase):
         self.assertEqual(site._initials("Sony Interactive Entertainment"), "SI")
         self.assertEqual(site._display("liveramp-inc", {}), "Liveramp Inc")
         self.assertEqual(site._reason_parts("open 517 days (published date) +25"), ("Open 517 days (published date)", "+25"))
+
+
+class TestPayRate(unittest.TestCase):
+    def test_pay_rate_unknown_before_collection(self):
+        from ghostwatch import export
+        def board(with_field):
+            jobs = {}
+            for i, txt in enumerate(["Salary $150,000 - $200,000", "no pay here"]):
+                j = {"id": str(i), "title": "T%d" % i, "location": "New York", "text": txt, "url": str(i),
+                     "published_at": "2026-11-01", "updated_at": None}
+                if with_field:
+                    j["pay_summary"] = ""
+                jobs[str(i)] = j
+            return signals.score_board([("2026-12-07", jobs)])
+        old = export.board_rows({("ashby", "x"): board(False)})[0]
+        new = export.board_rows({("ashby", "x"): board(True)})[0]
+        self.assertIsNone(old["pay_disclosed_pct"])   # not 100%
+        self.assertEqual(new["pay_disclosed_pct"], 50.0)
 
 
 class TestStore(unittest.TestCase):
