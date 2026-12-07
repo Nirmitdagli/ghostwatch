@@ -12,7 +12,7 @@
 | replit (ashby) | 36 | 0 (0.0%) | 0 (0.0%) | 1 (2.8%) |
 | gleanwork (greenhouse) | 116 | 0 (0.0%) | 8 (6.9%) | 4 (3.4%) |
 | mercury (greenhouse) | 67 | 0 (0.0%) | 0 (0.0%) | 2 (3.0%) |
-| mongodb (greenhouse) | 428 | 0 (0.0%) | 1 (0.2%) | 20 (4.7%) |
+| mongodb (greenhouse) | 429 | 0 (0.0%) | 1 (0.2%) | 20 (4.7%) |
 | schrdinger (greenhouse) | 39 | 0 (0.0%) | 1 (2.6%) | 2 (5.1%) |
 | sonyinteractiveentertainmentglobal (greenhouse) | 203 | 0 (0.0%) | 0 (0.0%) | 1 (0.5%) |
 | togetherai (greenhouse) | 86 | 0 (0.0%) | 3 (3.5%) | 10 (11.6%) |
@@ -44,7 +44,7 @@
     - open 1384 days (published), 21.0x Schrödinger's median of 66 days; the oldest of its 39 postings +43
     - https://job-boards.greenhouse.io/schrdinger/jobs/5523003003
 - **42** [evergreen] Enterprise Account Executive, Acquisition, Mexico City (mongodb)
-    - open 1062 days (published), 20.0x MongoDB's median of 53 days; the oldest of its 428 postings +42
+    - open 1062 days (published), 20.0x MongoDB's median of 53 days; the oldest of its 429 postings +42
     - https://www.mongodb.com/careers/job/?gh_jid=5607962
 - **42** [stale, verify] Senior IT Support Engineer, San Francisco, CA (togetherai)
     - open 446 days (published), 5.1x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 84% of its postings +27

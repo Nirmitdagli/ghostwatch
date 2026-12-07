@@ -93,15 +93,15 @@
  {
   "board": "mongodb",
   "department": "Sales Development",
-  "id": "7318466",
-  "location": "Bengaluru",
-  "pay_summary": "",
-  "published_at": "2026-07-22T09:12:25-04:00",
+  "id": "7669637",
+  "location": "Tysons",
+  "pay_summary": "50,003 - 50,003 USD",
+  "published_at": "2026-03-03T11:49:39-05:00",
   "source": "greenhouse",
-  "text_sha1": "8ae1ad8280c22518421706074f1cfd6a826efea5",
+  "text_sha1": "2455dbc772c2c27dd8cadcb2105ef1ed297cb051",
   "title": "Account Development Representative",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7669637"
  },
  {
   "board": "mongodb",
@@ -119,19 +119,6 @@
  {
   "board": "mongodb",
   "department": "Sales Development",
-  "id": "7669637",
-  "location": "Tysons",
-  "pay_summary": "50,003 - 50,003 USD",
-  "published_at": "2026-03-03T11:49:39-05:00",
-  "source": "greenhouse",
-  "text_sha1": "2455dbc772c2c27dd8cadcb2105ef1ed297cb051",
-  "title": "Account Development Representative",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7669637"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Development",
   "id": "8433369",
   "location": "Hong Kong",
   "pay_summary": "",
@@ -141,6 +128,19 @@
   "title": "Account Development Representative",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Development",
+  "id": "7318466",
+  "location": "Bengaluru",
+  "pay_summary": "",
+  "published_at": "2026-07-22T09:12:25-04:00",
+  "source": "greenhouse",
+  "text_sha1": "8ae1ad8280c22518421706074f1cfd6a826efea5",
+  "title": "Account Development Representative",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
  },
  {
   "board": "mongodb",
@@ -336,6 +336,19 @@
   "title": "Associate Solutions Architect",
   "updated_at": "2026-12-07T04:08:03-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8447081"
+ },
+ {
+  "board": "mongodb",
+  "department": "Scaled Solutions Architecture",
+  "id": "8443438",
+  "location": "Austin; Boston",
+  "pay_summary": "70,000 - 138,000 USD",
+  "published_at": "2026-12-07T11:03:20-05:00",
+  "source": "greenhouse",
+  "text_sha1": "9e4e2c6fdab61d58605a1be55d0313cd84d2b891",
+  "title": "Associate Solutions Architect",
+  "updated_at": "2026-12-07T11:03:20-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8443438"
  },
  {
   "board": "mongodb",
@@ -600,19 +613,6 @@
  {
   "board": "mongodb",
   "department": "Technical Support Escalation Management",
-  "id": "8073670",
-  "location": "Dublin, Ireland",
-  "pay_summary": "",
-  "published_at": "2026-07-23T12:26:55-04:00",
-  "source": "greenhouse",
-  "text_sha1": "1e21fe21f5dbd0a57b6f23f06aeada25167f1138",
-  "title": "Critical Situation Manager",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8073670"
- },
- {
-  "board": "mongodb",
-  "department": "Technical Support Escalation Management",
   "id": "8170620",
   "location": "Hawaii",
   "pay_summary": "109,000 - 215,000 USD",
@@ -622,6 +622,19 @@
   "title": "Critical Situation Manager",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8170620"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support Escalation Management",
+  "id": "8073670",
+  "location": "Dublin, Ireland",
+  "pay_summary": "",
+  "published_at": "2026-07-23T12:26:55-04:00",
+  "source": "greenhouse",
+  "text_sha1": "1e21fe21f5dbd0a57b6f23f06aeada25167f1138",
+  "title": "Critical Situation Manager",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8073670"
  },
  {
   "board": "mongodb",
@@ -795,19 +808,6 @@
  {
   "board": "mongodb",
   "department": "Durability and Availability",
-  "id": "8383708",
-  "location": "United States",
-  "pay_summary": "0 - 0 USD",
-  "published_at": "2026-11-16T17:39:44-05:00",
-  "source": "greenhouse",
-  "text_sha1": "da037b6cede202a1ab76e78ee6c244b9978b94c5",
-  "title": "Engineering Manager, Workload Resilience",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383708"
- },
- {
-  "board": "mongodb",
-  "department": "Durability and Availability",
   "id": "8383710",
   "location": "British Columbia; Ontario",
   "pay_summary": "",
@@ -820,16 +820,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Sales Growth EMEA",
-  "id": "8153715",
-  "location": "London",
-  "pay_summary": "",
-  "published_at": "2026-08-24T12:03:13-04:00",
+  "department": "Durability and Availability",
+  "id": "8383708",
+  "location": "United States",
+  "pay_summary": "0 - 0 USD",
+  "published_at": "2026-11-16T17:39:44-05:00",
   "source": "greenhouse",
-  "text_sha1": "97a1d0d9e8d7cb34d644038f3f20db7de693ac7e",
-  "title": "Enterprise Account Executive",
+  "text_sha1": "da037b6cede202a1ab76e78ee6c244b9978b94c5",
+  "title": "Engineering Manager, Workload Resilience",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8153715"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383708"
  },
  {
   "board": "mongodb",
@@ -847,19 +847,6 @@
  {
   "board": "mongodb",
   "department": "Sales Growth EMEA",
-  "id": "8195324",
-  "location": "Stockholm",
-  "pay_summary": "",
-  "published_at": "2026-09-11T10:03:29-04:00",
-  "source": "greenhouse",
-  "text_sha1": "4bbb64eae846d75b382262ef6a2fcafcda5d463a",
-  "title": "Enterprise Account Executive",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8195324"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth EMEA",
   "id": "7256839",
   "location": "Paris",
   "pay_summary": "",
@@ -869,6 +856,32 @@
   "title": "Enterprise Account Executive",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7256839"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "8153715",
+  "location": "London",
+  "pay_summary": "",
+  "published_at": "2026-08-24T12:03:13-04:00",
+  "source": "greenhouse",
+  "text_sha1": "97a1d0d9e8d7cb34d644038f3f20db7de693ac7e",
+  "title": "Enterprise Account Executive",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8153715"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "8195324",
+  "location": "Stockholm",
+  "pay_summary": "",
+  "published_at": "2026-09-11T10:03:29-04:00",
+  "source": "greenhouse",
+  "text_sha1": "4bbb64eae846d75b382262ef6a2fcafcda5d463a",
+  "title": "Enterprise Account Executive",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8195324"
  },
  {
   "board": "mongodb",
@@ -925,19 +938,6 @@
  {
   "board": "mongodb",
   "department": "Sales Growth EMEA",
-  "id": "8147938",
-  "location": "London",
-  "pay_summary": "",
-  "published_at": "2026-08-31T08:13:55-04:00",
-  "source": "greenhouse",
-  "text_sha1": "1299b3d8c3e649c31aa697a67748f46191e9a06c",
-  "title": "Enterprise Account Executive, AI Natives",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8147938"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth EMEA",
   "id": "8148004",
   "location": "Stockholm",
   "pay_summary": "",
@@ -947,6 +947,19 @@
   "title": "Enterprise Account Executive, AI Natives",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8148004"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "8147938",
+  "location": "London",
+  "pay_summary": "",
+  "published_at": "2026-08-31T08:13:55-04:00",
+  "source": "greenhouse",
+  "text_sha1": "1299b3d8c3e649c31aa697a67748f46191e9a06c",
+  "title": "Enterprise Account Executive, AI Natives",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8147938"
  },
  {
   "board": "mongodb",
@@ -976,32 +989,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Sales Growth EMEA",
-  "id": "6987968",
-  "location": "Poland",
-  "pay_summary": "400,000 - 400,000 PLN",
-  "published_at": "2025-06-16T12:16:10-04:00",
-  "source": "greenhouse",
-  "text_sha1": "1fc708d0d6976004deead1badd8ba2f8ef972ae6",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=6987968"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "7027846",
-  "location": "Austin",
-  "pay_summary": "150,000 - 150,000 USD",
-  "published_at": "2025-07-02T19:17:31-04:00",
-  "source": "greenhouse",
-  "text_sha1": "004e8d55334d48250d4ac7246ac30f04452d50b8",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7027846"
- },
- {
-  "board": "mongodb",
   "department": "Sales Growth NAMER",
   "id": "7031396",
   "location": "Atlanta; Florida; North Carolina; South Carolina; Tennessee",
@@ -1012,58 +999,6 @@
   "title": "Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7031396"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "7032023",
-  "location": "New York City",
-  "pay_summary": "150,000 - 150,000 USD",
-  "published_at": "2025-08-11T10:57:08-04:00",
-  "source": "greenhouse",
-  "text_sha1": "c9dd502fa675fd3686810176eb66f10ce987e6a6",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7032023"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "7191603",
-  "location": "Chicago",
-  "pay_summary": "150,000 - 150,000 USD",
-  "published_at": "2026-03-17T10:06:05-04:00",
-  "source": "greenhouse",
-  "text_sha1": "393321c711bc56b3750168201eae0000a126cf0d",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7191603"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth EMEA",
-  "id": "7996805",
-  "location": "Israel",
-  "pay_summary": "",
-  "published_at": "2026-06-10T10:38:04-04:00",
-  "source": "greenhouse",
-  "text_sha1": "aad6610916d9dc20d766ad0b226e1dc753ea2416",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7996805"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Greater China",
-  "id": "6740470",
-  "location": "Beijing; Shanghai; Shenzhen",
-  "pay_summary": "",
-  "published_at": "2025-03-24T05:34:17-04:00",
-  "source": "greenhouse",
-  "text_sha1": "b50807bac8b95e07ea982df14b2508c4d736414e",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=6740470"
  },
  {
   "board": "mongodb",
@@ -1081,6 +1016,58 @@
  {
   "board": "mongodb",
   "department": "Sales Growth NAMER",
+  "id": "7362626",
+  "location": "New York City",
+  "pay_summary": "150,000 - 150,000 USD",
+  "published_at": "2026-02-05T08:37:05-05:00",
+  "source": "greenhouse",
+  "text_sha1": "30551e7796ce6a913c04ff1a32b9ac632cd5149f",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7362626"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "7996805",
+  "location": "Israel",
+  "pay_summary": "",
+  "published_at": "2026-06-10T10:38:04-04:00",
+  "source": "greenhouse",
+  "text_sha1": "aad6610916d9dc20d766ad0b226e1dc753ea2416",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7996805"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "7219021",
+  "location": "Berlin; Frankfurt",
+  "pay_summary": "",
+  "published_at": "2026-05-27T11:40:49-04:00",
+  "source": "greenhouse",
+  "text_sha1": "adfb1d4dd12a5c73639dddc8b5bc7e0451d3624e",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7219021"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Greater China",
+  "id": "6740470",
+  "location": "Beijing; Shanghai; Shenzhen",
+  "pay_summary": "",
+  "published_at": "2025-03-24T05:34:17-04:00",
+  "source": "greenhouse",
+  "text_sha1": "b50807bac8b95e07ea982df14b2508c4d736414e",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=6740470"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth NAMER",
   "id": "7194933",
   "location": "Minneapolis",
   "pay_summary": "150,000 - 150,000 USD",
@@ -1090,6 +1077,19 @@
   "title": "Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7194933"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth NAMER",
+  "id": "7191603",
+  "location": "Chicago",
+  "pay_summary": "150,000 - 150,000 USD",
+  "published_at": "2026-03-17T10:06:05-04:00",
+  "source": "greenhouse",
+  "text_sha1": "393321c711bc56b3750168201eae0000a126cf0d",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7191603"
  },
  {
   "board": "mongodb",
@@ -1106,16 +1106,55 @@
  },
  {
   "board": "mongodb",
-  "department": "Sales Growth EMEA",
-  "id": "7219021",
-  "location": "Berlin; Frankfurt",
-  "pay_summary": "",
-  "published_at": "2026-05-27T11:40:49-04:00",
+  "department": "Sales Growth NAMER",
+  "id": "7027834",
+  "location": "Boston",
+  "pay_summary": "150,000 - 150,000 USD",
+  "published_at": "2026-10-21T14:09:40-04:00",
   "source": "greenhouse",
-  "text_sha1": "adfb1d4dd12a5c73639dddc8b5bc7e0451d3624e",
+  "text_sha1": "77991e57ce739b938f3009c78827e460277b1c9f",
   "title": "Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7219021"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7027834"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth NAMER",
+  "id": "7032023",
+  "location": "New York City",
+  "pay_summary": "150,000 - 150,000 USD",
+  "published_at": "2025-08-11T10:57:08-04:00",
+  "source": "greenhouse",
+  "text_sha1": "c9dd502fa675fd3686810176eb66f10ce987e6a6",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7032023"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth NAMER",
+  "id": "7027846",
+  "location": "Austin",
+  "pay_summary": "150,000 - 150,000 USD",
+  "published_at": "2025-07-02T19:17:31-04:00",
+  "source": "greenhouse",
+  "text_sha1": "004e8d55334d48250d4ac7246ac30f04452d50b8",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7027846"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth EMEA",
+  "id": "6987968",
+  "location": "Poland",
+  "pay_summary": "400,000 - 400,000 PLN",
+  "published_at": "2025-06-16T12:16:10-04:00",
+  "source": "greenhouse",
+  "text_sha1": "1fc708d0d6976004deead1badd8ba2f8ef972ae6",
+  "title": "Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=6987968"
  },
  {
   "board": "mongodb",
@@ -1142,32 +1181,6 @@
   "title": "Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=6848268"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "7027834",
-  "location": "Boston",
-  "pay_summary": "150,000 - 150,000 USD",
-  "published_at": "2026-10-21T14:09:40-04:00",
-  "source": "greenhouse",
-  "text_sha1": "77991e57ce739b938f3009c78827e460277b1c9f",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7027834"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "7362626",
-  "location": "New York City",
-  "pay_summary": "150,000 - 150,000 USD",
-  "published_at": "2026-02-05T08:37:05-05:00",
-  "source": "greenhouse",
-  "text_sha1": "30551e7796ce6a913c04ff1a32b9ac632cd5149f",
-  "title": "Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7362626"
  },
  {
   "board": "mongodb",
@@ -1413,7 +1426,7 @@
   "source": "greenhouse",
   "text_sha1": "39da29ca64d7f66b1341344e9efd05c5a66cab20",
   "title": "Growth Marketing Manager",
-  "updated_at": "2026-12-03T16:49:09-05:00",
+  "updated_at": "2026-12-07T11:00:18-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8265960"
  },
  {
@@ -1426,21 +1439,21 @@
   "source": "greenhouse",
   "text_sha1": "4ade3afe676137542ecd22e454d717e268017277",
   "title": "Growth Marketing Manager",
-  "updated_at": "2026-12-03T16:49:09-05:00",
+  "updated_at": "2026-12-07T11:00:18-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8265973"
  },
  {
   "board": "mongodb",
-  "department": "Recruiting ",
-  "id": "8398664",
-  "location": "Dublin, Ireland",
-  "pay_summary": "",
-  "published_at": "2026-11-18T04:59:36-05:00",
+  "department": "People Team",
+  "id": "8403443",
+  "location": "United States",
+  "pay_summary": "54,000 - 106,000 USD",
+  "published_at": "2026-11-23T11:12:28-05:00",
   "source": "greenhouse",
-  "text_sha1": "ab20c2b734562ee382085c14c3f6f514dd53bd14",
+  "text_sha1": "fe59996bc49508eab018abcb0791898e651ac89a",
   "title": "GTM Recruiter, Contract",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8398664"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8403443"
  },
  {
   "board": "mongodb",
@@ -1457,16 +1470,16 @@
  },
  {
   "board": "mongodb",
-  "department": "People Team",
-  "id": "8403443",
-  "location": "United States",
-  "pay_summary": "54,000 - 106,000 USD",
-  "published_at": "2026-11-23T11:12:28-05:00",
+  "department": "Recruiting ",
+  "id": "8398664",
+  "location": "Dublin, Ireland",
+  "pay_summary": "",
+  "published_at": "2026-11-18T04:59:36-05:00",
   "source": "greenhouse",
-  "text_sha1": "fe59996bc49508eab018abcb0791898e651ac89a",
+  "text_sha1": "ab20c2b734562ee382085c14c3f6f514dd53bd14",
   "title": "GTM Recruiter, Contract",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8403443"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8398664"
  },
  {
   "board": "mongodb",
@@ -1536,19 +1549,6 @@
  {
   "board": "mongodb",
   "department": "Technical Support AMER",
-  "id": "8263092",
-  "location": "Toronto",
-  "pay_summary": "137,000 - 189,000 CAD",
-  "published_at": "2026-10-08T14:02:57-04:00",
-  "source": "greenhouse",
-  "text_sha1": "067fe5f665909ed4223179e5361dee35b53bbb26",
-  "title": "Lead, Technical Services",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092"
- },
- {
-  "board": "mongodb",
-  "department": "Technical Support AMER",
   "id": "8258712",
   "location": "New York City",
   "pay_summary": "106,000 - 209,000 USD",
@@ -1558,6 +1558,19 @@
   "title": "Lead, Technical Services",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8258712"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support AMER",
+  "id": "8263092",
+  "location": "Toronto",
+  "pay_summary": "137,000 - 189,000 CAD",
+  "published_at": "2026-10-08T14:02:57-04:00",
+  "source": "greenhouse",
+  "text_sha1": "067fe5f665909ed4223179e5361dee35b53bbb26",
+  "title": "Lead, Technical Services",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092"
  },
  {
   "board": "mongodb",
@@ -1653,19 +1666,6 @@
  {
   "board": "mongodb",
   "department": "Customer Strategy & Planning",
-  "id": "8325357",
-  "location": "New York City",
-  "pay_summary": "0 - 0 USD",
-  "published_at": "2026-11-03T14:37:47-05:00",
-  "source": "greenhouse",
-  "text_sha1": "b8f21263e37a6dbaba886a27f0305bdfe535f1d6",
-  "title": "Manager, Customer Success Operations",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8325357"
- },
- {
-  "board": "mongodb",
-  "department": "Customer Strategy & Planning",
   "id": "8383215",
   "location": "Dublin",
   "pay_summary": "",
@@ -1675,6 +1675,19 @@
   "title": "Manager, Customer Success Operations",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8383215"
+ },
+ {
+  "board": "mongodb",
+  "department": "Customer Strategy & Planning",
+  "id": "8325357",
+  "location": "New York City",
+  "pay_summary": "0 - 0 USD",
+  "published_at": "2026-11-03T14:37:47-05:00",
+  "source": "greenhouse",
+  "text_sha1": "b8f21263e37a6dbaba886a27f0305bdfe535f1d6",
+  "title": "Manager, Customer Success Operations",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8325357"
  },
  {
   "board": "mongodb",
@@ -1809,32 +1822,6 @@
  {
   "board": "mongodb",
   "department": "Sales Development",
-  "id": "8259884",
-  "location": "Austin",
-  "pay_summary": "110,000 - 110,000 USD",
-  "published_at": "2026-11-09T09:36:23-05:00",
-  "source": "greenhouse",
-  "text_sha1": "f29d6a6b88e95e23983a621de5ba67344d598941",
-  "title": "Manager, Sales Development",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8259884"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Development",
-  "id": "8286509",
-  "location": "S\u00e3o Paulo",
-  "pay_summary": "",
-  "published_at": "2026-11-10T15:24:07-05:00",
-  "source": "greenhouse",
-  "text_sha1": "e7e9c4e213ee6484c7e86f2704b7b590ca9bb273",
-  "title": "Manager, Sales Development",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8286509"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Development",
   "id": "8384213",
   "location": "Toronto",
   "pay_summary": "120,000 - 120,000 CAD",
@@ -1844,6 +1831,19 @@
   "title": "Manager, Sales Development",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8384213"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Development",
+  "id": "8259884",
+  "location": "Austin",
+  "pay_summary": "110,000 - 110,000 USD",
+  "published_at": "2026-11-09T09:36:23-05:00",
+  "source": "greenhouse",
+  "text_sha1": "f29d6a6b88e95e23983a621de5ba67344d598941",
+  "title": "Manager, Sales Development",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8259884"
  },
  {
   "board": "mongodb",
@@ -1861,6 +1861,19 @@
  {
   "board": "mongodb",
   "department": "Sales Development",
+  "id": "8286509",
+  "location": "S\u00e3o Paulo",
+  "pay_summary": "",
+  "published_at": "2026-11-10T15:24:07-05:00",
+  "source": "greenhouse",
+  "text_sha1": "e7e9c4e213ee6484c7e86f2704b7b590ca9bb273",
+  "title": "Manager, Sales Development",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8286509"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Development",
   "id": "8385839",
   "location": "Dublin, Ireland",
   "pay_summary": "",
@@ -1874,15 +1887,15 @@
  {
   "board": "mongodb",
   "department": "Site Reliability Engineering",
-  "id": "7818635",
-  "location": "Dublin",
+  "id": "7957589",
+  "location": "Cork",
   "pay_summary": "",
-  "published_at": "2026-04-15T11:35:04-04:00",
+  "published_at": "2026-05-26T09:43:54-04:00",
   "source": "greenhouse",
-  "text_sha1": "8a5c440c1687d1aacdd1dfae7aa067e238751451",
+  "text_sha1": "75ae0cc49eed33ff48e1c49e2ce4a4828e650eb2",
   "title": "Manager, Site Reliability Engineering - Storage Layer Service",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7818635"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7957589"
  },
  {
   "board": "mongodb",
@@ -1900,28 +1913,15 @@
  {
   "board": "mongodb",
   "department": "Site Reliability Engineering",
-  "id": "7957589",
-  "location": "Cork",
+  "id": "7818635",
+  "location": "Dublin",
   "pay_summary": "",
-  "published_at": "2026-05-26T09:43:54-04:00",
+  "published_at": "2026-04-15T11:35:04-04:00",
   "source": "greenhouse",
-  "text_sha1": "75ae0cc49eed33ff48e1c49e2ce4a4828e650eb2",
+  "text_sha1": "8a5c440c1687d1aacdd1dfae7aa067e238751451",
   "title": "Manager, Site Reliability Engineering - Storage Layer Service",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7957589"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, APAC",
-  "id": "8331143",
-  "location": "Singapore",
-  "pay_summary": "",
-  "published_at": "2026-10-29T05:23:15-04:00",
-  "source": "greenhouse",
-  "text_sha1": "c0ff876527e31c665e99cbf5c063d637537dd3d4",
-  "title": "Manager, Solutions Architecture",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8331143"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7818635"
  },
  {
   "board": "mongodb",
@@ -1935,6 +1935,19 @@
   "title": "Manager, Solutions Architecture",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304447"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, APAC",
+  "id": "8331143",
+  "location": "Singapore",
+  "pay_summary": "",
+  "published_at": "2026-10-29T05:23:15-04:00",
+  "source": "greenhouse",
+  "text_sha1": "c0ff876527e31c665e99cbf5c063d637537dd3d4",
+  "title": "Manager, Solutions Architecture",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8331143"
  },
  {
   "board": "mongodb",
@@ -2094,19 +2107,6 @@
  },
  {
   "board": "mongodb",
-  "department": "APAC Partner Specialists",
-  "id": "8205437",
-  "location": "Sydney",
-  "pay_summary": "",
-  "published_at": "2026-09-18T04:04:53-04:00",
-  "source": "greenhouse",
-  "text_sha1": "85caed90aae610745068687a77640d8ccfcfb9ba",
-  "title": "Principal Partner Specialist",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8205437"
- },
- {
-  "board": "mongodb",
   "department": "SI Partners",
   "id": "7887608",
   "location": "Berlin; Frankfurt; Munich; Stuttgart",
@@ -2117,6 +2117,19 @@
   "title": "Principal Partner Specialist",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7887608"
+ },
+ {
+  "board": "mongodb",
+  "department": "APAC Partner Specialists",
+  "id": "8205437",
+  "location": "Sydney",
+  "pay_summary": "",
+  "published_at": "2026-09-18T04:04:53-04:00",
+  "source": "greenhouse",
+  "text_sha1": "85caed90aae610745068687a77640d8ccfcfb9ba",
+  "title": "Principal Partner Specialist",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8205437"
  },
  {
   "board": "mongodb",
@@ -2329,19 +2342,6 @@
  {
   "board": "mongodb",
   "department": "Renewals",
-  "id": "8318375",
-  "location": "Mexico City",
-  "pay_summary": "",
-  "published_at": "2026-11-09T10:21:18-05:00",
-  "source": "greenhouse",
-  "text_sha1": "9887a546babd22b361fe22efc1d4b2e9d1219ec0",
-  "title": "Renewals Specialist",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
- },
- {
-  "board": "mongodb",
-  "department": "Renewals",
   "id": "8350841",
   "location": "Hong Kong",
   "pay_summary": "",
@@ -2351,6 +2351,19 @@
   "title": "Renewals Specialist",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8350841"
+ },
+ {
+  "board": "mongodb",
+  "department": "Renewals",
+  "id": "8318375",
+  "location": "Mexico City",
+  "pay_summary": "",
+  "published_at": "2026-11-09T10:21:18-05:00",
+  "source": "greenhouse",
+  "text_sha1": "9887a546babd22b361fe22efc1d4b2e9d1219ec0",
+  "title": "Renewals Specialist",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
  },
  {
   "board": "mongodb",
@@ -2484,19 +2497,6 @@
  },
  {
   "board": "mongodb",
-  "department": "PS Field Delivery",
-  "id": "8428072",
-  "location": "Mumbai",
-  "pay_summary": "",
-  "published_at": "2026-11-30T05:59:48-05:00",
-  "source": "greenhouse",
-  "text_sha1": "2bf6e8fc51b8e4de6d8ee3aea2fbca81ebcfec50",
-  "title": "Senior Consulting Engineer",
-  "updated_at": "2026-12-07T00:47:06-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8428072"
- },
- {
-  "board": "mongodb",
   "department": "PS Migration Factory",
   "id": "8173795",
   "location": "Germany",
@@ -2507,6 +2507,19 @@
   "title": "Senior Consulting Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8173795"
+ },
+ {
+  "board": "mongodb",
+  "department": "PS Field Delivery",
+  "id": "8428072",
+  "location": "Mumbai",
+  "pay_summary": "",
+  "published_at": "2026-11-30T05:59:48-05:00",
+  "source": "greenhouse",
+  "text_sha1": "2bf6e8fc51b8e4de6d8ee3aea2fbca81ebcfec50",
+  "title": "Senior Consulting Engineer",
+  "updated_at": "2026-12-07T00:47:06-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8428072"
  },
  {
   "board": "mongodb",
@@ -2549,19 +2562,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Analytics",
-  "id": "8328780",
-  "location": "Gurugram",
-  "pay_summary": "",
-  "published_at": "2026-11-05T07:07:35-05:00",
-  "source": "greenhouse",
-  "text_sha1": "cd6bb89e1ddb3b9d8cbcb730a75bc807c8b009ec",
-  "title": "Senior Data Analyst",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780"
- },
- {
-  "board": "mongodb",
   "department": "Analytics-Product",
   "id": "8224590",
   "location": "Gurugram",
@@ -2572,6 +2572,19 @@
   "title": "Senior Data Analyst",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8224590"
+ },
+ {
+  "board": "mongodb",
+  "department": "Analytics",
+  "id": "8328780",
+  "location": "Gurugram",
+  "pay_summary": "",
+  "published_at": "2026-11-05T07:07:35-05:00",
+  "source": "greenhouse",
+  "text_sha1": "cd6bb89e1ddb3b9d8cbcb730a75bc807c8b009ec",
+  "title": "Senior Data Analyst",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780"
  },
  {
   "board": "mongodb",
@@ -2614,19 +2627,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Engagement Managers APJ",
-  "id": "8236734",
-  "location": "Sydney",
-  "pay_summary": "",
-  "published_at": "2026-11-10T01:20:23-05:00",
-  "source": "greenhouse",
-  "text_sha1": "1986f379f1d8b830173958b969d9cc66cedb9d6d",
-  "title": "Senior Engagement Manager",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8236734"
- },
- {
-  "board": "mongodb",
   "department": "Engagement Manager AMER",
   "id": "8172986",
   "location": "Atlanta; New York City",
@@ -2637,6 +2637,19 @@
   "title": "Senior Engagement Manager",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8172986"
+ },
+ {
+  "board": "mongodb",
+  "department": "Engagement Managers APJ",
+  "id": "8236734",
+  "location": "Sydney",
+  "pay_summary": "",
+  "published_at": "2026-11-10T01:20:23-05:00",
+  "source": "greenhouse",
+  "text_sha1": "1986f379f1d8b830173958b969d9cc66cedb9d6d",
+  "title": "Senior Engagement Manager",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8236734"
  },
  {
   "board": "mongodb",
@@ -2680,19 +2693,6 @@
  {
   "board": "mongodb",
   "department": "Online Transaction Processing ",
-  "id": "8163002",
-  "location": "Ontario",
-  "pay_summary": "191,000 - 265,000 CAD",
-  "published_at": "2026-09-10T16:24:57-04:00",
-  "source": "greenhouse",
-  "text_sha1": "4ba2bd2574a5e0c8e05bf467b61ad3f952a3954c",
-  "title": "Senior Engineering Manager, Storage Execution",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8163002"
- },
- {
-  "board": "mongodb",
-  "department": "Online Transaction Processing ",
   "id": "8163000",
   "location": "United States",
   "pay_summary": "151,000 - 297,000 USD",
@@ -2702,6 +2702,19 @@
   "title": "Senior Engineering Manager, Storage Execution",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8163000"
+ },
+ {
+  "board": "mongodb",
+  "department": "Online Transaction Processing ",
+  "id": "8163002",
+  "location": "Ontario",
+  "pay_summary": "191,000 - 265,000 CAD",
+  "published_at": "2026-09-10T16:24:57-04:00",
+  "source": "greenhouse",
+  "text_sha1": "4ba2bd2574a5e0c8e05bf467b61ad3f952a3954c",
+  "title": "Senior Engineering Manager, Storage Execution",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8163002"
  },
  {
   "board": "mongodb",
@@ -2757,6 +2770,19 @@
  },
  {
   "board": "mongodb",
+  "department": "Sales Growth NAMER",
+  "id": "8097302",
+  "location": "New York City",
+  "pay_summary": "120,000 - 120,000 USD",
+  "published_at": "2026-08-14T16:38:53-04:00",
+  "source": "greenhouse",
+  "text_sha1": "68d852746ab3bc6bdfeabe0583c1abe1dfaf3b0a",
+  "title": "Senior Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8097302"
+ },
+ {
+  "board": "mongodb",
   "department": "Sales Growth EMEA",
   "id": "6582052",
   "location": "Stockholm",
@@ -2783,19 +2809,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "8175160",
-  "location": "San Francisco",
-  "pay_summary": "160,000 - 160,000 USD",
-  "published_at": "2026-09-02T19:22:05-04:00",
-  "source": "greenhouse",
-  "text_sha1": "df04f6a3da30d687f4a2c42d57ce69d1c0e77597",
-  "title": "Senior Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8175160"
- },
- {
-  "board": "mongodb",
   "department": "Sales APAC (India)",
   "id": "8081026",
   "location": "Mumbai",
@@ -2806,32 +2819,6 @@
   "title": "Senior Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8081026"
- },
- {
-  "board": "mongodb",
-  "department": "Sales APAC (ANZ)",
-  "id": "8229703",
-  "location": "Melbourne",
-  "pay_summary": "",
-  "published_at": "2026-09-30T10:35:44-04:00",
-  "source": "greenhouse",
-  "text_sha1": "c3063d18c15276296bbd1ec91ccee9e584e724a0",
-  "title": "Senior Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8229703"
- },
- {
-  "board": "mongodb",
-  "department": "Sales Growth NAMER",
-  "id": "8147949",
-  "location": "San Francisco",
-  "pay_summary": "160,000 - 160,000 USD",
-  "published_at": "2026-09-15T14:36:34-04:00",
-  "source": "greenhouse",
-  "text_sha1": "1be31df2f8f651fa15b159170e6e0dbc6774bfa5",
-  "title": "Senior Enterprise Account Executive, Growth",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8147949"
  },
  {
   "board": "mongodb",
@@ -2849,15 +2836,41 @@
  {
   "board": "mongodb",
   "department": "Sales Growth NAMER",
-  "id": "8097302",
-  "location": "New York City",
-  "pay_summary": "120,000 - 120,000 USD",
-  "published_at": "2026-08-14T16:38:53-04:00",
+  "id": "8147949",
+  "location": "San Francisco",
+  "pay_summary": "160,000 - 160,000 USD",
+  "published_at": "2026-09-15T14:36:34-04:00",
   "source": "greenhouse",
-  "text_sha1": "68d852746ab3bc6bdfeabe0583c1abe1dfaf3b0a",
+  "text_sha1": "1be31df2f8f651fa15b159170e6e0dbc6774bfa5",
   "title": "Senior Enterprise Account Executive, Growth",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8097302"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8147949"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales Growth NAMER",
+  "id": "8175160",
+  "location": "San Francisco",
+  "pay_summary": "160,000 - 160,000 USD",
+  "published_at": "2026-09-02T19:22:05-04:00",
+  "source": "greenhouse",
+  "text_sha1": "df04f6a3da30d687f4a2c42d57ce69d1c0e77597",
+  "title": "Senior Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8175160"
+ },
+ {
+  "board": "mongodb",
+  "department": "Sales APAC (ANZ)",
+  "id": "8229703",
+  "location": "Melbourne",
+  "pay_summary": "",
+  "published_at": "2026-09-30T10:35:44-04:00",
+  "source": "greenhouse",
+  "text_sha1": "c3063d18c15276296bbd1ec91ccee9e584e724a0",
+  "title": "Senior Enterprise Account Executive, Growth",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8229703"
  },
  {
   "board": "mongodb",
@@ -2887,16 +2900,16 @@
  },
  {
   "board": "mongodb",
-  "department": "FP&A - G&A & Corporate",
-  "id": "8237572",
-  "location": "Austin; New York City; Palo Alto; San Francisco",
-  "pay_summary": "0 - 0 USD",
-  "published_at": "2026-10-06T08:33:17-04:00",
+  "department": "FP&A - GTM",
+  "id": "8403104",
+  "location": "Dublin",
+  "pay_summary": "78,000 - 154,000 USD",
+  "published_at": "2026-11-19T13:42:36-05:00",
   "source": "greenhouse",
-  "text_sha1": "d8396329859de1991a561a44572d18232cda8a1a",
+  "text_sha1": "93674f1e4cd0e5b36dae4223e3d565425ec97ab0",
   "title": "Senior Financial Analyst",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8237572"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8403104"
  },
  {
   "board": "mongodb",
@@ -2913,16 +2926,16 @@
  },
  {
   "board": "mongodb",
-  "department": "FP&A - GTM",
-  "id": "8403104",
-  "location": "Dublin",
-  "pay_summary": "78,000 - 154,000 USD",
-  "published_at": "2026-11-19T13:42:36-05:00",
+  "department": "FP&A - G&A & Corporate",
+  "id": "8237572",
+  "location": "Austin; New York City; Palo Alto; San Francisco",
+  "pay_summary": "0 - 0 USD",
+  "published_at": "2026-10-06T08:33:17-04:00",
   "source": "greenhouse",
-  "text_sha1": "93674f1e4cd0e5b36dae4223e3d565425ec97ab0",
+  "text_sha1": "d8396329859de1991a561a44572d18232cda8a1a",
   "title": "Senior Financial Analyst",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8403104"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8237572"
  },
  {
   "board": "mongodb",
@@ -3265,19 +3278,6 @@
  {
   "board": "mongodb",
   "department": "Core Product Management",
-  "id": "7113803",
-  "location": "Dublin; Ireland",
-  "pay_summary": "",
-  "published_at": "2026-01-23T05:43:20-05:00",
-  "source": "greenhouse",
-  "text_sha1": "a069311194ed36197d96e0c6cf3025e6ec0150d2",
-  "title": "Senior Product Manager",
-  "updated_at": "2026-12-05T00:35:56-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
- },
- {
-  "board": "mongodb",
-  "department": "Core Product Management",
   "id": "8233734",
   "location": "Dublin, Ireland",
   "pay_summary": "",
@@ -3287,6 +3287,19 @@
   "title": "Senior Product Manager",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8233734"
+ },
+ {
+  "board": "mongodb",
+  "department": "Core Product Management",
+  "id": "7113803",
+  "location": "Dublin; Ireland",
+  "pay_summary": "",
+  "published_at": "2026-01-23T05:43:20-05:00",
+  "source": "greenhouse",
+  "text_sha1": "a069311194ed36197d96e0c6cf3025e6ec0150d2",
+  "title": "Senior Product Manager",
+  "updated_at": "2026-12-05T00:35:56-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7113803"
  },
  {
   "board": "mongodb",
@@ -3537,16 +3550,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Billing",
-  "id": "8435738",
-  "location": "Dublin",
+  "department": "Observability & Adoption Engineering",
+  "id": "8381944",
+  "location": "Dublin, Ireland",
   "pay_summary": "",
-  "published_at": "2026-12-03T07:22:59-05:00",
+  "published_at": "2026-11-17T05:26:04-05:00",
   "source": "greenhouse",
-  "text_sha1": "f11d215ce761e0e47661add22a3acb6ea45c2040",
+  "text_sha1": "0d2029c078a0d9762b95ca4c7f1ac96311fa7c5e",
   "title": "Senior Software Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8435738"
+  "updated_at": "2026-12-04T13:30:29-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381944"
  },
  {
   "board": "mongodb",
@@ -3560,6 +3573,32 @@
   "title": "Senior Software Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8300359"
+ },
+ {
+  "board": "mongodb",
+  "department": "Core Platforms",
+  "id": "8349265",
+  "location": "Dublin; Dublin, Ireland",
+  "pay_summary": "",
+  "published_at": "2026-11-18T09:38:36-05:00",
+  "source": "greenhouse",
+  "text_sha1": "dc0fd2dc1381b55eee47dbc95cb40e81f7bc9012",
+  "title": "Senior Software Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8349265"
+ },
+ {
+  "board": "mongodb",
+  "department": "Billing",
+  "id": "8435738",
+  "location": "Dublin",
+  "pay_summary": "",
+  "published_at": "2026-12-03T07:22:59-05:00",
+  "source": "greenhouse",
+  "text_sha1": "f11d215ce761e0e47661add22a3acb6ea45c2040",
+  "title": "Senior Software Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8435738"
  },
  {
   "board": "mongodb",
@@ -3589,16 +3628,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Core Platforms",
-  "id": "8349265",
-  "location": "Dublin; Dublin, Ireland",
-  "pay_summary": "",
-  "published_at": "2026-11-18T09:38:36-05:00",
+  "department": "Durability and Availability",
+  "id": "7870848",
+  "location": "New York City",
+  "pay_summary": "101,000 - 273,000 USD",
+  "published_at": "2026-11-25T16:36:02-05:00",
   "source": "greenhouse",
-  "text_sha1": "dc0fd2dc1381b55eee47dbc95cb40e81f7bc9012",
+  "text_sha1": "a6652871c363cffd317f22a8f27fb70925d0fd05",
   "title": "Senior Software Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8349265"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7870848"
  },
  {
   "board": "mongodb",
@@ -3612,32 +3651,6 @@
   "title": "Senior Software Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8395701"
- },
- {
-  "board": "mongodb",
-  "department": "Observability & Adoption Engineering",
-  "id": "8381944",
-  "location": "Dublin, Ireland",
-  "pay_summary": "",
-  "published_at": "2026-11-17T05:26:04-05:00",
-  "source": "greenhouse",
-  "text_sha1": "0d2029c078a0d9762b95ca4c7f1ac96311fa7c5e",
-  "title": "Senior Software Engineer",
-  "updated_at": "2026-12-04T13:30:29-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381944"
- },
- {
-  "board": "mongodb",
-  "department": "Durability and Availability",
-  "id": "7870848",
-  "location": "New York City",
-  "pay_summary": "101,000 - 273,000 USD",
-  "published_at": "2026-11-25T16:36:02-05:00",
-  "source": "greenhouse",
-  "text_sha1": "a6652871c363cffd317f22a8f27fb70925d0fd05",
-  "title": "Senior Software Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7870848"
  },
  {
   "board": "mongodb",
@@ -3720,19 +3733,6 @@
  {
   "board": "mongodb",
   "department": "Billing",
-  "id": "8397701",
-  "location": "Toronto; Vancouver",
-  "pay_summary": "158,000 - 220,000 CAD",
-  "published_at": "2026-11-18T17:08:44-05:00",
-  "source": "greenhouse",
-  "text_sha1": "f34a668eedf3e982863adc7f6fe3b2b1da58fe14",
-  "title": "Senior Software Engineer, Cloud Payments",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8397701"
- },
- {
-  "board": "mongodb",
-  "department": "Billing",
   "id": "8397699",
   "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
   "pay_summary": "126,000 - 248,000 USD",
@@ -3742,6 +3742,19 @@
   "title": "Senior Software Engineer, Cloud Payments",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699"
+ },
+ {
+  "board": "mongodb",
+  "department": "Billing",
+  "id": "8397701",
+  "location": "Toronto; Vancouver",
+  "pay_summary": "158,000 - 220,000 CAD",
+  "published_at": "2026-11-18T17:08:44-05:00",
+  "source": "greenhouse",
+  "text_sha1": "f34a668eedf3e982863adc7f6fe3b2b1da58fe14",
+  "title": "Senior Software Engineer, Cloud Payments",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8397701"
  },
  {
   "board": "mongodb",
@@ -3759,19 +3772,6 @@
  {
   "board": "mongodb",
   "department": "Online Transaction Processing ",
-  "id": "8221182",
-  "location": "United States",
-  "pay_summary": "101,000 - 273,000 USD",
-  "published_at": "2026-09-24T14:25:42-04:00",
-  "source": "greenhouse",
-  "text_sha1": "8528aa90ab255127aa8a797565aa4dc8e8ccd17e",
-  "title": "Senior Software Engineer, Cluster Scalability",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8221182"
- },
- {
-  "board": "mongodb",
-  "department": "Online Transaction Processing ",
   "id": "8221184",
   "location": "British Columbia; Ontario",
   "pay_summary": "158,000 - 220,000 CAD",
@@ -3781,6 +3781,19 @@
   "title": "Senior Software Engineer, Cluster Scalability",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8221184"
+ },
+ {
+  "board": "mongodb",
+  "department": "Online Transaction Processing ",
+  "id": "8221182",
+  "location": "United States",
+  "pay_summary": "101,000 - 273,000 USD",
+  "published_at": "2026-09-24T14:25:42-04:00",
+  "source": "greenhouse",
+  "text_sha1": "8528aa90ab255127aa8a797565aa4dc8e8ccd17e",
+  "title": "Senior Software Engineer, Cluster Scalability",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8221182"
  },
  {
   "board": "mongodb",
@@ -3824,19 +3837,6 @@
  {
   "board": "mongodb",
   "department": "Site Reliability Engineering",
-  "id": "7727910",
-  "location": "Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC",
-  "pay_summary": "127,000 - 249,000 USD",
-  "published_at": "2026-06-17T17:51:18-04:00",
-  "source": "greenhouse",
-  "text_sha1": "630bf33dabef38c0b2b535583a10c9325e51e2f1",
-  "title": "Senior Software Engineer, Deployments",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910"
- },
- {
-  "board": "mongodb",
-  "department": "Site Reliability Engineering",
   "id": "7727913",
   "location": "Toronto",
   "pay_summary": "144,000 - 200,000 CAD",
@@ -3846,6 +3846,19 @@
   "title": "Senior Software Engineer, Deployments",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7727913"
+ },
+ {
+  "board": "mongodb",
+  "department": "Site Reliability Engineering",
+  "id": "7727910",
+  "location": "Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC",
+  "pay_summary": "127,000 - 249,000 USD",
+  "published_at": "2026-06-17T17:51:18-04:00",
+  "source": "greenhouse",
+  "text_sha1": "630bf33dabef38c0b2b535583a10c9325e51e2f1",
+  "title": "Senior Software Engineer, Deployments",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910"
  },
  {
   "board": "mongodb",
@@ -3863,19 +3876,6 @@
  {
   "board": "mongodb",
   "department": "App Modernization PM",
-  "id": "7392902",
-  "location": "Cork, Ireland; Dublin, Ireland",
-  "pay_summary": "",
-  "published_at": "2025-11-20T04:33:51-05:00",
-  "source": "greenhouse",
-  "text_sha1": "843b5615811052007afab342c1f9d4435f1a44e6",
-  "title": "Senior Software Engineer, Forward Deployed AI Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7392902"
- },
- {
-  "board": "mongodb",
-  "department": "App Modernization PM",
   "id": "7590735",
   "location": "Ireland",
   "pay_summary": "",
@@ -3885,6 +3885,19 @@
   "title": "Senior Software Engineer, Forward Deployed AI Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=7590735"
+ },
+ {
+  "board": "mongodb",
+  "department": "App Modernization PM",
+  "id": "7392902",
+  "location": "Cork, Ireland; Dublin, Ireland",
+  "pay_summary": "",
+  "published_at": "2025-11-20T04:33:51-05:00",
+  "source": "greenhouse",
+  "text_sha1": "843b5615811052007afab342c1f9d4435f1a44e6",
+  "title": "Senior Software Engineer, Forward Deployed AI Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7392902"
  },
  {
   "board": "mongodb",
@@ -3967,6 +3980,19 @@
  {
   "board": "mongodb",
   "department": "Solutions Architecture, Growth EMEA",
+  "id": "8419313",
+  "location": "Paris",
+  "pay_summary": "",
+  "published_at": "2026-11-27T05:16:50-05:00",
+  "source": "greenhouse",
+  "text_sha1": "e75681a625dfbb177fda43d4620b9ed74d0b2d2d",
+  "title": "Senior Solutions Architect",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419313"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, Growth EMEA",
   "id": "8419289",
   "location": "London",
   "pay_summary": "",
@@ -3976,6 +4002,32 @@
   "title": "Senior Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8419289"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, APAC",
+  "id": "8399277",
+  "location": "Beijing",
+  "pay_summary": "",
+  "published_at": "2026-11-19T03:05:59-05:00",
+  "source": "greenhouse",
+  "text_sha1": "1f204fac27b040d1339c1eb41863452888f79bc5",
+  "title": "Senior Solutions Architect",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8399277"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, Growth EMEA",
+  "id": "8419307",
+  "location": "Germany",
+  "pay_summary": "",
+  "published_at": "2026-11-27T08:27:20-05:00",
+  "source": "greenhouse",
+  "text_sha1": "c23db7cde20eaf5cf75f1816ac1999645551c6fa",
+  "title": "Senior Solutions Architect",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419307"
  },
  {
   "board": "mongodb",
@@ -3992,55 +4044,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture, APAC",
-  "id": "8055422",
-  "location": "Mumbai",
+  "department": "Solutions Architecture",
+  "id": "8345848",
+  "location": "London",
   "pay_summary": "",
-  "published_at": "2026-07-13T05:24:35-04:00",
+  "published_at": "2026-11-02T07:58:00-05:00",
   "source": "greenhouse",
-  "text_sha1": "f09fb6f40c15d42264b65e4279966701dcba1f88",
+  "text_sha1": "f6ee83938b636719b1fff76b8e7c534f95367397",
   "title": "Senior Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8055422"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Partners",
-  "id": "8120181",
-  "location": "Tokyo",
-  "pay_summary": "",
-  "published_at": "2026-08-25T10:44:32-04:00",
-  "source": "greenhouse",
-  "text_sha1": "6f327a4cd9ba873c0b9598967773dec19080f918",
-  "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8120181"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Growth EMEA",
-  "id": "8053142",
-  "location": "Warsaw",
-  "pay_summary": "287,000 - 426,000 PLN",
-  "published_at": "2026-07-09T10:58:31-04:00",
-  "source": "greenhouse",
-  "text_sha1": "68607c63e9dd28fbabf9571a5ec49086f9ea4f91",
-  "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8053142"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Growth EMEA",
-  "id": "8433616",
-  "location": "Barcelona",
-  "pay_summary": "",
-  "published_at": "2026-12-04T11:10:36-05:00",
-  "source": "greenhouse",
-  "text_sha1": "ab0743475cab2a62021b6b22daa3187537a067d3",
-  "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-04T11:10:37-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8433616"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8345848"
  },
  {
   "board": "mongodb",
@@ -4058,6 +4071,19 @@
  {
   "board": "mongodb",
   "department": "Solutions Architecture, APAC",
+  "id": "8262059",
+  "location": "Tokyo",
+  "pay_summary": "",
+  "published_at": "2026-12-03T17:38:07-05:00",
+  "source": "greenhouse",
+  "text_sha1": "c9174ced683ae07291f301feff8cde56b906f5db",
+  "title": "Senior Solutions Architect",
+  "updated_at": "2026-12-03T17:38:07-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8262059"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, APAC",
   "id": "7157100",
   "location": "Beijing",
   "pay_summary": "",
@@ -4071,28 +4097,41 @@
  {
   "board": "mongodb",
   "department": "Solutions Architecture, Growth EMEA",
-  "id": "8419313",
-  "location": "Paris",
-  "pay_summary": "",
-  "published_at": "2026-11-27T05:16:50-05:00",
+  "id": "8053142",
+  "location": "Warsaw",
+  "pay_summary": "287,000 - 426,000 PLN",
+  "published_at": "2026-07-09T10:58:31-04:00",
   "source": "greenhouse",
-  "text_sha1": "e75681a625dfbb177fda43d4620b9ed74d0b2d2d",
+  "text_sha1": "68607c63e9dd28fbabf9571a5ec49086f9ea4f91",
   "title": "Senior Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419313"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8053142"
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture",
-  "id": "8345848",
-  "location": "London",
+  "department": "Solutions Architecture, APAC",
+  "id": "8055422",
+  "location": "Mumbai",
   "pay_summary": "",
-  "published_at": "2026-11-02T07:58:00-05:00",
+  "published_at": "2026-07-13T05:24:35-04:00",
   "source": "greenhouse",
-  "text_sha1": "f6ee83938b636719b1fff76b8e7c534f95367397",
+  "text_sha1": "f09fb6f40c15d42264b65e4279966701dcba1f88",
   "title": "Senior Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8345848"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8055422"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, Growth EMEA",
+  "id": "8381869",
+  "location": "Tel Aviv",
+  "pay_summary": "",
+  "published_at": "2026-11-12T07:07:17-05:00",
+  "source": "greenhouse",
+  "text_sha1": "ec6704762ef5763a4da1ecf7707e908c9b997b30",
+  "title": "Senior Solutions Architect",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381869"
  },
  {
   "board": "mongodb",
@@ -4123,67 +4162,28 @@
  {
   "board": "mongodb",
   "department": "Solutions Architecture, Growth EMEA",
-  "id": "8419307",
-  "location": "Germany",
+  "id": "8433616",
+  "location": "Barcelona",
   "pay_summary": "",
-  "published_at": "2026-11-27T08:27:20-05:00",
+  "published_at": "2026-12-04T11:10:36-05:00",
   "source": "greenhouse",
-  "text_sha1": "c23db7cde20eaf5cf75f1816ac1999645551c6fa",
+  "text_sha1": "ab0743475cab2a62021b6b22daa3187537a067d3",
   "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419307"
+  "updated_at": "2026-12-04T11:10:37-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8433616"
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture, APAC",
-  "id": "8399277",
-  "location": "Beijing",
-  "pay_summary": "",
-  "published_at": "2026-11-19T03:05:59-05:00",
-  "source": "greenhouse",
-  "text_sha1": "1f204fac27b040d1339c1eb41863452888f79bc5",
-  "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8399277"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Growth EMEA",
-  "id": "8381869",
-  "location": "Tel Aviv",
-  "pay_summary": "",
-  "published_at": "2026-11-12T07:07:17-05:00",
-  "source": "greenhouse",
-  "text_sha1": "ec6704762ef5763a4da1ecf7707e908c9b997b30",
-  "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381869"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, APAC",
-  "id": "8262059",
+  "department": "Solutions Architecture, Partners",
+  "id": "8120181",
   "location": "Tokyo",
   "pay_summary": "",
-  "published_at": "2026-12-03T17:38:07-05:00",
+  "published_at": "2026-08-25T10:44:32-04:00",
   "source": "greenhouse",
-  "text_sha1": "c9174ced683ae07291f301feff8cde56b906f5db",
+  "text_sha1": "6f327a4cd9ba873c0b9598967773dec19080f918",
   "title": "Senior Solutions Architect",
-  "updated_at": "2026-12-03T17:38:07-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8262059"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture",
-  "id": "8404811",
-  "location": "Brazil; Mexico; Mexico City",
-  "pay_summary": "",
-  "published_at": "2026-11-20T15:30:38-05:00",
-  "source": "greenhouse",
-  "text_sha1": "f509d25e54798776dbed3f8256225acdc6c580be",
-  "title": "Senior Solutions Architect - Application Modernisation",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8404811"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8120181"
  },
  {
   "board": "mongodb",
@@ -4197,6 +4197,19 @@
   "title": "Senior Solutions Architect - Application Modernisation",
   "updated_at": "2026-12-04T09:58:40-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8401912"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture",
+  "id": "8404811",
+  "location": "Brazil; Mexico; Mexico City",
+  "pay_summary": "",
+  "published_at": "2026-11-20T15:30:38-05:00",
+  "source": "greenhouse",
+  "text_sha1": "f509d25e54798776dbed3f8256225acdc6c580be",
+  "title": "Senior Solutions Architect - Application Modernisation",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8404811"
  },
  {
   "board": "mongodb",
@@ -4226,42 +4239,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture",
-  "id": "8054272",
-  "location": "Toronto",
-  "pay_summary": "130,000 - 180,000 CAD",
-  "published_at": "2026-07-13T11:33:18-04:00",
+  "department": "Solutions Architecture, LATAM",
+  "id": "8230800",
+  "location": "S\u00e3o Paulo",
+  "pay_summary": "",
+  "published_at": "2026-10-13T13:08:23-04:00",
   "source": "greenhouse",
-  "text_sha1": "6083781bc95bf8b140fa40f61ae68645f4efe900",
+  "text_sha1": "a20811be9afd3c706c1edd6ecb9a1a0e53e1465b",
   "title": "Senior Solutions Architect (Pre-Sales)",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8054272"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Growth NA",
-  "id": "8152813",
-  "location": "Austin; Dallas; Houston",
-  "pay_summary": "104,000 - 204,000 USD",
-  "published_at": "2026-08-26T10:43:47-04:00",
-  "source": "greenhouse",
-  "text_sha1": "3de320acf356c764a9512882a4b9fbc0eb27b05f",
-  "title": "Senior Solutions Architect (Pre-Sales)",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8152813"
- },
- {
-  "board": "mongodb",
-  "department": "Solutions Architecture, Growth NA",
-  "id": "8314053",
-  "location": "Detroit",
-  "pay_summary": "0 - 0 USD",
-  "published_at": "2026-11-13T11:59:05-05:00",
-  "source": "greenhouse",
-  "text_sha1": "389bca2c265502d5bc23c9ca7149238b8eaf2d85",
-  "title": "Senior Solutions Architect (Pre-Sales)",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8314053"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8230800"
  },
  {
   "board": "mongodb",
@@ -4278,19 +4265,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture, LATAM",
-  "id": "8230800",
-  "location": "S\u00e3o Paulo",
-  "pay_summary": "",
-  "published_at": "2026-10-13T13:08:23-04:00",
-  "source": "greenhouse",
-  "text_sha1": "a20811be9afd3c706c1edd6ecb9a1a0e53e1465b",
-  "title": "Senior Solutions Architect (Pre-Sales)",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8230800"
- },
- {
-  "board": "mongodb",
   "department": "Solutions Architecture",
   "id": "8381821",
   "location": "Atlanta; Charlotte; Miami; Orlando; Raleigh",
@@ -4301,6 +4275,45 @@
   "title": "Senior Solutions Architect (Pre-Sales)",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8381821"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, Growth NA",
+  "id": "8314053",
+  "location": "Detroit",
+  "pay_summary": "0 - 0 USD",
+  "published_at": "2026-11-13T11:59:05-05:00",
+  "source": "greenhouse",
+  "text_sha1": "389bca2c265502d5bc23c9ca7149238b8eaf2d85",
+  "title": "Senior Solutions Architect (Pre-Sales)",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8314053"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture, Growth NA",
+  "id": "8152813",
+  "location": "Austin; Dallas; Houston",
+  "pay_summary": "104,000 - 204,000 USD",
+  "published_at": "2026-08-26T10:43:47-04:00",
+  "source": "greenhouse",
+  "text_sha1": "3de320acf356c764a9512882a4b9fbc0eb27b05f",
+  "title": "Senior Solutions Architect (Pre-Sales)",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8152813"
+ },
+ {
+  "board": "mongodb",
+  "department": "Solutions Architecture",
+  "id": "8054272",
+  "location": "Toronto",
+  "pay_summary": "130,000 - 180,000 CAD",
+  "published_at": "2026-07-13T11:33:18-04:00",
+  "source": "greenhouse",
+  "text_sha1": "6083781bc95bf8b140fa40f61ae68645f4efe900",
+  "title": "Senior Solutions Architect (Pre-Sales)",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8054272"
  },
  {
   "board": "mongodb",
@@ -4447,19 +4460,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Technical Support APAC",
-  "id": "8205442",
-  "location": "Tokyo",
-  "pay_summary": "",
-  "published_at": "2026-10-13T00:15:16-04:00",
-  "source": "greenhouse",
-  "text_sha1": "e52f874c786d828f080ba1d28669d03b9d6b8330",
-  "title": "Senior Technical Services Engineer",
-  "updated_at": "2026-12-04T00:52:49-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8205442"
- },
- {
-  "board": "mongodb",
   "department": "Technical Support AMER",
   "id": "8114232",
   "location": "Mexico City",
@@ -4470,6 +4470,19 @@
   "title": "Senior Technical Services Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8114232"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support APAC",
+  "id": "8205442",
+  "location": "Tokyo",
+  "pay_summary": "",
+  "published_at": "2026-10-13T00:15:16-04:00",
+  "source": "greenhouse",
+  "text_sha1": "e52f874c786d828f080ba1d28669d03b9d6b8330",
+  "title": "Senior Technical Services Engineer",
+  "updated_at": "2026-12-04T00:52:49-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8205442"
  },
  {
   "board": "mongodb",
@@ -4591,19 +4604,6 @@
  {
   "board": "mongodb",
   "department": "App Modernization ENG",
-  "id": "8406857",
-  "location": "Ontario",
-  "pay_summary": "106,000 - 190,000 USD",
-  "published_at": "2026-11-20T14:03:03-05:00",
-  "source": "greenhouse",
-  "text_sha1": "16b66b072085ca919a9aaf093cf8136f80d0b046",
-  "title": "Software Engineer 3, Agentic Integrations",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857"
- },
- {
-  "board": "mongodb",
-  "department": "App Modernization ENG",
   "id": "8406812",
   "location": "United States",
   "pay_summary": "106,000 - 190,000 USD",
@@ -4626,6 +4626,19 @@
   "title": "Software Engineer 3, Agentic Integrations",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102"
+ },
+ {
+  "board": "mongodb",
+  "department": "App Modernization ENG",
+  "id": "8406857",
+  "location": "Ontario",
+  "pay_summary": "106,000 - 190,000 USD",
+  "published_at": "2026-11-20T14:03:03-05:00",
+  "source": "greenhouse",
+  "text_sha1": "16b66b072085ca919a9aaf093cf8136f80d0b046",
+  "title": "Software Engineer 3, Agentic Integrations",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8406857"
  },
  {
   "board": "mongodb",
@@ -4747,19 +4760,6 @@
  {
   "board": "mongodb",
   "department": "Identity and Access Management",
-  "id": "8313374",
-  "location": "Toronto",
-  "pay_summary": "122,000 - 170,000 CAD",
-  "published_at": "2026-10-27T15:42:29-04:00",
-  "source": "greenhouse",
-  "text_sha1": "76ff006b4efe5f6fca2cf3d616e3b8b17b4454bb",
-  "title": "Software Engineer 3, Identity and Access Management",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8313374"
- },
- {
-  "board": "mongodb",
-  "department": "Identity and Access Management",
   "id": "8414057",
   "location": "Dublin, Ireland",
   "pay_summary": "",
@@ -4769,6 +4769,19 @@
   "title": "Software Engineer 3, Identity and Access Management",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8414057"
+ },
+ {
+  "board": "mongodb",
+  "department": "Identity and Access Management",
+  "id": "8313374",
+  "location": "Toronto",
+  "pay_summary": "122,000 - 170,000 CAD",
+  "published_at": "2026-10-27T15:42:29-04:00",
+  "source": "greenhouse",
+  "text_sha1": "76ff006b4efe5f6fca2cf3d616e3b8b17b4454bb",
+  "title": "Software Engineer 3, Identity and Access Management",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8313374"
  },
  {
   "board": "mongodb",
@@ -4824,29 +4837,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Solutions Architecture, Growth EMEA",
-  "id": "8170615",
-  "location": "Germany",
-  "pay_summary": "",
-  "published_at": "2026-09-02T12:49:37-04:00",
-  "source": "greenhouse",
-  "text_sha1": "e88472d44d06f94035cffdf6bc5ec7103a256fb1",
-  "title": "Solutions Architect",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8170615"
- },
- {
-  "board": "mongodb",
   "department": "Scaled Solutions Architecture",
-  "id": "8418729",
-  "location": "Mumbai",
+  "id": "8419377",
+  "location": "Dublin",
   "pay_summary": "",
-  "published_at": "2026-11-26T06:53:54-05:00",
+  "published_at": "2026-12-02T05:29:05-05:00",
   "source": "greenhouse",
-  "text_sha1": "5d96bfa53afa48dd08a7c7268085584d1a29ffba",
+  "text_sha1": "fac9c54d41701683d4ee9bf56db4088c1c39de22",
   "title": "Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8418729"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419377"
  },
  {
   "board": "mongodb",
@@ -4876,16 +4876,29 @@
  },
  {
   "board": "mongodb",
-  "department": "Scaled Solutions Architecture",
-  "id": "8419377",
-  "location": "Dublin",
+  "department": "Solutions Architecture, Growth EMEA",
+  "id": "8170615",
+  "location": "Germany",
   "pay_summary": "",
-  "published_at": "2026-12-02T05:29:05-05:00",
+  "published_at": "2026-09-02T12:49:37-04:00",
   "source": "greenhouse",
-  "text_sha1": "fac9c54d41701683d4ee9bf56db4088c1c39de22",
+  "text_sha1": "e88472d44d06f94035cffdf6bc5ec7103a256fb1",
   "title": "Solutions Architect",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8419377"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8170615"
+ },
+ {
+  "board": "mongodb",
+  "department": "Scaled Solutions Architecture",
+  "id": "8418729",
+  "location": "Mumbai",
+  "pay_summary": "",
+  "published_at": "2026-11-26T06:53:54-05:00",
+  "source": "greenhouse",
+  "text_sha1": "5d96bfa53afa48dd08a7c7268085584d1a29ffba",
+  "title": "Solutions Architect",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8418729"
  },
  {
   "board": "mongodb",
@@ -4994,19 +5007,6 @@
  {
   "board": "mongodb",
   "department": "App Modernization ENG",
-  "id": "7523861",
-  "location": "Gurugram",
-  "pay_summary": "",
-  "published_at": "2026-08-31T23:51:51-04:00",
-  "source": "greenhouse",
-  "text_sha1": "f20dc0d1321fd5bd6dd8b92fb99c1afe5a9dc3dc",
-  "title": "Staff Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=7523861"
- },
- {
-  "board": "mongodb",
-  "department": "App Modernization ENG",
   "id": "8206794",
   "location": "Gurugram",
   "pay_summary": "",
@@ -5016,6 +5016,19 @@
   "title": "Staff Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8206794"
+ },
+ {
+  "board": "mongodb",
+  "department": "App Modernization ENG",
+  "id": "7523861",
+  "location": "Gurugram",
+  "pay_summary": "",
+  "published_at": "2026-08-31T23:51:51-04:00",
+  "source": "greenhouse",
+  "text_sha1": "f20dc0d1321fd5bd6dd8b92fb99c1afe5a9dc3dc",
+  "title": "Staff Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=7523861"
  },
  {
   "board": "mongodb",
@@ -5332,19 +5345,6 @@
  {
   "board": "mongodb",
   "department": "Early Talent Recruiting",
-  "id": "8381898",
-  "location": "Gurugram",
-  "pay_summary": "",
-  "published_at": "2026-11-16T05:54:37-05:00",
-  "source": "greenhouse",
-  "text_sha1": "bbf8291cefacfee53ef62eec5a181dbe6a8f22e0",
-  "title": "Talent Discovery Sourcer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381898"
- },
- {
-  "board": "mongodb",
-  "department": "Early Talent Recruiting",
   "id": "8381920",
   "location": "United States",
   "pay_summary": "48,000 - 94,000 USD",
@@ -5354,6 +5354,19 @@
   "title": "Talent Discovery Sourcer",
   "updated_at": "2026-12-03T16:49:09-05:00",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8381920"
+ },
+ {
+  "board": "mongodb",
+  "department": "Early Talent Recruiting",
+  "id": "8381898",
+  "location": "Gurugram",
+  "pay_summary": "",
+  "published_at": "2026-11-16T05:54:37-05:00",
+  "source": "greenhouse",
+  "text_sha1": "bbf8291cefacfee53ef62eec5a181dbe6a8f22e0",
+  "title": "Talent Discovery Sourcer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8381898"
  },
  {
   "board": "mongodb",
@@ -5370,19 +5383,6 @@
  },
  {
   "board": "mongodb",
-  "department": "Recruiting ",
-  "id": "8398670",
-  "location": "Dublin, Ireland; Ireland",
-  "pay_summary": "",
-  "published_at": "2026-11-18T06:48:07-05:00",
-  "source": "greenhouse",
-  "text_sha1": "a340a8e8d18f51bc3b09d531c2fdddaed7c843b4",
-  "title": "Technical Recruiter, Contract",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
- },
- {
-  "board": "mongodb",
   "department": "People Team",
   "id": "8403216",
   "location": "United States",
@@ -5396,16 +5396,68 @@
  },
  {
   "board": "mongodb",
-  "department": "Technical Support EMEA",
-  "id": "8245668",
-  "location": "Dublin, Ireland",
+  "department": "Recruiting ",
+  "id": "8398670",
+  "location": "Dublin, Ireland; Ireland",
   "pay_summary": "",
-  "published_at": "2026-10-14T08:58:08-04:00",
+  "published_at": "2026-11-18T06:48:07-05:00",
   "source": "greenhouse",
-  "text_sha1": "999287a48cb83deb2a6c022dd98e25d501bc0809",
+  "text_sha1": "a340a8e8d18f51bc3b09d531c2fdddaed7c843b4",
+  "title": "Technical Recruiter, Contract",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support Partners & Migrations",
+  "id": "8250236",
+  "location": "Sydney",
+  "pay_summary": "",
+  "published_at": "2026-10-08T23:42:43-04:00",
+  "source": "greenhouse",
+  "text_sha1": "7d368feda74e55cff1889cae71f7a8c236ca098b",
   "title": "Technical Services Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8245668"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8250236"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support APAC",
+  "id": "8383063",
+  "location": "Bengaluru; Gurugram",
+  "pay_summary": "",
+  "published_at": "2026-11-12T10:18:56-05:00",
+  "source": "greenhouse",
+  "text_sha1": "e44d0e5b0a52c29c677c4f6de7b5108a9a6d4a50",
+  "title": "Technical Services Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383063"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support AMER",
+  "id": "8383136",
+  "location": "Mexico City",
+  "pay_summary": "",
+  "published_at": "2026-11-12T10:44:39-05:00",
+  "source": "greenhouse",
+  "text_sha1": "9b0a32b34d3c988201d809d8ec87c894f4f4f4fc",
+  "title": "Technical Services Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383136"
+ },
+ {
+  "board": "mongodb",
+  "department": "Technical Support APAC",
+  "id": "8007613",
+  "location": "Bengaluru",
+  "pay_summary": "",
+  "published_at": "2026-06-23T05:26:46-04:00",
+  "source": "greenhouse",
+  "text_sha1": "1368851df7461caf726e1c268d6f6f6cb7d39c0d",
+  "title": "Technical Services Engineer",
+  "updated_at": "2026-12-03T16:49:09-05:00",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
  },
  {
   "board": "mongodb",
@@ -5435,55 +5487,16 @@
  },
  {
   "board": "mongodb",
-  "department": "Technical Support APAC",
-  "id": "8007613",
-  "location": "Bengaluru",
+  "department": "Technical Support EMEA",
+  "id": "8245668",
+  "location": "Dublin, Ireland",
   "pay_summary": "",
-  "published_at": "2026-06-23T05:26:46-04:00",
+  "published_at": "2026-10-14T08:58:08-04:00",
   "source": "greenhouse",
-  "text_sha1": "1368851df7461caf726e1c268d6f6f6cb7d39c0d",
+  "text_sha1": "999287a48cb83deb2a6c022dd98e25d501bc0809",
   "title": "Technical Services Engineer",
   "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
- },
- {
-  "board": "mongodb",
-  "department": "Technical Support AMER",
-  "id": "8383136",
-  "location": "Mexico City",
-  "pay_summary": "",
-  "published_at": "2026-11-12T10:44:39-05:00",
-  "source": "greenhouse",
-  "text_sha1": "9b0a32b34d3c988201d809d8ec87c894f4f4f4fc",
-  "title": "Technical Services Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383136"
- },
- {
-  "board": "mongodb",
-  "department": "Technical Support Partners & Migrations",
-  "id": "8250236",
-  "location": "Sydney",
-  "pay_summary": "",
-  "published_at": "2026-10-08T23:42:43-04:00",
-  "source": "greenhouse",
-  "text_sha1": "7d368feda74e55cff1889cae71f7a8c236ca098b",
-  "title": "Technical Services Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8250236"
- },
- {
-  "board": "mongodb",
-  "department": "Technical Support APAC",
-  "id": "8383063",
-  "location": "Bengaluru; Gurugram",
-  "pay_summary": "",
-  "published_at": "2026-11-12T10:18:56-05:00",
-  "source": "greenhouse",
-  "text_sha1": "e44d0e5b0a52c29c677c4f6de7b5108a9a6d4a50",
-  "title": "Technical Services Engineer",
-  "updated_at": "2026-12-03T16:49:09-05:00",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383063"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8245668"
  },
  {
   "board": "mongodb",
