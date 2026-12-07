@@ -1,0 +1,76 @@
+About the Team
+
+The Cloud Infrastructure Engineering team builds and manages the foundational blocks of ClickHouse Cloud data plane end-to-end. This includes compute, networking, security, and a multi-cloud, multi-region architecture that provides a reliable and scalable managed ClickHouse experience for ClickHouse Cloud customers. Our team is looking for highly skilled and experienced cloud infrastructure software engineers to join our team, who will be responsible for designing, deploying, and maintaining our infrastructure.
+
+What will you do?
+
+ - Architect and build a robust, scalable, and highly available distributed infrastructure.
+
+ - Build a cutting-edge cloud-native platform on top of the public cloud, and automate our cloud resource management.
+
+ - Execute high-impact infrastructure optimization initiatives across compute, storage, and networking.
+
+ - Collaborate with the ClickHouse engineering teams to develop high-performance, reliable, and cost-effective solutions for our SaaS platform.
+
+ - Optimize cost efficiency systematically through the implementation of distributed systems and industry best practices.
+
+ - Partner with business stakeholders to design and construct tooling for cost efficiency insights.
+
+About you:
+
+ - 5+ years of relevant software development industry experience building and operating scalable, fault-tolerant, distributed systems.
+
+ - Software development experience in Go, C/C++, Java, or another OOP language.
+
+ - Experience with cloud technologies such as AWS, Azure, or GCP, including infrastructure-as-code (IaC) tools such as Terraform or CloudFormation.
+
+ - Experience developing cloud infrastructure services, preferably with Kubernetes.
+
+ - Experience developing cloud native edge or service mesh services, preferably with envoy and Istio.
+
+ - Experience leading and shipping large scope technical projects in collaboration with multiple experienced engineers.
+
+ - Understanding of network topologies, protocols, and security principles, such as VPNs, firewalls, and load balancers.
+
+ - Knowledge of cloud security best practices, including encryption, access controls, and compliance standards like SOC2 and GDPR.
+
+ - You have excellent communication skills and the ability to work well within a global team.
+
+ - You are a strong problem-solver and have solid production debugging skills.
+
+ - You are passionate about efficiency, availability, scalability and data governance.
+
+ - You thrive in a fast-paced environment, and see yourself as a partner with the business with the shared goal of moving the business forward.
+
+ - You have a high level of responsibility, ownership, and accountability
+
+#LI-Remote
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

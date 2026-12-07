@@ -1,0 +1,179 @@
+THE ROLE
+
+ClickHouse is the fastest, most resource-efficient open-source database for real-time analytics, and ClickHouse Cloud is growing across every region and segment. Our Solution Architects (SAs) are the technical heart of that growth: They run the proofs of concept, defend the architecture, and win the room against the largest data platforms in the world.
+
+
+
+You will be the single owner of global technical sales enablement and SA onboarding at ClickHouse. You are integral in deciding what a ClickHouse SA needs to know, say and do in order to be successful, and you wholly own the build out of the programs to get them there. You will measure everything, incorporate AI, and drive real results that time to revenue impact. You are the connective tissue between Product, Product Marketing, Sales leadership, SA leadership, and the field.
+
+
+
+This is a Principal-level individual contributor role. You lead through influence, the systems you build, and the credibility you earn.
+
+
+
+
+WHAT YOU'LL OWN
+
+
+GLOBAL SA ONBOARDING
+
+ - Design and run the end-to-end onboarding program for new SAs across AMER, EMEA, and APJ. These include but are not limited to: Technical foundations, ClickHouse architecture and internals, demo and POC craft, discovery and objection handling, competitive positioning, and our sales process.
+
+ - Define and certify ramp. Set clear 30/60/90-day milestones, build the certification and shadow-to-lead progression, and publish time-to-productivity as a metric leadership can see and trust.
+
+ - Make onboarding regionally real. Adapt the global program to how each theater sells, and coordinate cohort schedules, mentors, and live sessions across time zones.
+
+
+
+
+TECHNICAL SALES ENABLEMENT STRATEGY AND EVERBOARDING
+
+ - Own the global technical enablement plan and its calendar. This includes the quarterly priorities, the programs behind them, and the communication that keeps SA and Sales leadership aligned on what is shipping and why.
+
+ - Run product-launch readiness for the field. Partner with Product and PMM so SAs have talk tracks, demo environments, hands-on labs, and competitive positioning before General Availability.
+
+ - Build the competitive and architecture curriculum. Deep dives, battlecards, and objection-handling playbooks against the platforms we meet most (cloud data warehouses, search and observability stacks, and incumbent OLAP systems).
+
+ - Extend enablement to adjacent technical roles as needed: Account Executives on technical fundamentals, Support on the sales motion, and partners on positioning.
+
+
+
+
+
+DIAGNOSE, THEN PRESCRIBE
+
+ - Start from signals, not requests. Use call recordings, CRM data, win/loss, POC outcomes, certification results, and conversations with SA leaders to find the skill gaps that actually cost us deals, then classify and prioritize them with data.
+
+ - Pick the right modality for the gap: hands-on lab, self-serve path, live workshop, AI role-play, peer teaching, or in-the-moment coaching. Measure behavior change and deal outcomes.
+
+ - Close the loop. Systematically capture what is breaking in the field (friction, lost deals, recurring objections) and route it to Product, PMM, and Sales leadership as actionable recommendations.
+
+
+
+
+BUILD AT SCALE
+
+ - Own the enablement toolchain: the LMS or learning hub, content repositories, certification tracking, and reporting. Keep a single source of truth for what is current.
+
+ - Activate SME communities. Identify and support the SAs who are already the best at something, and give them the structure to teach it peer-to-peer across regions.
+
+
+
+
+STAY IN THE FIELD
+
+ - Spend roughly 10% of your time in customer-facing moments  by joining POCs, account reviews, and live coaching.
+
+ - Facilitate. You will personally deliver live sessions, virtually and in person, at onboarding cohorts, regional kickoffs, and Kickoff events.
+
+
+
+
+OPERATE LIKE AN OWNER
+
+ - Report on readiness. Define the KPIs (ramp time, certification rates, POC win rate, technical win contribution, workshop effectiveness) and present them in monthly and quarterly business reviews.
+
+ - Manage the portfolio. Run multiple programs in parallel, protect the plan from ad-hoc drift, and say no with a reason and an alternative.
+
+ - Expand the charter. This role will grow, potentially into hiring and leading a team, owning SKO technical tracks, partner enablement, or a technical certification program for customers.
+
+
+
+
+WHAT SUCCESS LOOKS LIKE IN THE FIRST YEAR
+
+ - Every new SA worldwide goes through one global onboarding program with a defined ramp, and time-to-first-solo-POC is measured and trending down.
+
+ - SAs are enabled on every major launch before GA, with demo environments and competitive positioning ready on day one.
+
+ - Technical enablement priorities are set from field data and reviewed with SA and Sales leadership on a fixed cadence, and leadership can point to the deals and metrics that moved.
+
+ - A living competitive and architecture curriculum exists, is current, and is used by SAs and, increasingly, by AEs.
+
+ - SA leaders describe you as part of their extended leadership team, not a service desk.
+
+
+
+
+
+
+
+WHAT YOU BRING
+
+
+REQUIRED
+
+ - 3+ years in a quota-carrying role. You have owned a number as an Account Executive, quota-carrying Solutions Engineer, or equivalent, and you know what it feels like when the quarter is on the line.
+
+ - 8+ years total across solutions engineering, technical pre-sales, or technical enablement at an enterprise software or data infrastructure company, including experience building and running enablement or onboarding programs.
+
+ - Deep hands-on data fluency: strong SQL, knowledge of OLAP/analytical databases, data warehousing architectures, streaming and ingestion pipelines, and at least one major cloud. You can run a demo, debug a lab, and read a query plan.
+
+ - You have been the engineer in the room. You have run POCs, handled objections live, and defended a technical position against a well-funded competitor.
+
+ - Proven program design and delivery: Needs analysis, curriculum design, facilitation (virtual and in person), certification, and measurement for a technical, global audience.
+
+ - A self-starter with a bias for building. You create the plan when there is none, you ship version one before it is perfect, and you improve it from evidence.
+
+ - Leads through influence. You can secure sponsorship from VPs, align cross-functional peers, and hold the field to a standard without a reporting line.
+
+ - Data-driven and operational: comfortable pulling your own CRM and call-intelligence reports, defining KPIs, and debating the numbers with stakeholders.
+
+ - Exceptional communicator. You make complex technical concepts accessible without dumbing them down, in writing and on stage.
+
+ - Global mindset. Experience working across AMER, EMEA, and APJ time zones, and willingness to travel up to ~25% for cohorts, kickoffs, and field time.
+
+
+
+
+NICE TO HAVE
+
+ - Hands-on experience with ClickHouse.
+
+ - Experience at a high-growth infrastructure company through a major product launch or rapid SA headcount expansion.
+
+ - Background in both pre-sales and post-sales technical roles.
+
+ - Demonstrated use of AI tooling to automate content creation, build internal tools, or scale enablement beyond live delivery.
+
+ - Familiarity with a structured sales methodology (MEDDPICC, Command of the Message, or similar) and with adult-learning or instructional-design principles.
+
+ - Experience building SME networks, peer-learning cohorts, or technical certification programs.
+   
+   
+
+
+
+
+
+
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

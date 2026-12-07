@@ -1,0 +1,68 @@
+The Security Team is responsible for providing key security capabilities covering application, cloud and enterprise security, incident response, detection and GRC. Our team is looking for an experienced, hands-on security practitioner, who will drive the adoption of modern security processes and tooling, with focus on supporting our detection and incident response capabilities.
+
+ 
+
+What you will do:
+
+ - Develop processes, tooling and automation to scale incident management response and mitigate risks to the business
+
+ - Collaborate with other security functions, engineering, product, support, business operations to identify appropriate detection use cases and automation
+
+ - Apply a threat modeling centric approach to incident detection and response
+
+ - Maintain security logging platform
+
+ - Stay up to date with the latest threats, attack vectors to improve our detection mechanisms and attack surface management
+
+ - Handle information security events and incidents across the ClickHouse products and services
+
+What you bring along:
+
+ - Incident detection and response experience; background in product security / red teaming / penetration testing/threat modeling a plus
+
+ - Strong knowledge of and experience with one or more cloud service providers (e.g. AWS, GCP, Azure)
+
+ - Excellent written and verbal communication skills
+
+ - Experience securing large-scale customer-facing cloud infrastructures
+
+ - Significant development and automation experience; Golang, Python or similar; SQL valued for detection work
+
+Bonus Points:
+
+ - BS, MS, or PhD in Computer Science or related field
+
+ - Previous contributions to open source projects
+
+ - Security or cloud related certifications (AWS, GCP, Azure)
+
+ 
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

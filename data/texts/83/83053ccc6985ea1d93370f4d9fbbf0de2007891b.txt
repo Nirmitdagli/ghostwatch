@@ -1,0 +1,82 @@
+About the Team
+
+The Cloud Engineering team is responsible for building the cloud native ClickHouse Cloud Platform that will transform the OLAP space. Our team is looking for exceptional performance engineers with a proven track record of understanding the performance limits of different distributed databases and create tools for measuring the performance and scalability of complex systems. The ideal candidate for this position is a distributed systems performance engineer with a strong background in database benchmarking, test automation, system engineering, performance analysis, and capacity management. This role is a unique opportunity to make a significant impact on our elastic, limitless scale, high-performance, server less ClickHouse Cloud.
+
+What will you do?
+
+ - Benchmark system performance, database performance analysis, capacity sizing and optimization.
+
+ - Troubleshoot and debug applications, server errors, logs, and triage accordingly.
+
+ - Recommend configuration tuning/optimizations for performance bottlenecks.
+
+ - Work closely and partner with ClickHouse's core development team, cloud team, and security team to improve the performance of ClickHouse Cloud.
+
+ - Plan, enable, and drive Chaos initiatives across Engineering teams, based upon internal priorities
+
+ - Develop, deploy and manage tools to systematically run chaos experiments and measure impact
+
+ - Enjoy working on, and gaining a deep understanding of, large scale distributed systems
+
+ - Study the problems in the software resilience, operational, and delivery spaces
+
+ - Extend our entire backend to enable Chaos Engineering techniques in the system
+
+ - Observe running systems, and determine/prioritize innovative ways to disrupt them
+
+About you:
+
+ - You have 6+ years of relevant software development industry experience building and operating scalable, fault-tolerant, distributed systems.
+
+ - Software development experience in Go, C/C++, Java, or similar.
+
+ - Experience with concurrency, multithreading, and the deployment of distributed system architectures
+
+ - Experience developing cloud infrastructure services, preferably with Kubernetes.
+
+ - Experience leading and shipping large scope technical projects in collaboration with multiple experienced engineers.
+
+ - Expertise with a public cloud provider (AWS, GCP, Azure) and their infrastructure as a service offering (e.g. EC2).
+
+ - You have excellent communication skills and the ability to work well within a team and across engineering teams.
+
+ - You are a strong problem solver and have solid production debugging skills.
+
+ - You are passionate about efficiency, availability, scalability and data governance.
+
+ - You Thrive in a fast paced environment, and see yourself as a partner with the business with the shared goal of moving the business forward.
+
+ - You have a high level of responsibility, ownership, and accountability
+
+#LI-Remote
+
+ 
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

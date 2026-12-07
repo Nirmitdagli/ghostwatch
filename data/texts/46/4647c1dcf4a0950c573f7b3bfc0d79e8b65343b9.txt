@@ -1,0 +1,86 @@
+現在、世界中のお客様に優れたサービスを提供しているサポートサービスチームの拡大を進めています。グローバルチームに加わり、ClickHouse のエンタープライズ顧客に対してコンサルタティブサポートを提供していただけるシニアコンサルティングエンジニアを募集しています。本ポジションは、ハンズオンのエンジニアリング、開発支援、そして上位ティアのサポートを組み合わせたユニークな役割であり、コンサルタティブサポート、エンジニアリング、サポートの各業務を横断的に担当します。戦略的顧客群と直接連携し、ガイダンスの提供、ケースへの回答、技術的な監督を行います。コンサルティングエンジニアは、大規模プロジェクトにアサインされていない際には、L1〜L3 サポートティアの顧客案件のサポート対応も担当します。
+
+採用地域について: 本ポジションは日本での採用となります。本ロールはオフィス勤務ではないため、国内での勤務地は問いません。ただし、東京のお客様への対面サポートのための出張が発生します。
+
+
+業務内容
+
+ - プロジェクトエンジニアリング & コンサルティング(業務の50%): 顧客プロジェクトの一員として、設計、アーキテクチャ、統合、実装、ドキュメント作成に携わります。これには、リサーチ、ベンチマーク、パフォーマンス・機能テスト、リファレンスアーキテクチャ、サイジング、マイグレーション、統合、開発、ツーリングが含まれます。
+
+ - コンサルタティブサポート(業務の50%): 戦略的なユーザー、顧客、見込み顧客に対して、ケースを起点としたコンサルタティブサポートを提供し、実装、オンボーディング、本番稼働、PoC(概念実証)を支援します。
+
+ - アーキテクチャ、技術、マイグレーションに関する支援(ハンズオン業務を含む)を提供します。
+
+ - 顧客プロジェクトにアサインされていない際は、サポートチームの一員として L1〜L3 のケース対応やコミュニケーションを担当します。
+
+ - ClickHouse のプロダクトマネジメント、エンジニアリング、セールスと緊密に連携し、プロダクトロードマップやアカウントプランに貢献します。
+
+ - パブリック・社内ドキュメント、ナレッジベース記事、ClickHouse Learning、リファレンスアーキテクチャ、ブログ、ベンチマーク結果など、幅広いコンテンツの作成・支援を行います。
+
+ - チームの成長・拡大に伴い、新メンバーの採用やメンタリングを支援します。
+
+ - グローバルな分散環境において24時間365日の高品質なサポートを提供するため、シフトやオンコール対応が可能であること(地域内出張は最大約35%を想定)。
+
+
+応募資格
+
+ - プロフェッショナルサービス、サポート、テクニカルアカウントマネジメント、エンジニアリング/SRE、および/またはプロジェクトマネジメントの分野で5年以上の経験。
+
+ - スケーラブルかつフォールトトレラントな分散型データベース管理システム(DBMS)の実装、運用、および/またはサポートに関する、関連業界での5年以上の経験。
+
+ - DBMS、OLAP、クラウド/SaaS プラットフォーム、分散システムソフトウェアエンジニアリング、Linux/Unix、Kubernetes、システムまたはネットワーク管理、ビッグデータなど、関連分野における幅広く深い技術知識。
+
+ - 複数の経験豊富なエンジニアと協働し、大規模な技術プロジェクトを主導し完遂した経験。
+
+ - パブリッククラウドプロバイダー(AWS、GCP、Azure)およびそれらのIaaSサービス(例:EC2)に関する専門知識。
+
+
+尚可(あれば歓迎)
+
+ - ClickHouse の使用経験
+
+ - OSS(オープンソースソフトウェア)およびオープンソース技術に関する、ユーザー、コミュニティメンバー、またはコントリビューターとしての経験
+
+ - Azure、GCP、または AWS の使用経験
+
+ - Kafka、Kinesis、Spark、RabbitMQ などのデータパイプラインに関する経験
+
+
+こんな方に向いています
+
+ - 優れたコミュニケーション能力を持ち、顧客対応の役割にやりがいを感じ、サポートサービス、エンジニアリング、セールスの各チームと緊密に連携できる方。
+
+ - 自ら主体的に動き、探究心が強く、継続的な学習と成長を求める方。
+
+ - チームワーク、グローバルな視点、共感力、そして難易度の高い課題に取り組む意欲を持つ方。
+
+ - 世界で最もスケーラブルで、最高のパフォーマンスを持ち、最大かつ最速のデータベースを構築することに、冒険心とスピード感を持って取り組める方。
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

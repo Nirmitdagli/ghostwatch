@@ -1,0 +1,66 @@
+ABOUT THE TEAM
+
+ClickHouse is hiring a talented Senior Frontend Engineers for our Unified Console - Console Experience Team.
+
+This team focuses on great user experience, A/B testing, signup and authentication funnel, onboarding, customer activation and product analytics instrumentation.
+
+If you’re excited about implementing seamless UX, have a genuine interest in business metrics and customers behaviour, this team could be a great fit.
+
+
+
+
+WHAT YOU WILL DO
+
+ - Implement new onboarding flows, A/B experiments and upgrade funnels to improve conversion and retention
+
+ - Partner cross-functionally with product and design
+
+ - Contribute to our growth infrastructure: attribution system and experiments framework
+
+ - Help maintain code quality, organization, and automation
+
+ - Participate in code reviews and contribute to a culture of continuous improvement
+
+
+
+
+WHAT WE ARE LOOKING FOR:
+
+ - 6+ years experience building customer-facing products at a high quality software company
+
+ - Strong React, Typescript and web fundamentals
+
+ - Track record of driving complex, end-to-end features
+
+ - A strong product and UX sensibility
+
+ - Excellent communication and collaboration skills
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

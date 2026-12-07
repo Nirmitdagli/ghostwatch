@@ -1,0 +1,113 @@
+Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.
+
+
+
+ABOUT THE ROLE:
+
+Replit is seeking a Cloud Marketplaces Lead to own commercial and field co-sell execution across Amazon Web Services (AWS), Google Cloud, and Microsoft Azure. Acting as the primary partnership lead for hyperscaler routes-to-market, you will position Replit BYOC—including Full BYOC single-tenant cell deployments, BYOC for Published Apps, and Image Exports—to help security-conscious enterprise buyers retire pre-committed cloud spend while accelerating enterprise adoption of Replit.
+
+ 
+
+
+
+WHAT YOU'LL DO
+
+ - Hyperscaler Co-Sell & GTM Execution: Build and execute joint business plans and Quarterly Business Reviews (QBRs) with AWS, Google Cloud, and Microsoft Azure partner leadership, field sales, and partner development managers.
+
+ - Forecasting & Pipeline Inspection: Maintain weekly, monthly, and quarterly marketplace pipeline and co-sell forecasts, tracking marketplace-transacted Pipeline, ARR and sales cycle compression.
+
+ - BYOC Enterprise Positioning: Partner with Replit Enterprise Account Executives and Forward Deployed Engineers to position Full BYOC (single-tenant cell deployments running compute, storage, and the Replit Agent harness inside customer cloud tenants) to executives (CISO, CIO, and VP of Engineering) and BU leaders who are the Replit buyers.
+
+ - Field Enablement ("Into Partner" Motion): Train hyperscaler Cloud Solution Architects (CSAs) and Account Executives to understand the value of Replit BYOC to help them drive consumption of the respective native cloud infrastructure such as Google Cloud Run, Google Kubernetes Engine (GKE), and Azure Container Apps.
+
+ - Marketplace Transactional Velocity: Own end-to-end Cloud Marketplace private offer motion, deal structuring, and cloud commit drawdown GTM motions across AWS Marketplace, Google Cloud Marketplace, and Azure Marketplace and their relevant partners.
+
+
+
+WHAT DOES SUCCESS LOOK LIKE?
+
+ - Replit becomes one of the top five GTM partners for each of the hyperscalers within the next 12 months.
+
+ - Year-over-Year growth of marketplace-transacted Annual Recurring Revenue (ARR) and cloud consumption by Replit customers.
+
+ - Hyperscaler co-sell sourced and influenced enterprise pipeline, globally
+
+ - Number of enterprise BYOC production deployments and average sales cycle compression.
+
+
+
+REQUIRED SKILLS & EXPERIENCE
+
+ - 7+ years of experience in cloud alliances, hyperscaler co-sell, or enterprise business development at a high-growth SaaS, AI, or cloud infrastructure company.
+
+ - Proven track record closing complex multi-million-dollar enterprise private offers and commit drawdowns across AWS, Google Cloud, and/or Microsoft Azure Marketplaces (all 3 preferred).
+
+ - Deep working knowledge of hyperscaler co-sell portals (AWS ACE, Google Cloud Partner Advantage, Microsoft Partner Center) and CPPO mechanics.
+
+ - Technical fluency in enterprise cloud architecture (Kubernetes, single-tenant isolation, VPC networking, identity governance) to credibly engage hyperscaler solution architects and enterprise buyers.
+
+ - Builder mentality with demonstrated experience leveraging AI tools and telemetry to inspect pipeline, streamline workflows, and scale partner execution in a fast-moving environment.
+
+
+
+BONUS QUALIFICATIONS
+
+ - Has built out at scale GTM and revenue motions with at least 2 of the Cloud providers.
+
+ - Experience working with international teams, leveraging the Cloud providers as the first partner in region to establish mindshare and leadership
+
+
+
+This is a full-time role that can be held from our Foster City, CA office. The role has an in-office requirement of Monday, Wednesday, and Friday.
+
+
+
+Full-Time Employee Benefits Include:
+
+💰 Competitive Salary & Equity
+
+💹 401(k) Program with a 4% match (US Only)
+
+⚕️ Health, Dental, Vision and Life Insurance
+
+🩼 Short Term and Long Term Disability
+
+🚼 Paid Parental, Medical, Caregiver Leave
+
+🏝 Flexible Time Off (FTO) + Holidays
+
+🚗 Commuter Benefits  (In-Office & US Only)
+
+📱 Monthly Wellness Stipend
+
+🧑‍💻 Autonomous Work Environment
+
+🖥 In Office Set-Up Reimbursement (In-Office Only)
+
+🚀 Quarterly Team Gatherings
+
+☕ In Office Amenities (In-Office Only)
+
+
+
+Want to learn more about what we are up to?
+
+ - Self-driving Company https://replit.com/blog/self-driving-company
+
+ - Replit Agent at Scale https://replit.com/blog/evaluating-and-improving-agent-at-scale
+
+ - AI Adoption https://replit.com/blog/ai-adoption
+
+ - Build Open-Source Apps https://replit.com/build/open-source-app-builder
+   
+    
+
+Interviewing + Culture at Replit
+
+ - Operating Principles https://blog.replit.com/operating-principles
+
+ - Reasons not to work at Replit https://blog.replit.com/reasons-not-to-join-replit
+
+
+
+To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.

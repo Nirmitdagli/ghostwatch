@@ -1,0 +1,83 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+
+
+Your team will:
+
+This role is on the Cross-Media Intelligence team, which turns very large ad-exposure and conversion datasets into actionable insights for some of the world’s biggest advertisers. Within that team, our data engineers:
+
+ - Turn large volumes of data from many, varied data partners into trusted, privacy-safe datasets in a Clean Room environment
+
+ - Make data available to customers and partners faster and more reliably
+
+ - Automate repetitive setup, testing and release work
+
+ - Keep pipelines observable, tested and easy to operate
+
+ - Modernize our platform as data volumes and use cases grow
+
+ - Work very closely with our applications engineers and data scientists to deliver a cohesive self-service measurement platform
+
+
+
+You will:
+
+ - Design, build and optimize jobs in Python, SQL and Spark that process very large volumes of advertising exposure data, where scale and low latency are real engineering challenges
+
+ - Own data processing end to end: ingestion, transformation, backfills and delivery to measurement systems and downstream consumers
+
+ - Build automated data-quality checks, monitoring and alerting
+
+ - Use and develop AI-enabled tools in order to troubleshoot issues, design subsystems, analyze data and increase overall productivity
+
+ - Improve the speed, data freshness, reliability and cost of our data platform
+
+ - Build APIs and tooling to support internal users which include various support teams
+
+ - Partner with product, analytics and engineering to turn requirements into well-designed data solutions
+
+ - Review code, document designs and mentor teammates
+
+ - Work to fully understand the end-to-end measurement product(s), including related areas such as data science models, APIs, UX, etc.
+
+
+
+About you:
+
+ - Bachelor's degree in computer science, engineering or a related technical field
+
+ - 4+ years building and operating production data pipelines
+
+ - Experience building data-quality checks, monitoring and backfills
+
+ - Experience with Git, code review, CI/CD and containers (e.g. Docker)
+
+ - Experience supporting production systems, including on-call
+
+ - Clear written and verbal communication with technical and non-technical partners
+
+
+
+Preferred Skills:
+
+ - Proficiency in Python and SQL
+
+ - Proficiency in Spark/PySpark
+
+ - Experience with API development
+
+ - Experience with cloud platforms - Google Cloud, AWS
+
+ - Familiarity with Airflow or similar workflow/data-flow platforms
+
+
+
+
+The approximate annual base compensation range is $154,000 to $196,500. The actual offer, reflecting the total compensation package and benefits, will be determined by a number of factors including the applicant's experience, knowledge, skills, and abilities, geography, as well as internal equity among our team.
+
+
+
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

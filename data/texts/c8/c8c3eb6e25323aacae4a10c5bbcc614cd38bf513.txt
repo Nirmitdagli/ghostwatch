@@ -1,0 +1,171 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+About Role - 
+
+We are seeking an experienced Senior QA with strong expertise in enterprise business applications, particularly Workday and Salesforce. The ideal candidate will lead QA initiatives across HR, Finance, CRM, and enterprise workflow applications, ensuring high-quality releases through effective test planning, automation, integration testing, and stakeholder collaboration.
+
+The candidate should possess strong functional and technical testing experience, leadership skills, and the ability to work in Agile environments supporting enterprise SaaS platforms.
+
+
+
+
+KEY RESPONSIBILITIES
+
+ - Lead end-to-end QA activities for enterprise applications including Workday and Salesforce.
+
+ - Define QA strategy, test plans, and testing standards across projects.
+
+ - Coordinate with business analysts, developers, product owners, and stakeholders to validate business requirements.
+
+ - Manage functional, regression, integration, system, and UAT testing activities.
+
+ - Lead offshore/onshore QA teams and mentor junior testers.
+
+ - Validate integrations between Workday, Salesforce, ERP systems, APIs, middleware, and third-party platforms.
+
+ - Ensure test coverage for critical business workflows including HR, Finance, Recruiting, Payroll, CRM, and Case Management.
+
+ - Develop and maintain automation frameworks where applicable.
+
+ - Track defects, risks, and quality metrics using tools like Jira or Azure DevOps.
+
+ - Participate in release planning, sprint ceremonies, and production validation activities.
+
+ - Ensure compliance with QA governance and enterprise testing standards.
+
+ - Support data validation, reporting validation, and audit/compliance testing.
+
+
+REQUIRED SKILLS:
+
+
+
+
+FUNCTIONAL EXPERTISE
+
+ - Strong experience testing enterprise business applications.
+
+ - Hands-on experience with:
+   
+   - Workday (HCM, Payroll, Recruiting, Finance, Integrations)
+   
+   - Salesforce (Sales Cloud, Service Cloud, CRM workflows)
+
+ - Understanding of HR and CRM business processes.
+
+ - Experience with end-to-end business process testing.
+
+
+TESTING EXPERTISE
+
+ - Functional Testing
+
+ - Integration Testing
+
+ - Regression Testing
+
+ - UAT Coordination
+
+ - API Testing
+
+ - Data Validation & Database Testing
+
+ - Test Case Design & Defect Management
+
+
+AUTOMATION & TOOLS
+
+ - Experience with automation tools such as:
+   
+   - Selenium
+   
+   - TestNG/JUnit
+   
+   - Cucumber/BDD
+   
+   - Postman or Rest Assured
+
+ - Experience with:
+   
+   - Jira
+   
+   - Azure DevOps
+   
+   - ALM/TestRail
+   
+   - Jenkins/Git
+
+
+TECHNICAL SKILLS
+
+ - Strong SQL knowledge
+
+ - Experience validating API integrations
+
+ - Understanding of ETL/data flow testing
+
+ - Familiarity with middleware platforms such as Snaplogice, Workato, MuleSoft, Boomi, or Informatica is a plus
+
+
+LEADERSHIP RESPONSIBILITIES
+
+ - Lead QA team activities and task allocation.
+
+ - Conduct test reviews and quality audits.
+
+ - Drive defect triage meetings.
+
+ - Provide project status reporting and risk assessments.
+
+ - Mentor and guide QA engineers.
+
+ - Collaborate with cross-functional teams to improve release quality.
+
+
+PREFERRED QUALIFICATIONS
+
+ - Experience with Workday integration testing (EIB, Studio, Core Connectors).
+
+ - Salesforce certification or Workday certification is a plus.
+
+ - Experience in Agile/Scrum delivery models.
+
+ - Exposure to cloud platforms and SaaS ecosystems.
+
+ - Experience with performance or security testing is an advantage.
+
+ 
+ 
+
+
+SOFT SKILLS
+
+ - Excellent communication and stakeholder management skills.
+
+ - Strong analytical and problem-solving abilities.
+
+ - Leadership and team coordination experience.
+
+ - Ability to manage multiple priorities in fast-paced environments.
+
+ 
+
+
+EDUCATION:
+
+ - Bachelor’s degree in Computer Science, Information Systems, Business, or related field.
+
+
+NICE TO HAVE:
+
+ - Experience in enterprise digital transformation programs.
+
+ - Exposure to integrations, Data testing, Platform testing and Engineering principles.
+
+ - Experience managing QA metrics and dashboards.
+
+ - Knowledge of CI/CD pipelines and DevOps practices.
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

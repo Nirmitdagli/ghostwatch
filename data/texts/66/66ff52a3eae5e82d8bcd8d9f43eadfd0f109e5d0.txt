@@ -1,0 +1,97 @@
+About the role
+
+ClickHouse Private brings ClickHouse Cloud capabilities to Kubernetes environments controlled by customers, from managed Kubernetes in their AWS, GCP or Azure accounts to clusters running on other infrastructure they provide. Today, much of our work focuses on adapting Cloud technology so it can be deployed, upgraded and supported in these environments, including regulated and disconnected deployments.
+
+
+
+Our plans also include building software and platform capabilities specifically for ClickHouse Private, such as tools and interfaces for managing ClickHouse clusters. We will reuse Cloud components where they fit and build our own implementations where customer-controlled environments require a different approach. Depending on the deployment model, these components may run in ClickHouse-managed infrastructure, in customer environments, or across both.
+
+
+
+You will join a small product engineering team with broad ownership and real architectural influence. The role combines hands-on software development with deep Kubernetes and infrastructure knowledge, from designing production services to making them reliable to deploy, upgrade and support.
+
+
+
+
+WHAT WILL YOU DO?
+
+ - Design and build backend services and platform capabilities for ClickHouse Private, combining reusable Cloud components with purpose-built implementations.
+
+ - Adapt and integrate existing ClickHouse Cloud components for Kubernetes-based deployments in customer-controlled cloud and self-hosted environments.
+
+ - Build and maintain what customers actually install: Helm charts, Kubernetes operators, and deployment tooling.
+
+ - Make installation and upgrades boring: build preflight validation, deterministic tooling, health diagnostics, and safe recovery paths.
+
+ - Build release automation: assemble tested sets of components, define supported upgrade paths, and make failures diagnosable.
+
+ - Adapt deployments for regulated and network-restricted environments.
+
+ - Work alongside support engineers on customer deployments and troubleshoot problems in customer-controlled environments.
+
+ - Turn recurring customer requirements and deployment constraints into reusable product capabilities rather than one-off solutions.
+
+ - Write the documentation and runbooks customers and our support teams rely on.
+
+
+
+
+ABOUT YOU
+
+ - You have 5+ years of experience building and shipping production software, including infrastructure or platform systems.
+
+ - You have strong Kubernetes experience, managed or self-hosted. You are comfortable with Helm and understand how operators and controllers work.
+
+ - You write and maintain production software. Go experience is preferred; strong experience in another language is welcome if you are ready to work in Go.
+
+ - You have experience with AWS, GCP, Azure, or an equivalent on-premises cloud platform, plus solid Linux and networking fundamentals.
+
+ - You can debug unfamiliar distributed systems and infrastructure, including across boundaries you do not control.
+
+ - You communicate clearly in design docs, pull requests, and conversations with support and customer engineers.
+
+ - You make pragmatic trade-offs, deliver incrementally, and take ownership from design through a supportable release.
+
+
+
+
+NICE TO HAVE
+
+ - Experience shipping software into environments you do not operate: customer sites, on-premises installations, self-hosted products, Kubernetes operators, CSI drivers, or object storage integrations.
+
+ - Experience with ClickHouse, or with other databases.
+
+ - Experience with regulated, security-sensitive, or air-gapped environments, including public-sector deployments.
+
+ - Experience designing and running performance benchmarks for infrastructure or distributed systems.
+
+ - Security-related experience: vulnerability management, image hardening, secrets management, and internal PKI.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

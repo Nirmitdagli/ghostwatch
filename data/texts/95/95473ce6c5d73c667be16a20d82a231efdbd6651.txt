@@ -1,0 +1,114 @@
+WHY INTEGRATIONS ENGINEERING AT LANGFUSE
+
+Your work puts Langfuse into developers’ hands.
+
+Our SDKs are downloaded 26M+ times per month, and for many developers the first thing they touch is an integration — a few lines of code that connect their favorite framework to Langfuse. When that experience is seamless, they’re wow’ed. When it’s not, we might have lost them. You’ll own that critical first impression across 40+ framework integrations.
+
+You’ll live at the frontier of LLM application development.
+
+The AI framework ecosystem moves fast — new agent frameworks, orchestration libraries, and model providers emerge every week. You’ll be among the first to instrument them, giving you unmatched exposure to how cutting-edge AI applications are built. The developers you serve are some of the most ambitious software engineers in the world, and working closely with them will make you an expert on LLM engineering yourself.
+
+Everything you build is open source and immediately visible.
+
+All Langfuse integrations are MIT-licensed. When you ship a new integration or improve an existing one, thousands of developers benefit the same day — and they’ll tell you about it in GitHub issues, on Twitter, and in our community channels.
+
+ 
+
+
+
+
+WHAT YOU’LL DO
+
+ - Build and maintain framework integrations. Langfuse integrates with 40+ frameworks and model providers: OpenAI SDK, Vercel AI SDK, LangChain, LlamaIndex, Pydantic AI, OpenAI Agents, CrewAI, Amazon Bedrock AgentCore, LiveKit, and many more. You’ll own these integrations end-to-end — from initial implementation to ongoing maintenance as frameworks evolve. When a new framework gains traction, you’ll be among the first to instrument it.
+
+ - Design new integration patterns for emerging frameworks. When a framework or a new agent orchestrator appears, you’ll evaluate it, design the right instrumentation approach (callback handler, decorator, OTEL auto-instrumentation, or a combination), build the integration, write the docs, and ship it. You’ll develop strong opinions on what makes a great integration experience.
+
+ - Contribute to the core SDKs. While integrations are your primary focus, your work will surface needs in our Python and TypeScript SDKs. You’ll contribute improvements to the core SDK when your integration work demands it — whether that’s a new hook point, better context propagation, or performance optimizations.
+
+ - Write documentation and integration guides. At Langfuse, docs are part of our core product. When you ship a new integration, the guide ships with it. You’ll own the integration docs, quickstart tutorials, cookbooks, and migration paths that help developers get started in minutes.
+
+ - Be a voice in the developer community. You’ll engage with framework communities, respond to integration-related GitHub issues, write blog posts about new integrations, and be present in our Slack/Discord channels. You’ll build relationships with framework maintainers and represent Langfuse in the broader AI developer ecosystem.
+   
+   
+
+
+WHAT WE’RE LOOKING FOR
+
+ - Passionate about the LLM ecosystem. You’ve built real applications with frameworks like LangChain, Pydantic AI, Vercel AI SDK, LlamaIndex, or similar — or you have a deep willingness to go deep and get your hands dirty with every major framework in the space. You’re excited about this ecosystem, not just familiar with it.
+
+ - Strong in Python and/or TypeScript. You write clean, reliable code. You don’t need to be a systems-level performance expert, but you care about code quality and understand that integrations run inside other people’s production systems.
+
+ - Product-minded engineer. You think about the developer who’s going to use your integration at 11pm trying to ship a feature. You obsess over the getting-started experience: how many lines of code does it take? Is the error message helpful? Does the docs example actually work?
+
+ - Self-directed and motivated. You know how to develop conviction about what to build and how to ship it. You don’t wait for detailed specs — you investigate the framework, talk to users, and propose the right approach.
+
+ - Excited about open source and developer community. You genuinely enjoy talking to developers about their integration challenges, writing clear documentation, and contributing to open source projects.
+
+ - Thrives in a small, accountable team. Your output is visible and matters. You’re comfortable owning outcomes, not just tasks.
+
+CS or quantitative degree preferred, but not required. We care far more about what you’ve built and your hunger to learn.
+
+
+
+
+BONUS POINTS
+
+ - Experience with OpenTelemetry internals or observability instrumentation
+
+ - Contributions to popular open source projects, SDKs, or developer tools
+
+ - Experience building developer tooling, CLIs, or client libraries
+
+ - Former founder or early startup experience
+
+ - Active presence in AI/ML developer communities (blog posts, talks, open source)
+
+ 
+
+No candidate checks all boxes. If you feel you are a good fit for this role, please go ahead and apply.
+
+ 
+
+
+PROJECTS YOU COULD OWN
+
+ - Build and ship a Langfuse integration for an emerging agent framework (e.g., OpenClaw, new OTEL-based instrumentation)
+
+ - Design the integration pattern for a new category of AI tools (e.g., voice agents via LiveKit/Pipecat)
+
+ - Create comprehensive quickstart cookbooks that get developers from zero to traced in under 5 minutes
+
+ - Work with the OpenTelemetry community to improve GenAI semantic conventions
+
+ - Maintain and upgrade our most popular integrations (OpenAI, LangChain, Vercel AI SDK) as those frameworks ship breaking changes
+
+ 
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

@@ -1,0 +1,90 @@
+WHY CLOUD INFRASTRUCTURE AT LANGFUSE
+
+Your work will keep Langfuse running — everywhere.
+
+Langfuse processes over a billion trace events per month. When a Fortune 50 company relies on Langfuse in production, they're relying on the infrastructure you operate. You'll own uptime, performance, and cost efficiency across our entire cloud footprint — and you'll make sure every self-hosted deployment runs just as smoothly.
+
+You'll operate Langfuse Cloud on AWS ECS Fargate and ClickHouse Cloud, with Datadog as the observability backbone. You'll also own our public self-hosted infrastructure — including our Helm chart, Docker Compose setup, and everything in between — so that teams from startups to enterprises can run Langfuse on their own terms.
+
+This isn't a "maintain what exists" role. We're scaling fast, and you'll be the person who makes sure the infrastructure grows ahead of demand — not behind it.
+
+Langfuse is now part of ClickHouse, which means the team behind the database at the core of our stack is one channel away. Few infrastructure roles give you that kind of direct access to the people who build your most critical dependency.
+
+ 
+
+
+YOU WILL GROW AT LANGFUSE BY
+
+Own Langfuse Cloud operations: You'll run our production environments on AWS ECS Fargate and ClickHouse Cloud. You'll manage deployments, autoscaling, capacity planning, and cost optimization — making sure we stay fast and affordable as traffic scales.
+
+Build world-class observability: You'll own our Datadog setup end to end — dashboards, alerts, and SLOs. When something degrades, you'll ensure we know before our customers do. You'll build the monitoring culture that lets the whole team ship with confidence.
+
+Make self-hosting effortless: Thousands of teams run Langfuse on their own infrastructure. You'll own and evolve our Helm chart, Docker Compose configuration, and deployment documentation. You'll turn "works on my machine" into "works on every machine" — from a single-node setup to a multi-region enterprise deployment.
+
+Automate everything: CI/CD pipelines, infrastructure-as-code, automated scaling, zero-downtime deployments. You'll replace manual processes with automation that makes the team faster and the platform more reliable.
+
+Scale for what's next: We're growing fast and new product directions — like complex long-running agent observability and real-time evaluation — push the infrastructure in new ways. You'll be thinking ahead about what breaks at 10x scale and building the foundation before we get there. 10x is always just one quarter away here at Langfuse.
+
+Harden security and compliance: As more enterprises adopt Langfuse, you'll help ensure our cloud and self-hosted deployments meet the security and compliance bar that large organizations require.
+
+ 
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Strong infrastructure or SRE engineer who gets excited about running systems at scale and making them better every day
+
+ - Experience operating production workloads on AWS (ECS/Fargate, networking, IAM, S3, etc.) or on comparable hyperscale vendors.
+
+ - Comfortable with container orchestration — Kubernetes and/or ECS, Helm charts, Docker
+
+ - Experience with infrastructure-as-code (Terraform, Pulumi, CloudFormation, or similar)
+
+ - Strong monitoring and observability instincts — you've built dashboards and alerts that actually caught problems (Datadog experience is a plus)
+
+ - You organize yourself. You have strong opinions about reliability, automation, and how to ship infrastructure changes safely
+
+ - Interest in open source software and genuine enjoyment helping users debug their self-hosted deployments
+
+ - Thrives in a small, accountable team where your output is visible and matters
+
+ - CS or quantitative degree preferred
+
+Bonus points:
+
+ - Experience with ClickHouse Cloud or other managed analytical databases
+
+ - Background in operating high-throughput event processing or observability infrastructure
+
+ - Contributions to open source infrastructure tooling (Helm charts, Terraform modules, etc.)
+
+ - Former founder
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

@@ -1,0 +1,2265 @@
+# ghostwatch report
+
+## Company ghost rate
+
+| Board | Jobs | Likely ghost | Stale |
+|---|---|---|---|
+| clickhouse (ashby) | 216 | 0 (0.0%) | 74 (34.3%) |
+| cohere (ashby) | 112 | 0 (0.0%) | 40 (35.7%) |
+| liveramp-inc (ashby) | 45 | 1 (2.2%) | 0 (0.0%) |
+| openai (ashby) | 886 | 10 (1.1%) | 319 (36.0%) |
+| ramp (ashby) | 184 | 2 (1.1%) | 55 (29.9%) |
+| replit (ashby) | 36 | 0 (0.0%) | 10 (27.8%) |
+| gleanwork (greenhouse) | 116 | 2 (1.7%) | 62 (53.4%) |
+| mercury (greenhouse) | 67 | 4 (6.0%) | 15 (22.4%) |
+| mongodb (greenhouse) | 430 | 5 (1.2%) | 131 (30.5%) |
+| schrdinger (greenhouse) | 39 | 0 (0.0%) | 13 (33.3%) |
+| sonyinteractiveentertainmentglobal (greenhouse) | 203 | 2 (1.0%) | 47 (23.2%) |
+| togetherai (greenhouse) | 86 | 0 (0.0%) | 42 (48.8%) |
+
+## Flagged postings (score >= 25)
+
+- **85** [likely ghost or evergreen] Associate Recruiter, Gurugram (mongodb)
+    - open 459 days (published date) +35
+    - talent-pool / evergreen wording +50
+    - https://www.mongodb.com/careers/job/?gh_jid=7217699
+- **75** [likely ghost or evergreen] Sales Development Representative, San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
+    - open 90 days (published date) +25
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/mercury/jobs/6167220004
+- **65** [likely ghost or evergreen] Growth - Lifecycle Lead (B2B), San Francisco (openai)
+    - open 74 days (published date) +15
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/effa8b95-3b2d-4f57-8fcd-b3c9b3c142ba
+- **65** [likely ghost or evergreen] Performance Marketing Manager, New York, NY (HQ) (ramp)
+    - open 84 days (published date) +15
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/ramp/f4545aaa-c98b-4134-b250-f12dc46ad6a8
+- **65** [likely ghost or evergreen] Organic Growth Specialist (Games / Hardware / Services), United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 63 days (published date) +15
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6181183004
+- **55** [likely ghost or evergreen] Product Content Creator, San Francisco (openai)
+    - open 33 days (published date) +5
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/67c67c36-e710-4f21-bd9c-759eb72cfabf
+- **55** [likely ghost or evergreen] Sales and Partnerships, London, UK (openai)
+    - open 35 days (published date) +5
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/45a0886d-a60d-4d5a-9afa-785a75042044
+- **55** [likely ghost or evergreen] Technical Success - EMEA, London, UK (openai)
+    - open 35 days (published date) +5
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/b3c1b5a9-a8fe-49df-849b-d4a06a47562c
+- **55** [likely ghost or evergreen] Senior Recruiter - Compliance, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 40 days (published date) +5
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/mercury/jobs/6238063004
+- **55** [likely ghost or evergreen] Sr. Director, Strategic Development, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 35 days (published date) +5
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6214203004
+- **50** [likely ghost or evergreen] Senior Customer Success Manager, London, United Kingdom (liveramp-inc)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/liveramp-inc/28fa638c-3790-42cf-af06-11052afa1bec
+- **50** [likely ghost or evergreen] Recruiting Coordinator, Tokyo, Tokyo, Japan (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f
+- **50** [likely ghost or evergreen] Growth - Lifecycle Marketing Manager, San Francisco (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/4b5199c5-2f07-47bd-aed9-0962c10bf379
+- **50** [likely ghost or evergreen] Recruiting Coordinator, Dublin, Dublin, Ireland (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/3001c3b2-9e0b-4d90-a1ec-9666f55d7d84
+- **50** [likely ghost or evergreen] Recruiting Coordinator, Singapore, Singapore (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c
+- **50** [likely ghost or evergreen] Recruiting Coordinator, San Francisco (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505
+- **50** [likely ghost or evergreen] Technical Sourcer, Applied Engineering Leadership, San Francisco (openai)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74
+- **50** [likely ghost or evergreen] Creative Director - Campaigns, New York, NY (HQ) (ramp)
+    - talent-pool / evergreen wording +50
+    - https://jobs.ashbyhq.com/ramp/6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7
+- **50** [likely ghost or evergreen] Technical GTM Recruiter, Nashville, TN (gleanwork)
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4756360005
+- **50** [likely ghost or evergreen] Executive Assistant, San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/mercury/jobs/6261770004
+- **50** [likely ghost or evergreen] Litigation Paralegal, San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
+    - talent-pool / evergreen wording +50
+    - https://job-boards.greenhouse.io/mercury/jobs/6261778004
+- **50** [likely ghost or evergreen] Product Manager, Tax and Treasury Systems, United States (mongodb)
+    - talent-pool / evergreen wording +50
+    - https://www.mongodb.com/careers/job/?gh_jid=8395643
+- **50** [likely ghost or evergreen] Talent Discovery Sourcer, Cork, Ireland; Dublin, Ireland (mongodb)
+    - talent-pool / evergreen wording +50
+    - https://www.mongodb.com/careers/job/?gh_jid=8381910
+- **35** [stale, verify] Senior Software Engineer - Integrations - AI/ML , United States (clickhouse)
+    - open 151 days (published date) +25
+    - same posting copied to 5 locations +10
+    - https://jobs.ashbyhq.com/clickhouse/863956bc-9a2e-4531-ba9e-45c409e4f1ca
+- **35** [stale, verify] Senior Software Engineer - Integrations - AI/ML, Israel (clickhouse)
+    - open 151 days (published date) +25
+    - same posting copied to 5 locations +10
+    - https://jobs.ashbyhq.com/clickhouse/b66b5501-17ca-4887-878b-c3c5a7273142
+- **35** [stale, verify] Full Stack Software Engineer - Billing Team, Europe or US (clickhouse)
+    - open 517 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592
+- **35** [stale, verify] QA Engineer - Core Database (remote), EMEA (clickhouse)
+    - open 427 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/cbbb4347-341f-4100-8241-2d317ae7effe
+- **35** [stale, verify] Principal Product Manager - ClickHouse Cloud, United States (clickhouse)
+    - open 403 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/0b37e462-04ce-43c9-b5e1-1f65e279fc05
+- **35** [stale, verify] Senior Infrastructure Engineer - Postgres, United States (clickhouse)
+    - open 382 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/cad55156-d34b-4071-9c0f-c730a1d09d55
+- **35** [stale, verify] Senior Full Stack Engineer - ClickStack, United States (clickhouse)
+    - open 336 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce
+- **35** [stale, verify] Core Software Engineer (C++) - Remote, The Netherlands (clickhouse)
+    - open 325 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c
+- **35** [stale, verify] Senior Cloud Performance Engineer, Singapore (clickhouse)
+    - open 284 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/a7182394-b016-4681-8e76-e71ad22cbe02
+- **35** [stale, verify] Technical Account Manager Architect - Singapore, Singapore (clickhouse)
+    - open 287 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/5012ea5c-05e5-4733-ab32-d1d2b979b716
+- **35** [stale, verify] Senior Backend Engineer - ClickStack, United States (clickhouse)
+    - open 249 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274
+- **35** [stale, verify] Principal Software Engineer - Postgres, United States (clickhouse)
+    - open 200 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/a11e0267-85fb-4eaa-920b-849edbb5b625
+- **35** [stale, verify] Cloud Database Infrastructure Engineer (EMEA Remote), EMEA (clickhouse)
+    - open 308 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/086c4dd1-217d-48f8-9d62-e57542e16dbe
+- **35** [stale, verify] Senior Software Engineer - Postgres, United States (clickhouse)
+    - open 189 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/b196cca6-6cb3-4019-8d0f-1eaa7850bc07
+- **35** [stale, verify] Senior Software Engineer (Typescript / Front-end) - AI/ML, Germany (clickhouse)
+    - open 203 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/999e3811-e002-49f8-88b0-2d418b16cc80
+- **35** [stale, verify] Database Reliability Engineer - Core Team, EMEA (clickhouse)
+    - open 249 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/c3617664-a679-406a-8fd5-71d51a407243
+- **35** [stale, verify] Product Marketing Engineer , United States (clickhouse)
+    - open 250 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/96178d88-9e95-4919-8eca-330b94dd4954
+- **35** [stale, verify] Senior Consulting Engineer - India, India (clickhouse)
+    - open 242 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2
+- **35** [stale, verify] Cloud Security Engineer - EMEA, The Netherlands (clickhouse)
+    - open 244 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/a1159cde-3628-4b5e-aa4b-7b9e73f1dafc
+- **35** [stale, verify] Strategic Account Executive - Financial Services, United States (clickhouse)
+    - open 215 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/87be5888-afac-4871-93e5-c1444db52afb
+- **35** [stale, verify] Senior Consulting Engineer - Singapore, Singapore (clickhouse)
+    - open 228 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/e4b96bc5-fdd1-477a-908d-815bf03dce0a
+- **35** [stale, verify] Senior Software Engineer (Backend) - AI/ML, Germany (clickhouse)
+    - open 189 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/84b6515f-6afb-4503-b73c-3dcc1bc17cb4
+- **35** [stale, verify] Product Marketing, Postgres, NAMER and LatAm (clickhouse)
+    - open 181 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/e30864bd-e36d-483f-8de2-a95d4aa3db26
+- **35** [stale, verify] Senior Site Reliability Engineer - (Canada-Remote), Canada (clickhouse)
+    - open 270 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/d1339d58-daaf-4ac6-9c48-87b0361be11d
+- **35** [stale, verify] Senior Site Reliability Engineer - (EMEA-Remote), United Kingdom (clickhouse)
+    - open 269 days (published date) +35
+    - https://jobs.ashbyhq.com/clickhouse/56e89edd-e189-4afa-9b63-c3f339762ef0
+- **35** [stale, verify] Member of Technical Staff, Modeling, London (cohere)
+    - open 766 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128
+- **35** [stale, verify] Member of Technical Staff, Multimodal AI, San Francisco (cohere)
+    - open 734 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2
+- **35** [stale, verify] Member of Technical Staff, Training Performance Engineer, London (cohere)
+    - open 655 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6
+- **35** [stale, verify] Member of Technical Staff, Training Infra Engineer, Paris (cohere)
+    - open 655 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/a13207e7-dc82-473f-8ca4-e832452fe8c3
+- **35** [stale, verify] Solutions Architect - Public Sector, Washington, DC (cohere)
+    - open 263 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/6d0f0753-ff22-46fd-90e9-08998914a8e7
+- **35** [stale, verify] Member of Technical Staff, Post-Training, London (cohere)
+    - open 542 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/554a9380-ab50-4338-88a9-c6b8ab19d92e
+- **35** [stale, verify] Member of Technical Staff, Pre-Training Data, Toronto (cohere)
+    - open 530 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265
+- **35** [stale, verify] Member of Technical Staff, Integration/RL Team (Research Engineer), Paris (cohere)
+    - open 475 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/e9ef9420-88e5-403b-82e8-1c36fa010d4d
+- **35** [stale, verify] Forward Deployed Engineer, Agentic Platform (Europe), Europe (cohere)
+    - open 209 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/2d256112-b336-4539-8133-a0bf7f6698f0
+- **35** [stale, verify] Member of Technical Staff, Agent Code, London (cohere)
+    - open 447 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a
+- **35** [stale, verify] Senior Research Scientist, Model Evaluation, Toronto (cohere)
+    - open 411 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415
+- **35** [stale, verify] Member of Technical Staff - Sovereign AI, Canada (cohere)
+    - open 390 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/b9306620-a110-46b5-b4c4-7363e1d03a8d
+- **35** [stale, verify] Member of Technical Staff, Model Efficiency, New York (cohere)
+    - open 395 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/2a989030-6d14-4924-88c1-d878911e26fa
+- **35** [stale, verify] Staff Software Engineer, Inference Infrastructure, United States (cohere)
+    - open 329 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64
+- **35** [stale, verify] Forward Deployed Engineer, Agentic Platform, Middle East (cohere)
+    - open 278 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9
+- **35** [stale, verify] Product Manager, Agent Harness & Modelling, Toronto (cohere)
+    - open 264 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/1d1b300d-254b-48c4-958f-99c6b907f295
+- **35** [stale, verify] Senior Member of Technical Staff, Safety and Security for Agents, London (cohere)
+    - open 259 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/1f7cc5e6-5f31-40d8-ad49-fe22c98a3ea4
+- **35** [stale, verify] Research Internship (Winter 2027), Canada (cohere)
+    - open 220 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785
+- **35** [stale, verify] Machine Learning Intern/Co-op  (Winter 2027), Canada (cohere)
+    - open 208 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b
+- **35** [stale, verify] Software Engineer, Data Infrastructure, United States (cohere)
+    - open 207 days (published date) +35
+    - https://jobs.ashbyhq.com/cohere/6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f
+- **35** [stale, verify] Research Engineer, San Francisco (openai)
+    - open 611 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b
+- **35** [stale, verify] Researcher, Safety Training, San Francisco (openai)
+    - open 1292 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/2560ed50-5535-42b8-b069-9ebc28ce7493
+- **35** [stale, verify] Software Engineer, Scaled Abuse, San Francisco (openai)
+    - open 182 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da
+- **35** [stale, verify] Software Engineer, Data Infrastructure, San Francisco (openai)
+    - open 893 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156
+- **35** [stale, verify] Software Engineer, Developer Productivity, San Francisco (openai)
+    - open 620 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349
+- **35** [stale, verify] Data Engineer, San Francisco (openai)
+    - open 1168 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/fc5bbc77-a30c-4e7a-9acc-8a2e748545b4
+- **35** [stale, verify] Research Scientist, San Francisco (openai)
+    - open 611 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10
+- **35** [stale, verify] Software Engineer, Observability, San Francisco (openai)
+    - open 291 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d4dcd344-40cf-44d6-a7dd-172118eb0842
+- **35** [stale, verify] Software Engineer, Collective Communication, San Francisco (openai)
+    - open 961 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/340c0c22-8d8f-4232-b17e-f642b64c25c3
+- **35** [stale, verify] Software Engineer, Security Observability, San Francisco (openai)
+    - open 236 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1e4e9985-babf-4bd9-8fe8-a2016250780d
+- **35** [stale, verify] Security Engineer, Application Security, San Francisco (openai)
+    - open 796 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0322d6d8-6588-4209-a304-83e768063a25
+- **35** [stale, verify] Software Engineer, Integrity Foundations, San Francisco (openai)
+    - open 909 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/991948b7-0305-4125-bb9a-625f5bc24189
+- **35** [stale, verify] Software Engineer, Youth Well-Being, San Francisco (openai)
+    - open 745 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f
+- **35** [stale, verify] Software Engineer, Fleet Management, San Francisco (openai)
+    - open 383 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7809102e-e82a-4678-bf7c-221de8acc0d6
+- **35** [stale, verify] Software Engineer, Fleet Infrastructure, San Francisco (openai)
+    - open 662 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/a58add97-1968-4d5c-b504-ab62bea12df3
+- **35** [stale, verify] Software Engineer, Full Stack (People Innovation Labs), US - Remote (openai)
+    - open 503 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e
+- **35** [stale, verify] Software Engineer, Research Sandboxing, San Francisco (openai)
+    - open 556 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a
+- **35** [stale, verify] Researcher, Training, San Francisco (openai)
+    - open 572 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/97d3670c-e75a-4bb2-a235-171765f5f10e
+- **35** [stale, verify] Product Marketing Lead, Financial Services, San Francisco (openai)
+    - open 194 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0e078d07-fb0b-4893-b90a-f50e413f3e13
+- **35** [stale, verify] Researcher, Alignment, San Francisco (openai)
+    - open 832 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/941bad28-7abe-43c7-b20a-2bc7e5b3c6e8
+- **35** [stale, verify] Software Engineer, Frontier Systems - Power Management, San Francisco (openai)
+    - open 767 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea
+- **35** [stale, verify] Senior Support Engineer - Dublin, Dublin, Ireland (openai)
+    - open 684 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/988016e1-de50-42be-925a-438b97291c5d
+- **35** [stale, verify] Software Engineer, Compute - Storage, San Francisco (openai)
+    - open 727 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7649205e-20dc-4bb4-9358-69474a851132
+- **35** [stale, verify] Applied AI Architect, San Francisco (openai)
+    - open 476 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/98a36c10-3497-4955-9cc0-a6f211e4dc1b
+- **35** [stale, verify] Forward Deployed Software Engineer - SF, San Francisco (openai)
+    - open 387 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047
+- **35** [stale, verify] Software Engineer, Resilience Engineering, San Francisco (openai)
+    - open 416 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7
+- **35** [stale, verify] Research Program Manager, Data Acquisition, San Francisco (openai)
+    - open 185 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/71004494-9a55-4ed5-b458-2ff475f0d881
+- **35** [stale, verify] Backend Software Engineer, Gov, Washington, DC (openai)
+    - open 416 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/a90cdb7c-1c33-4fca-9a96-26c236006f14
+- **35** [stale, verify] Software Engineer, Hardware Health, San Francisco (openai)
+    - open 210 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d7efc55b-2fde-4d3f-ae34-2e467f02a57c
+- **35** [stale, verify] Senior Support Engineer - San Francisco, San Francisco (openai)
+    - open 291 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/5431666c-530b-49c0-b67e-32477f9eaf5e
+- **35** [stale, verify] Researcher, Safety Oversight, San Francisco (openai)
+    - open 678 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/9b11373c-1643-4ea6-bbcd-033d5b8a0d3e
+- **35** [stale, verify] Applied AI Engineer - Tokyo, Tokyo, Japan (openai)
+    - open 257 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4762783e-61e1-4d36-af1d-8dee3c5f70e2
+- **35** [stale, verify] Full Stack Engineer, Fleet Scheduling, San Francisco (openai)
+    - open 669 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/9d11e1d8-af1d-413b-873f-d8fac2bdee99
+- **35** [stale, verify] Forward Deployed Engineer - Tokyo, Tokyo, Japan (openai)
+    - open 447 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/51b17595-3a70-43be-a333-3a3952303284
+- **35** [stale, verify] Applied AI Engineer, Startups, San Francisco (openai)
+    - open 189 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/71e7252f-abb1-4b74-8e69-318413042357
+- **35** [stale, verify] Software Engineer, Habitat (Online Data), Seattle (openai)
+    - open 602 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/460b4295-3803-4dda-983d-3b0fea0b0fc4
+- **35** [stale, verify] Robotics Software Engineer, San Francisco (openai)
+    - open 185 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/fabfc6c5-57b5-49ba-aae9-e7dd5d7030ca
+- **35** [stale, verify] Research Scientist / Research Engineer - Foundations, Search, San Francisco (openai)
+    - open 539 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/020b2aae-8be0-408c-ab49-20eefa8541af
+- **35** [stale, verify] Research Engineer/Research Scientist, RL/Reasoning, San Francisco (openai)
+    - open 572 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7e198d81-34e0-48b6-b64e-a501a75f9d53
+- **35** [stale, verify] Engineering Manager, Multimodal (API), San Francisco (openai)
+    - open 231 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1d7f4747-54a3-4141-a39a-c6e7700e969b
+- **35** [stale, verify] ChatGPT Performance Engineer, San Francisco (openai)
+    - open 236 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/38ddaa2c-a490-427a-8457-0e92bf00138c
+- **35** [stale, verify] Software Engineer, Research - Human Data, San Francisco (openai)
+    - open 318 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228
+- **35** [stale, verify] Software Engineer, GPU Infrastructure - HPC, San Francisco (openai)
+    - open 305 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f58cb1eb-9642-4a4d-a14d-d7a57d583a11
+- **35** [stale, verify] AI Support Engineer - San Francisco, San Francisco (openai)
+    - open 286 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1a979fd4-1bce-484e-a416-aed2810677a6
+- **35** [stale, verify] Product Manufacturing Engineer, Singapore (openai)
+    - open 291 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/cb9280db-df39-4c88-b411-5fdf149a6e52
+- **35** [stale, verify] Security Engineer, Agent Security, San Francisco (openai)
+    - open 510 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e9bea775-7eb6-438a-ab96-27d5f941e69d
+- **35** [stale, verify] Software Engineer, Database Systems, San Francisco (openai)
+    - open 496 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/2b5e8e15-7952-4170-a927-2ad68e318ed6
+- **35** [stale, verify] Software Engineer, Core Services, San Francisco (openai)
+    - open 507 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/21bfde35-ffec-42d2-a2c6-8a03dad789d5
+- **35** [stale, verify] Software Engineer, Caching Infrastructure, San Francisco (openai)
+    - open 507 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/a20b7fc6-6f01-4618-ba35-37b40083f93e
+- **35** [stale, verify] RE/RS, Data Understanding (MM), San Francisco (openai)
+    - open 192 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d5331989-2a73-446c-be86-ca5379f27563
+- **35** [stale, verify] Software Engineer, Cloud Infrastructure, San Francisco (openai)
+    - open 490 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/12342ebb-dcd4-45e2-b875-fc5447fdb7d8
+- **35** [stale, verify] Research Engineer, Codex, San Francisco (openai)
+    - open 489 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/793964ae-d40b-45e3-9798-84f4b6da48c5
+- **35** [stale, verify] Full-Stack Software Engineer, Intelligence & Investigations, San Francisco (openai)
+    - open 390 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/52c72cb9-7c44-4cba-b440-e05262a38491
+- **35** [stale, verify] Electrical Engineer, Robotics, San Francisco (openai)
+    - open 193 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/8eaa92fb-b908-4624-9b34-1ec7b5aa03d6
+- **35** [stale, verify] Full Stack Software Engineer, Growth, San Francisco (openai)
+    - open 311 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/77bc0b3a-35c1-4ecf-99c7-1b3b19d959ca
+- **35** [stale, verify] Forward Deployed Software Engineer, Gov, Washington, DC (openai)
+    - open 460 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f
+- **35** [stale, verify] Software Engineer, Research Developer Productivity, San Francisco (openai)
+    - open 441 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e6d5ca02-f30b-4ac5-a69d-c947efb430f9
+- **35** [stale, verify] Datacenter Networking Technician, AI Compute Deployment - Stargate, San Francisco (openai)
+    - open 440 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/3ca637f8-c0d6-4253-8568-1f31b02adf76
+- **35** [stale, verify] Software Engineer - Privacy & Compliance, San Francisco (openai)
+    - open 416 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/23b158fe-709e-4bf5-856c-d10953d32f60
+- **35** [stale, verify] Training Performance Engineer, San Francisco (openai)
+    - open 417 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/6eb386ac-9056-4795-aa79-a27e105faf5c
+- **35** [stale, verify] Security Engineer, Infrastructure Security, US - Remote (openai)
+    - open 427 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f51f750f-a737-4441-8f96-30133a2a8049
+- **35** [stale, verify] Software Engineer, Infrastructure Security, US - Remote (openai)
+    - open 427 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2
+- **35** [stale, verify] Protection Scientist Engineer, Integrity  , London, UK (openai)
+    - open 425 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/3fefc615-6950-4a29-9214-eefdc4e659e3
+- **35** [stale, verify] Account Director, Healthcare, San Francisco (openai)
+    - open 185 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/93d9be71-6502-4e48-94c2-1c17724e2bc7
+- **35** [stale, verify] Applied AI Architect - Tokyo, Tokyo, Japan (openai)
+    - open 206 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/57cfe1d3-27b6-4761-909c-fec7829e9227
+- **35** [stale, verify] Forward Deployed Software Engineer - NYC, New York City (openai)
+    - open 362 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/533c0fc9-b773-476d-9f96-a0528efbab0e
+- **35** [stale, verify] Software Engineer, Monetization Delivery, San Francisco (openai)
+    - open 362 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/a4ea79c8-e79f-4126-8c1f-032289024961
+- **35** [stale, verify] Software Engineer, ChatGPT Infrastructure , San Francisco (openai)
+    - open 230 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e6981259-c1d0-46de-8376-56bde28cfb10
+- **35** [stale, verify] Firmware Engineer, RTOS, Consumer Devices, San Francisco (openai)
+    - open 356 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/2710d0c7-8f1c-4e1a-bf7a-4000fc5a8d68
+- **35** [stale, verify] Embedded Systems Software Engineer, Linux Kernel & BSP | Consumer Devices, San Francisco (openai)
+    - open 356 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/20f525b7-f958-4c95-a055-f914ab3adb95
+- **35** [stale, verify] Account Associate - Singapore , Singapore (openai)
+    - open 208 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c
+- **35** [stale, verify] Applied AI Engineer, Seoul, South Korea (openai)
+    - open 335 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/04435c05-7a05-4802-894d-c173327fbac8
+- **35** [stale, verify] Software Engineer, Monetization Product & Platform , San Francisco (openai)
+    - open 333 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73
+- **35** [stale, verify] ASIC Firmware Engineer, Modeling, San Francisco (openai)
+    - open 307 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e4ef18a1-f2f7-4920-a53c-aeadd184d124
+- **35** [stale, verify] Software Engineer, Codex Enterprise, San Francisco (openai)
+    - open 332 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/89f58eb2-519f-4a36-8be0-2e594724e1bc
+- **35** [stale, verify] Account Director, Large Enterprise, Seoul, South Korea (openai)
+    - open 319 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/25920df6-571d-4e05-aa12-384453f406f8
+- **35** [stale, verify] AI Support Engineer - Dublin, Dublin, Ireland (openai)
+    - open 329 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/d5b65a7c-3294-453f-a674-4cb1c0e2aaa7
+- **35** [stale, verify] AI Support Engineer - San Francisco (Weekend Shift), San Francisco (openai)
+    - open 181 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/99f823a1-66ec-44bd-ba30-d3645aa49d74
+- **35** [stale, verify] Signal Integrity Engineer, San Francisco (openai)
+    - open 319 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/97507b0b-1d56-4801-ab20-4f22fe221593
+- **35** [stale, verify] Software Engineer, Build Systems / CI, San Francisco (openai)
+    - open 196 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/202eb061-23d7-4a58-80c8-bc3b41e56d39
+- **35** [stale, verify] Applied AI Architect, Large Enterprise, Munich, Germany (openai)
+    - open 318 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/c00094f9-e071-4870-afec-104beb3ce499
+- **35** [stale, verify] Backend Engineer, Consumer Devices, San Francisco (openai)
+    - open 321 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/8e301350-62fb-4251-bc34-c7036498f08c
+- **35** [stale, verify] iOS Engineer, Applied Foundations, San Francisco (openai)
+    - open 321 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/775240dd-6d36-401a-acca-128df0459610
+- **35** [stale, verify] Android Engineer, Applied Foundations , San Francisco (openai)
+    - open 321 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/6202038a-323b-43ce-ae10-534acba4145c
+- **35** [stale, verify] Software Engineer, Platform Systems, San Francisco (openai)
+    - open 318 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/5e4ed6d1-2417-4bf5-bae0-905931c488e3
+- **35** [stale, verify] Research Program Manager – Adversarial Model Research, San Francisco (openai)
+    - open 315 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/65913e57-80e0-4a1a-bbc3-265ae8a1a41b
+- **35** [stale, verify] Applied AI Architect, Digital Natives, San Francisco (openai)
+    - open 306 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/3a64da1c-bf29-4e52-baa3-a8f35f16ff74
+- **35** [stale, verify] Engineering Manager, Distillation & Detection Platform, San Francisco (openai)
+    - open 201 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/6fbb72e6-1d69-4863-aaf3-3c5830e49e8a
+- **35** [stale, verify] Component and Product Quality Engineer, Interconnects, San Francisco (openai)
+    - open 298 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/2c9d0566-69b1-435e-bd8f-4eefc04dd076
+- **35** [stale, verify] Training - Runtime Foundations Engineer, San Francisco (openai)
+    - open 273 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0fc4742f-21f9-40a3-925e-adeb0a6920c1
+- **35** [stale, verify] Forward Deployed Software Engineer - Seattle, Seattle (openai)
+    - open 278 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7b90b83c-ec28-4e65-a235-6675e37b91c3
+- **35** [stale, verify] Software Engineer, Delivery / CD, San Francisco (openai)
+    - open 217 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2
+- **35** [stale, verify] Customer Success Manager, Ads Solutions (New York City), New York City (openai)
+    - open 210 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/99f4a8ea-6bd0-49a3-b90a-5004c8923523
+- **35** [stale, verify] Software Engineer, Localization, San Francisco (openai)
+    - open 264 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/deff9215-217d-4392-825e-7788cb8205f3
+- **35** [stale, verify] Software Engineer, Full-Stack - Core Experimentation, Seattle (openai)
+    - open 265 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/73e56947-5d8b-414d-a0ac-9dc9b04e2406
+- **35** [stale, verify] Software Engineer, Infrastructure - Core Experimentation , Seattle (openai)
+    - open 265 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/823a05bf-33fb-4d94-9dd8-571723d27b1a
+- **35** [stale, verify] Software Engineer, Codex Core Agents, San Francisco (openai)
+    - open 256 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7ade7a12-845c-4e3a-af23-c028420bd181
+- **35** [stale, verify] Applied AI Engineer, Codex Core Agent, San Francisco (openai)
+    - open 256 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/577e6673-0a4a-491b-9a0d-facbdd3bdf3c
+- **35** [stale, verify] Principal Security Engineer, Infrastructure Security, US - Remote (openai)
+    - open 257 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/8f1b8c6b-b414-4026-a434-6ca32c3b3e0d
+- **35** [stale, verify] Principal Software Engineer, Infrastructure Security, US - Remote (openai)
+    - open 257 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/ace42c6d-8663-4b30-9337-ec70cf071d73
+- **35** [stale, verify] Software Engineer, Infrastructure - Analytics Platform, San Francisco (openai)
+    - open 240 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e44bfa94-0b82-4d0c-b224-02155b76eea9
+- **35** [stale, verify] Product Manager, Integrity, San Francisco (openai)
+    - open 214 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d
+- **35** [stale, verify] Deployment Lead (DL), FDE - Tokyo, Tokyo, Japan (openai)
+    - open 244 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/df514733-46ad-4777-be67-44667bc9fd45
+- **35** [stale, verify] Account Director, Large Enterprise (FSI), Singapore (openai)
+    - open 237 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/10208545-58dd-4cdb-91e1-69b1c2cabe3c
+- **35** [stale, verify] Software Engineer, Foundations Search, San Francisco (openai)
+    - open 237 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/40ed6975-ef61-4807-b748-37c2fa2b76c7
+- **35** [stale, verify] Performance Modeling Lead, San Francisco (openai)
+    - open 231 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f2293c9f-d036-4198-a268-3dad738c8d19
+- **35** [stale, verify] Performance Modeling Engineer, San Francisco (openai)
+    - open 231 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/19fc3e36-3bf3-4a7c-b65f-498d89220436
+- **35** [stale, verify] Full Stack Software Engineer, Education, San Francisco (openai)
+    - open 235 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642
+- **35** [stale, verify] Engineering Manager, Cooperative Systems, Seattle (openai)
+    - open 224 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/817c523c-59b2-4206-ae52-7dd6d36090b4
+- **35** [stale, verify] Performance Modeling Engineer ~2, San Francisco (openai)
+    - open 231 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb
+- **35** [stale, verify] Connectivity Software Engineer, Consumer Devices, San Francisco (openai)
+    - open 417 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/9b2c68f2-5ce8-44f9-a30c-d8016ac66d86
+- **35** [stale, verify] Forward Deployed Engineer - Singapore, Singapore (openai)
+    - open 230 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4
+- **35** [stale, verify] Capacity Systems Software Engineer, San Francisco (openai)
+    - open 199 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/11c51b12-3ba0-4a7a-a0d2-ed0661324dc3
+- **35** [stale, verify] Product Manager, Financial Engineering, San Francisco (openai)
+    - open 217 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc
+- **35** [stale, verify] Networking Operating System Firmware Engineer, San Francisco (openai)
+    - open 215 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f6b9903c-9034-436b-a4ec-4c8643a6d0dd
+- **35** [stale, verify] Account Director, Digital Natives , Tokyo, Japan (openai)
+    - open 209 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/b65d4fb6-1624-4518-bf94-e57ddaa35193
+- **35** [stale, verify] Backend Software Engineer, Applied Foundations, San Francisco (openai)
+    - open 214 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/b398e1c6-0c32-4464-bb34-6ccda901b688
+- **35** [stale, verify] Full-Stack Software Engineer, Applied Foundations, San Francisco (openai)
+    - open 214 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f873dd71-46c9-4be1-8580-bc67c56b4cad
+- **35** [stale, verify] Systems Software Engineer, BMC & Management Plane, San Francisco (openai)
+    - open 214 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/21229750-8bd1-4134-a20e-2a8922b88806
+- **35** [stale, verify] Software Engineer, Core Network Engineering, San Francisco (openai)
+    - open 215 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1fec5ecd-5b7b-45bc-bc8c-ac7184565551
+- **35** [stale, verify] Software Engineer, Developer Productivity - Inference Runtime, San Francisco (openai)
+    - open 211 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/9d48e2e6-41a9-4a90-8b3b-6cc960e95c2f
+- **35** [stale, verify] Data Scientist, Core Experimentation , Seattle (openai)
+    - open 208 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92
+- **35** [stale, verify] Technical Lead - Training Runtime, Data(set) Movement, San Francisco (openai)
+    - open 182 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4cbbf0b1-7c0b-4c42-bf38-48377f847e91
+- **35** [stale, verify] Supply Chain Program Manager (SCPM) - AI Infrastructure, San Francisco (openai)
+    - open 207 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/c3458423-2cd6-40c0-bb5d-a5c3726a1d08
+- **35** [stale, verify] Data Scientist, Safety, San Francisco (openai)
+    - open 206 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/90c711dc-5f50-46e3-a5ab-82359a56d683
+- **35** [stale, verify] AI Systems Engineer, Codex Agents, San Francisco (openai)
+    - open 206 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588
+- **35** [stale, verify] Tech Lead, Deployment & Operations — Custom Infrastructure, San Francisco (openai)
+    - open 205 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/7b05d54f-c4ef-4677-bb05-f69288f585d8
+- **35** [stale, verify] Forward Deployed Security Engineer, Washington, DC (openai)
+    - open 200 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/89d61ae8-1ce1-4187-9edd-da8029979e41
+- **35** [stale, verify] Technical Program Manager, Support Delivery, San Francisco (openai)
+    - open 199 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/b8a1293b-bf5b-488d-8257-869584db6496
+- **35** [stale, verify] Software Engineer, Ad Formats, San Francisco (openai)
+    - open 195 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0b212a4a-6709-4da8-b59d-283a9bbf812e
+- **35** [stale, verify] Software Engineer, Ads Manager, Seattle (openai)
+    - open 195 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/5a4eed17-29d5-41cb-856e-09bfdaffe017
+- **35** [stale, verify] Software Engineer, Monetization ML Infrastructure, San Francisco (openai)
+    - open 189 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/348ac6bf-a5c3-43d1-a14a-5f1a3c8d90fa
+- **35** [stale, verify] Manufacturing Test Engineer, Singapore (openai)
+    - open 185 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/94172ebc-2219-40b4-ae04-c10be0fd2158
+- **35** [stale, verify] Host Systems Software Engineer, San Francisco (openai)
+    - open 187 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/87e5f8c3-3337-480a-9db2-e4cef5db909b
+- **35** [stale, verify] Software Engineer, Cloud Agents, San Francisco (openai)
+    - open 184 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/f6278b60-dd42-4aa8-a3cd-c105f75ae8ae
+- **35** [stale, verify] Researcher, Training - London , London, UK (openai)
+    - open 186 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/6fdc9e35-c9d9-49fb-a8f7-80d2d7f03968
+- **35** [stale, verify] Software Engineer, API Multicloud, San Francisco (openai)
+    - open 180 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/4070d52e-0263-4cd5-9107-052b4ecc1209
+- **35** [stale, verify] Systems Software Engineer, Security, First Party Hardware, San Francisco (openai)
+    - open 182 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/1c48f39f-60ea-4636-87ed-8b4b4f5243e5
+- **35** [stale, verify] Full Stack Software Engineer, ChatGPT ImageGen, San Francisco (openai)
+    - open 181 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/6b47238e-025a-4350-b270-2f3564002fcc
+- **35** [stale, verify] Technical Program Manager, Applied Infrastructure, San Francisco (openai)
+    - open 584 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/0a7f5df1-f5aa-4df6-98a8-5afbc660782b
+- **35** [stale, verify] Software Engineer, Identity Platform , San Francisco (openai)
+    - open 207 days (published date) +35
+    - https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4
+- **35** [stale, verify]  Software Engineer, Security, Cloud, New York, NY (HQ) (ramp)
+    - open 244 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245
+- **35** [stale, verify] Software Engineer, Android, New York, NY (HQ) (ramp)
+    - open 494 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040
+- **35** [stale, verify] Software Engineer, iOS, New York, NY (HQ) (ramp)
+    - open 494 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f
+- **35** [stale, verify] Account Manager | Commercial, New York, NY (HQ) (ramp)
+    - open 362 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/b9568fb8-a47e-4738-87fb-a6d88c3a505f
+- **35** [stale, verify] Product Designer, New York, NY (HQ) (ramp)
+    - open 301 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/eca54d0e-232a-4c3e-bfcc-d6c6add393f5
+- **35** [stale, verify] Customer Activation Manager | Enterprise, New York, NY (HQ) (ramp)
+    - open 620 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/09a9381c-677b-40a5-9ff1-027bd4302c13
+- **35** [stale, verify] Customer Activation Manager | Mid-Market, New York, NY (HQ) (ramp)
+    - open 291 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/8086c65e-b4cc-4bdd-8f1f-5bdf03130ff4
+- **35** [stale, verify] Account Executive | Commercial, New York, NY (HQ) (ramp)
+    - open 424 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/8c004352-f162-4d89-858f-75a649e77ec4
+- **35** [stale, verify] Software Engineer, Growth Platform, New York, NY (HQ) (ramp)
+    - open 434 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/f5b60cf1-c0ec-42c1-89db-ece853e998ab
+- **35** [stale, verify] Software Engineer, Security, Product, New York, NY (HQ) (ramp)
+    - open 321 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966
+- **35** [stale, verify] Software Engineer, Security, Privacy, New York, NY (HQ) (ramp)
+    - open 321 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/95f450a1-0d38-4d58-9aac-9d7e655adc36
+- **35** [stale, verify] Technical Recruiter | Engineering , New York, NY (HQ) (ramp)
+    - open 214 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce
+- **35** [stale, verify] Applied AI Engineer, New York, NY (HQ) (ramp)
+    - open 329 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090
+- **35** [stale, verify] Software Engineer, Backend, Fraud & Identity, New York, NY (HQ) (ramp)
+    - open 255 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/8fa367de-71ba-409e-befd-175a163acb1b
+- **35** [stale, verify] Software Engineer, Backend, Credit, New York, NY (HQ) (ramp)
+    - open 208 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/5598f7b8-4ae2-4105-a2b4-2d0f55c54c40
+- **35** [stale, verify] Data Scientist, New York, NY (HQ) (ramp)
+    - open 187 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/e577622f-6657-4e53-8941-b3a774b04448
+- **35** [stale, verify] Backend Engineer, Ops Engineering, New York, NY (HQ) (ramp)
+    - open 278 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/7bfa613e-151c-469b-9973-c89ee3d14838
+- **35** [stale, verify] Software Engineer, Production Engineering, New York, NY (HQ) (ramp)
+    - open 224 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24
+- **35** [stale, verify] Software Engineer, Backend, Growth, New York, NY (HQ) (ramp)
+    - open 208 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/428f41e2-48e8-409d-b5e3-8053f7fc7a27
+- **35** [stale, verify] Director, Product Design, New York, NY (HQ) (ramp)
+    - open 182 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976
+- **35** [stale, verify] Senior/Lead Recruiter | GTM, New York, NY (HQ) (ramp)
+    - open 200 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/72ba7873-254f-45dc-9e7b-595c9d1f8acf
+- **35** [stale, verify] Account Executive, London, UK (ramp)
+    - open 182 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7
+- **35** [stale, verify] Engagement Manager, London, UK (ramp)
+    - open 180 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/7a6ad0e2-8249-476e-a173-2b1a6bd7766b
+- **35** [stale, verify] Software Engineering Intern, Backend, New York, NY (HQ) (ramp)
+    - open 242 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04
+- **35** [stale, verify] Customer Activation Manager | Strategic Enterprise, New York, NY (HQ) (ramp)
+    - open 325 days (published date) +35
+    - https://jobs.ashbyhq.com/ramp/f330ccd7-59f5-4032-82b0-4448482769e4
+- **35** [stale, verify] Staff Software Engineer, Replit Cloud, Foster City, CA (replit)
+    - open 314 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/f98605a1-36d2-4b2f-b9be-f66064a02645
+- **35** [stale, verify] Senior Software Engineer, Replit Cloud, Foster City, CA (replit)
+    - open 313 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/7fa1826e-d7fd-4837-8485-97de895ba7fc
+- **35** [stale, verify] Engineering Manager, UX , Foster City, CA (replit)
+    - open 288 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/7e48291b-6188-46d7-bc21-1d66a512ffcb
+- **35** [stale, verify] Software Engineer, Enterprise Platform, Foster City, CA (replit)
+    - open 306 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/7b4bc2fe-5860-4f56-8746-aabb852cf0e1
+- **35** [stale, verify] Staff Software Engineer, Enterprise Platform, Foster City, CA (replit)
+    - open 258 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/61cfbcb7-cd1e-49ab-82a1-e93c3962e343
+- **35** [stale, verify] Staff Software Engineer, Agent Platform, Foster City, CA (replit)
+    - open 237 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/43bd4e63-22c3-4b80-abd2-67eaf2c89790
+- **35** [stale, verify] Security Engineer - Vuln Management (Infra), Foster City, CA (replit)
+    - open 195 days (published date) +35
+    - https://jobs.ashbyhq.com/replit/4b290489-9ce6-45f9-bbc8-e1baa4bd8b6f
+- **35** [stale, verify] Enterprise Account Executive, San Francisco, CA (gleanwork)
+    - open 419 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4619072005
+- **35** [stale, verify] Enterprise Account Executive, Japan, Remote - Japan (gleanwork)
+    - open 270 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4672064005
+- **35** [stale, verify] Enterprise Account Executive, New York City, Remote - US (gleanwork)
+    - open 431 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4615117005
+- **35** [stale, verify] Enterprise Account Executive, Ohio Valley, Remote - US (gleanwork)
+    - open 427 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4615635005
+- **35** [stale, verify] Enterprise Account Executive, Sacramento, Remote - US (gleanwork)
+    - open 213 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4693862005
+- **35** [stale, verify] Enterprise Account Executive, Washington, Remote - US (gleanwork)
+    - open 208 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4694661005
+- **35** [stale, verify] Forward Deployed Product Manager, Remote - US (gleanwork)
+    - open 320 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4651950005
+- **35** [stale, verify] Forward Deployed Product Manager, Healthcare, Remote - US (gleanwork)
+    - open 301 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4659407005
+- **35** [stale, verify] Founding Forward Deployed Engineer, Remote - US (gleanwork)
+    - open 320 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4651991005
+- **35** [stale, verify] Head of Product Design , Mountain View, CA (gleanwork)
+    - open 642 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4506459005
+- **35** [stale, verify] Machine Learning Engineer, Search Quality, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 1704 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006735005
+- **35** [stale, verify] Private Equity Partnerships Manager, New York, NY (gleanwork)
+    - open 262 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4673788005
+- **35** [stale, verify] Product Finance Analyst, Bangalore, India (gleanwork)
+    - open 185 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4702832005
+- **35** [stale, verify] Product Management Lead, Mountain View, CA (gleanwork)
+    - open 586 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4559476005
+- **35** [stale, verify] Product Manager, Agent Security & Governance, San Francisco, CA (gleanwork)
+    - open 209 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4694761005
+- **35** [stale, verify] Product Manager, AI, Mountain View, CA (gleanwork)
+    - open 209 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4694764005
+- **35** [stale, verify] Product Manager, Core Experience, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 187 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4702147005
+- **35** [stale, verify] Product Manager, Enterprise Intelligence, San Francisco Bay Area (gleanwork)
+    - open 188 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4701913005
+- **35** [stale, verify] Product Manager, Growth, Mountain View, CA (gleanwork)
+    - open 187 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4702367005
+- **35** [stale, verify] Product Operations, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 661 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4530062005
+- **35** [stale, verify] Quality Assurance Engineer, Bangalore, India (gleanwork)
+    - open 1692 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4012824005
+- **35** [stale, verify] Regional Vice President, New York City, New York, NY (gleanwork)
+    - open 271 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4669911005
+- **35** [stale, verify] Senior Technical Program Manager, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 391 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4628879005
+- **35** [stale, verify] Senior Technical Program Manager, Infrastructure, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 392 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4628714005
+- **35** [stale, verify] Software Engineer, AI/ML Infrastructure, Mountain View, CA (gleanwork)
+    - open 741 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4501783005
+- **35** [stale, verify] Software Engineer, AI & Security, Mountain View, CA (gleanwork)
+    - open 459 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4605446005
+- **35** [stale, verify] Software Engineer, APIs & Context Platform, Mountain View, CA (gleanwork)
+    - open 202 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4696752005
+- **35** [stale, verify] Software Engineer, Backend, Bangalore, India (gleanwork)
+    - open 1704 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006731005
+- **35** [stale, verify] Software Engineer, Consumption Billing & Revenue Platform, Mountain View, CA (gleanwork)
+    - open 308 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4656281005
+- **35** [stale, verify] Software Engineer, Data Foundations, Mountain View, CA (gleanwork)
+    - open 364 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4637208005
+- **35** [stale, verify] Software Engineer, Developer Productivity , Mountain View, CA (gleanwork)
+    - open 431 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4614706005
+- **35** [stale, verify] Software Engineer, Frontend, Mountain View, CA (gleanwork)
+    - open 1704 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006733005
+- **35** [stale, verify] Software Engineer, Fullstack, Mountain View, CA (gleanwork)
+    - open 1704 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006734005
+- **35** [stale, verify] Software Engineer, Machine Learning, Bangalore, India (gleanwork)
+    - open 1622 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4012745005
+- **35** [stale, verify] Software Engineer, Product Backend, Mountain View, CA (gleanwork)
+    - open 916 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4428090005
+- **35** [stale, verify] Software Engineer, Storage, Mountain View, CA (gleanwork)
+    - open 445 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4610281005
+- **35** [stale, verify] Solutions Architect , Remote - US (gleanwork)
+    - open 725 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4508312005
+- **35** [stale, verify] Strategic Account Executive, UKI, London, UK (gleanwork)
+    - open 181 days (published date) +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4702767005
+- **35** [stale, verify] Revenue Strategy Associate - AI Solutions Consulting, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 293 days (published date) +35
+    - https://job-boards.greenhouse.io/mercury/jobs/5806201004
+- **35** [stale, verify] Senior Software Engineer - AI Experiences, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 297 days (published date) +35
+    - https://job-boards.greenhouse.io/mercury/jobs/5803347004
+- **35** [stale, verify] Account Development Representative, Tysons (mongodb)
+    - open 279 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7669637
+- **35** [stale, verify] Account Development Representative, German Speaking, Dublin (mongodb)
+    - open 336 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7337287
+- **35** [stale, verify] Account Development Representative, Italian Speaking, Dublin (mongodb)
+    - open 315 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7338090
+- **35** [stale, verify] Account Executive, Growth, Zurich (mongodb)
+    - open 426 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7217822
+- **35** [stale, verify] Account Executive - Mid Market (Arabic speaker), Cork, Ireland; Dublin, Ireland (mongodb)
+    - open 221 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7056256
+- **35** [stale, verify] Account Executive - Mid Market (UKI), Cork, Ireland; Dublin, Ireland (mongodb)
+    - open 593 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6826191
+- **35** [stale, verify] Associate Commercial Growth Account Executive - Spanish Speaking, Austin (mongodb)
+    - open 221 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6875094
+- **35** [stale, verify] Commercial Growth Account Executive, Boston (mongodb)
+    - open 368 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7172630
+- **35** [stale, verify] Contract Sourcer, Talent Discovery, United States (mongodb)
+    - open 262 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7738964
+- **35** [stale, verify] Engagement Manager, Seoul (mongodb)
+    - open 222 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7861722
+- **35** [stale, verify] Enterprise Account Executive, Paris (mongodb)
+    - open 445 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7256839
+- **35** [stale, verify] Enterprise Account Executive	, Los Angeles (mongodb)
+    - open 647 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6587328
+- **35** [stale, verify] Enterprise Account Executive, Acquisition, Mexico City (mongodb)
+    - open 1062 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=5607962
+- **35** [stale, verify] Enterprise Account Executive (Cyber), Tel Aviv (mongodb)
+    - open 292 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7628750
+- **35** [stale, verify] Enterprise Account Executive, Federal, Tysons (mongodb)
+    - open 522 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7028355
+- **35** [stale, verify] Enterprise Account Executive, Growth, Israel (mongodb)
+    - open 180 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7996805
+- **35** [stale, verify] Enterprise Account Executive, Growth (Digital Native), Tel Aviv (mongodb)
+    - open 658 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6640101
+- **35** [stale, verify] Enterprise Account Executive, KSA Public Sector (Arabic Speaker), Dubai (mongodb)
+    - open 244 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7429695
+- **35** [stale, verify] Enterprise Account Executive, Public Sector, Brazil (mongodb)
+    - open 690 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6530934
+- **35** [stale, verify] Enterprise Account Manager - OEM, Beijing; Shanghai; Shenzhen (mongodb)
+    - open 592 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6829771
+- **35** [stale, verify] Enterprise Business Development Representative, Boston (mongodb)
+    - open 411 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7310552
+- **35** [stale, verify] Enterprise Business Development Representative , Mexico City (mongodb)
+    - open 398 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7318049
+- **35** [stale, verify] Enterprise Sales Development Representative, Austin (mongodb)
+    - open 412 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7311204
+- **35** [stale, verify] Manager, Site Reliability Engineering - Storage Layer Service, New York City (mongodb)
+    - open 257 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7743304
+- **35** [stale, verify] Principal Partner Specialist, Berlin; Frankfurt; Munich; Stuttgart (mongodb)
+    - open 213 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7887608
+- **35** [stale, verify] Salesforce Engineer III, FedRAMP, United States (mongodb)
+    - open 194 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7948530
+- **35** [stale, verify] Senior Administrator - Business Systems, India (mongodb)
+    - open 234 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7778975
+- **35** [stale, verify] Senior Customer Success Manager - French Speaking, Montreal (mongodb)
+    - open 181 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7944089
+- **35** [stale, verify] Senior / Enterprise Account Executive, Acquisition, Sydney (mongodb)
+    - open 672 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6586315
+- **35** [stale, verify] Senior Enterprise Account Executive, Growth, Stockholm (mongodb)
+    - open 677 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6582052
+- **35** [stale, verify] Senior Manager, Recruiting Operations, Austin; Chicago; New York City; Palo Alto; San Francisco (mongodb)
+    - open 242 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7782383
+- **35** [stale, verify] Senior Manager, Technical Revenue, Austin; New York City; Palo Alto (mongodb)
+    - open 262 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7736164
+- **35** [stale, verify] Senior Pre-Sales Solutions Architect, Boston (mongodb)
+    - open 382 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7409331
+- **35** [stale, verify] Senior Product Manager, Dublin; Ireland (mongodb)
+    - open 318 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7113803
+- **35** [stale, verify] Senior Research Scientist, Palo Alto (mongodb)
+    - open 210 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7891161
+- **35** [stale, verify] Senior Software Engineer, Atlas Clusters, Dublin (mongodb)
+    - open 305 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7588895
+- **35** [stale, verify] Senior Software Engineer, Forward Deployed AI Engineer, Ireland (mongodb)
+    - open 305 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7590735
+- **35** [stale, verify] Senior Solutions Architect, Beijing (mongodb)
+    - open 480 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7157100
+- **35** [stale, verify] Senior Solutions Architect (Pre-Sales), San Francisco (mongodb)
+    - open 402 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7368165
+- **35** [stale, verify] Services Sales (Engagement Manager), San Francisco (mongodb)
+    - open 300 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7599693
+- **35** [stale, verify] Site Reliability Engineer 3, New York City (mongodb)
+    - open 230 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7821316
+- **35** [stale, verify] Site Reliability Engineer (Senior or Staff), Atlas, Austin; Boston; Chicago; Miami; New York City; Philadelphia; Pittsburgh; Raleigh; United States; Washington DC (mongodb)
+    - open 234 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7727964
+- **35** [stale, verify] Software Engineer 2, Dublin (mongodb)
+    - open 293 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7613695
+- **35** [stale, verify] Solutions Architect, German speaker, Poland (mongodb)
+    - open 319 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7557618
+- **35** [stale, verify] Staff Engineer - Business Systems (Integrations), Gurugram (mongodb)
+    - open 221 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7778981
+- **35** [stale, verify] Staff Engineer, Query Execution, Austin; Dallas; New York City; Seattle (mongodb)
+    - open 208 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7915330
+- **35** [stale, verify] Staff Product Manager - Internal AI, Palo Alto (mongodb)
+    - open 244 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7781724
+- **35** [stale, verify] Staff Research Scientist, Palo Alto (mongodb)
+    - open 193 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7956670
+- **35** [stale, verify] Staff Site Reliability Engineer, Infrastructure Security, Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC (mongodb)
+    - open 326 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=6982487
+- **35** [stale, verify] Staff Technical Program Manager, GTM Tech, Gurugram (mongodb)
+    - open 327 days (published date) +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7493634
+- **35** [stale, verify] Applications Scientist, Materials Science, Japan , Tokyo (schrdinger)
+    - open 530 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/6619838003
+- **35** [stale, verify] Computational Chemist, Senior Scientist, Tokyo (schrdinger)
+    - open 251 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7637372003
+- **35** [stale, verify] Materials Science Account Manager, Munich; Mannheim (schrdinger)
+    - open 1384 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/5523003003
+- **35** [stale, verify] Principal Scientist I / II, Medicinal Chemistry, New York; San Diego (schrdinger)
+    - open 423 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7482226003
+- **35** [stale, verify] Senior Software Developer (Backend), LiveDesign - Hyderabad, Hyderabad (schrdinger)
+    - open 231 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7694485003
+- **35** [stale, verify] Vice President of Marketing, New York; Cambridge, MA (schrdinger)
+    - open 257 days (published date) +35
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7622156003
+- **35** [stale, verify] AI Software Engineer, Belgium, Zaventem (sonyinteractiveentertainmentglobal)
+    - open 181 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6017275004
+- **35** [stale, verify] Baseball Test Analyst, United States, San Diego, CA (sonyinteractiveentertainmentglobal)
+    - open 185 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6015683004
+- **35** [stale, verify] Lead Lighting Artist, Finland, Helsinki (sonyinteractiveentertainmentglobal)
+    - open 586 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5528946004
+- **35** [stale, verify] Manager, Software Engineering DevEx, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 258 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5831551004
+- **35** [stale, verify] Senior Data Scientist -  Experimentation & Measurement, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 333 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5743956004
+- **35** [stale, verify] Senior Data Scientist -  Experimentation & Measurement , United States, San Diego, CA (sonyinteractiveentertainmentglobal)
+    - open 319 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5755168004
+- **35** [stale, verify] Senior Graphics Programmer, Mobile (iOS/Android), United States, San Diego, CA (sonyinteractiveentertainmentglobal)
+    - open 244 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5849862004
+- **35** [stale, verify] Senior IT Systems Engineer-Studio IT, United States, Los Angeles, CA (sonyinteractiveentertainmentglobal)
+    - open 213 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5983598004
+- **35** [stale, verify] Senior Manufacturing Engineer, Taiwan, Taipei City (sonyinteractiveentertainmentglobal)
+    - open 257 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5832064004
+- **35** [stale, verify] Senior Product Analyst, United States, Remote (sonyinteractiveentertainmentglobal)
+    - open 202 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5988338004
+- **35** [stale, verify] Senior Service Reliability Engineer, Germany, Berlin (sonyinteractiveentertainmentglobal)
+    - open 231 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5976661004
+- **35** [stale, verify] Senior/Staff Software Engineer - Rendering API, United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 250 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5837061004
+- **35** [stale, verify] Site Reliability Engineer, Germany, Berlin (sonyinteractiveentertainmentglobal)
+    - open 231 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5976696004
+- **35** [stale, verify] Sr Director, Sound Design, United States, Remote (sonyinteractiveentertainmentglobal)
+    - open 213 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5988572004
+- **35** [stale, verify] Sr Software Engineer, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 207 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5996147004
+- **35** [stale, verify] Staff Data Scientist -  Experimentation & Measurement , United States, Remote (sonyinteractiveentertainmentglobal)
+    - open 319 days (published date) +35
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5778928004
+- **35** [stale, verify] AI Infrastructure Systems Engineer, San Francisco (togetherai)
+    - open 207 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5138540007
+- **35** [stale, verify] Customer Success Engineer (CSE), GPU Cluster, San Francisco (togetherai)
+    - open 221 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5123203007
+- **35** [stale, verify] Forward Deployed Engineer, Strategic Inference , San Francisco (togetherai)
+    - open 214 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5131941007
+- **35** [stale, verify] Infrastructure Security Lead, San Francisco (togetherai)
+    - open 664 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4649446007
+- **35** [stale, verify] Lead/Manager AI Infra Systems Engineering Team, Amsterdam  (togetherai)
+    - open 250 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5090473007
+- **35** [stale, verify] Lead Product Designer, San Francisco (togetherai)
+    - open 284 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5062829007
+- **35** [stale, verify] Machine Learning Engineer - Inference, San Francisco  (togetherai)
+    - open 914 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4385540007
+- **35** [stale, verify] Platform Engineer, Model Shaping, San Francisco  (togetherai)
+    - open 509 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4790243007
+- **35** [stale, verify] Recruiting Coordinator, San Francisco (togetherai)
+    - open 773 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4550767007
+- **35** [stale, verify] Sales Development Engineer, San Francisco (togetherai)
+    - open 398 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4967737007
+- **35** [stale, verify] Senior Backend Engineer, Inference Platform, San Francisco (togetherai)
+    - open 472 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4835763007
+- **35** [stale, verify] Senior Developer Productivity Engineer, San Francisco (togetherai)
+    - open 530 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4774159007
+- **35** [stale, verify] Senior IT Support Engineer, San Francisco, CA (togetherai)
+    - open 446 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4906792007
+- **35** [stale, verify] Senior Network Engineer (NL, India Remote or Singapore Remote), Amsterdam (togetherai)
+    - open 321 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5026002007
+- **35** [stale, verify] Senior Program Manager, Data Center Delivery, Remote (togetherai)
+    - open 272 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5070981007
+- **35** [stale, verify] Senior Software Engineer - AI Compute, Together Cloud, San Francisco (togetherai)
+    - open 553 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4749787007
+- **35** [stale, verify] Senior Software Engineer, Observability, San Francisco (togetherai)
+    - open 394 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4971774007
+- **35** [stale, verify] Senior Technical Recruiter, AI/ML Research, San Francisco (togetherai)
+    - open 193 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5135941007
+- **35** [stale, verify] Solutions Architect, West, San Francisco (togetherai)
+    - open 684 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4627491007
+- **35** [stale, verify] Staff Engineer, Distributed Storage & AI Infrastructure, San Francisco (togetherai)
+    - open 186 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5155722007
+- **35** [stale, verify] Strategic Account Executive, San Francisco, New York City (togetherai)
+    - open 683 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4543435007
+- **35** [stale, verify] Systems Research Engineer, GPU Programming, San Francisco (togetherai)
+    - open 1056 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4188119007
+- **35** [stale, verify] Technical Support Engineer (GPU Cluster), India , Pune or Bangalore, India (togetherai)
+    - open 466 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/4840844007
+- **35** [stale, verify] Technical Support Engineer (Inference) - India Weekends, Pune or Bangalore, India (togetherai)
+    - open 272 days (published date) +35
+    - https://job-boards.greenhouse.io/togetherai/jobs/5069532007
+- **25** [stale, verify] Director of Product, ClickHouse Cloud, United States (clickhouse)
+    - open 130 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/c06d1e07-e6e9-4129-9f0c-093f7ebd56b2
+- **25** [stale, verify] Senior Software Engineer, Identity & Authorization Platform - EMEA, Germany (clickhouse)
+    - open 168 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/4dc25e4c-6710-4b47-aedc-7caa260f043a
+- **25** [stale, verify] Senior Site Reliability Engineer- (APJ-Remote), Singapore (clickhouse)
+    - open 147 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880
+- **25** [stale, verify] Solutions Architect - Mexico, Mexico City (clickhouse)
+    - open 153 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2
+- **25** [stale, verify] Senior Software Engineer - Cloud Partner Integrations, United States (clickhouse)
+    - open 145 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/bdb81a3b-dd72-4785-a908-9fd394025f73
+- **25** [stale, verify] Senior Cloud Data Infrastructure Engineer (APJ Remote), Singapore (clickhouse)
+    - open 138 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/b6e7fb97-e7e2-4e29-9476-b777d787a94c
+- **25** [stale, verify] Senior Cloud Data Infrastructure Engineer (US Remote), United States (clickhouse)
+    - open 138 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa
+- **25** [stale, verify] Senior Cloud Software Engineer - Observability Platform, United States (clickhouse)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/e863d643-244a-422a-b750-292e0a0d555f
+- **25** [stale, verify] Offensive Security Engineer - EMEA, EMEA (clickhouse)
+    - open 126 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/75561c67-9c76-4f45-b1a3-70848470bd1e
+- **25** [stale, verify] Enterprise Account Executive - Minnesota, United States (clickhouse)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/cdca3956-daa8-4d45-a5ea-c599924b7e2f
+- **25** [stale, verify] Enterprise Account Executive - Nordics (Sweden or Denmark), Sweden (clickhouse)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/874ab976-6e27-4d89-9e16-8ae452bbaaac
+- **25** [stale, verify] Senior Consulting Engineer - Australia, Australia (clickhouse)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/d277e904-27cb-486b-b226-f13584803774
+- **25** [stale, verify] Senior Consulting Engineer - AMER, NAMER and LatAm (clickhouse)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/acaa223a-663e-445f-85f7-a5a4eb7f4f05
+- **25** [stale, verify] Senior Consulting Engineer - Japan, Japan (clickhouse)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/4995d5fb-24e8-4981-af74-5a499361e5e4
+- **25** [stale, verify] Technical Account Manager Architect - India, India (clickhouse)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40
+- **25** [stale, verify] シニアコンサルティングエンジニア, Japan (clickhouse)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/0dc6da1f-6167-41af-901a-c9b43fc04a43
+- **25** [stale, verify] AI Operations Engineer - NAMER, NAMER and LatAm (clickhouse)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966
+- **25** [stale, verify] Enterprise Account Executive - Delhi, India (clickhouse)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8
+- **25** [stale, verify] Solutions Architect - Pacific Northwest , Seattle (clickhouse)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/58e30f20-26a9-4940-bd56-f2021d3ae91d
+- **25** [stale, verify] Solutions Architect - Netherlands, The Netherlands (clickhouse)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/d10194a8-a919-49ec-8beb-b2f13e5098dd
+- **25** [stale, verify] Incident Response Security Engineer, United States (clickhouse)
+    - open 104 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84
+- **25** [stale, verify] Director, People Systems, NAMER and LatAm (clickhouse)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/e747f432-d6c9-45de-a216-59b030a1d6df
+- **25** [stale, verify] Enterprise Solutions Architect-Greater China Region, Singapore (clickhouse)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/b1d83314-030f-4335-88d6-8f440ee0039d
+- **25** [stale, verify] Engineering Manager, Postgres, United States (clickhouse)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/c832d609-ec6c-4f0f-8808-269e804846b6
+- **25** [stale, verify] Senior Cloud Software Engineer - Efficiency Engineering, NAMER and LatAm (clickhouse)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/clickhouse/db498a8c-c8d8-405b-b86a-0943a5122e7d
+- **25** [stale, verify] Senior Account Executive - US Public Sector (Civilian and Federal), Washington, DC (cohere)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/98f69f63-2f54-4813-86ea-13d67336326e
+- **25** [stale, verify] Forward Deployed Engineer, Sovereign AI, Ottawa (cohere)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/556467eb-3dc8-46e2-b015-277872210997
+- **25** [stale, verify] Strategic Account Executive - Energy (Oil and Gas) & Utilities , Houston (cohere)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/c0cab8c2-7215-449b-92c8-44b48c313514
+- **25** [stale, verify] Account Executive, SLED (West), United States (cohere)
+    - open 133 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/fdf2e205-0c85-4940-9450-aa024379746a
+- **25** [stale, verify] Data Annotation Specialist, Data Science, Canada (cohere)
+    - open 157 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/9845c80d-95ba-4769-94a7-62408d73d603
+- **25** [stale, verify] Technical Program Manager, AI Delivery for Public Sector & Defence, Canada , Ottawa (cohere)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/01a34bc3-6421-4af2-bf5b-f42e98155dda
+- **25** [stale, verify] Senior Research Engineer - Safety Tooling and Data, New York (cohere)
+    - open 164 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e
+- **25** [stale, verify] Technical Program Manager, AI Delivery for Public Sector & Defence, UK, London (cohere)
+    - open 139 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/10306789-4fd5-4f1d-90aa-8132c2df2848
+- **25** [stale, verify] Technical Program Manager, AI Delivery for Public Sector & Defense, France, France (cohere)
+    - open 140 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/fc5cb642-23df-430e-ae84-67215384be1c
+- **25** [stale, verify] Data Annotation Specialist, Generalist, Canada (cohere)
+    - open 136 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa
+- **25** [stale, verify] Member of Technical Staff, Agentic Environments , Europe (cohere)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/8878b0d0-7d88-4ee9-bc17-b0dd237e39a0
+- **25** [stale, verify] Business Development Representative , Dubai (cohere)
+    - open 129 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/dbe76343-a8ae-445c-b2f9-c5a304d54f6a
+- **25** [stale, verify] Business Development Representative, Toronto (cohere)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2
+- **25** [stale, verify] Government Affairs Lead - Middle East (UAE or Saudi Arabia based), United Arab Emirates (cohere)
+    - open 115 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/2dc8b505-128a-4bc8-b8c1-7084e7d26530
+- **25** [stale, verify] Member of Technical Staff - RL Environments , London (cohere)
+    - open 112 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/dc523c5b-9477-46c4-a122-4f3b2b8f4b67
+- **25** [stale, verify] Forward Deployed Engineer, Agentic Platform (UK Public Sector), United Kingdom (cohere)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935
+- **25** [stale, verify] Customer Success Manager - UAE, Dubai (cohere)
+    - open 110 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/abd68512-a6e1-4221-bc60-dec83623408a
+- **25** [stale, verify] Customer Success Manager - Public Sector & Defense, France, France (cohere)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/597e18f5-c33c-4350-8bcd-05a751cece3a
+- **25** [stale, verify] Account Executive, META, Dubai (cohere)
+    - open 110 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/c21c76f0-4a2f-4666-a256-01f454d1d479
+- **25** [stale, verify] Solutions Architect - Nordics, Stockholm (cohere)
+    - open 103 days (published date) +25
+    - https://jobs.ashbyhq.com/cohere/a42976d7-0ae5-4892-b3ba-bf5510c6cecd
+- **25** [stale, verify] Senior Technical Program Manager - Security, US - Remote (openai)
+    - open 165 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c414f15f-60c4-40b5-a896-d2ad6c7f4415
+- **25** [stale, verify] Software Engineer, Financial Engineering, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4ef5bf23-cf0e-4b97-a639-11f963c99b88
+- **25** [stale, verify] Software Engineer, Compute Foundations Systems, San Francisco (openai)
+    - open 139 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/770d5c3f-4e72-4b49-aec4-d444e8ad7a64
+- **25** [stale, verify] Research Program Manager , San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c7c5ef17-af83-483c-a825-f461f9f63b17
+- **25** [stale, verify] Software Engineer, Privacy Engineering, San Francisco (openai)
+    - open 145 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/07153f7c-7e8b-4283-a879-cb07a224e083
+- **25** [stale, verify] Control Systems Software Engineer, Robotics, San Francisco (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/60573bf4-13ad-4933-aba7-729f428e9f69
+- **25** [stale, verify] Applied AI Engineer, Cyber, Government, Washington, DC (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/be7b1bf5-37ab-40f7-9ec1-e9732244f12a
+- **25** [stale, verify] Research Engineer, Privacy, San Francisco (openai)
+    - open 146 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/cc434f5b-dc0b-42fd-97ec-e0171545c6e9
+- **25** [stale, verify] Software Engineer, ChatGPT Infrastructure, London, UK (openai)
+    - open 132 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/621bb104-9daa-4c9e-949a-03d5730334e8
+- **25** [stale, verify] Manager, Applied AI Engineering (Digital Natives), San Francisco (openai)
+    - open 103 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ba2ead69-d118-4a91-a4d7-c880d17fa7f9
+- **25** [stale, verify] Hardware Operations Engineer, San Francisco (openai)
+    - open 170 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/b9a4a809-a965-4dbe-aeef-6ce1593903dd
+- **25** [stale, verify] Senior Support Engineer - Singapore, Singapore (openai)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/b3e5fcf7-50ad-4765-ac03-ac71e8b20cb8
+- **25** [stale, verify] Data Program Manager, Human Data, San Francisco (openai)
+    - open 110 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/932c9cc1-c542-4f67-8d0d-443de87b8213
+- **25** [stale, verify] Sales Development Manager, Enterprise (AMER), San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/dd48e74c-b08e-4527-8d1a-9297856b015a
+- **25** [stale, verify] Trust & Safety Ads Operations Analyst, Programs, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c9e9e3a5-fb93-4162-b876-6266016819c0
+- **25** [stale, verify] Account Director, Digital Native, Seoul, South Korea (openai)
+    - open 108 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/52263a22-1621-4dbb-9a11-ae4490f2acc8
+- **25** [stale, verify] Federal Account Director, National Security, Washington, DC (openai)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/dc0b907b-f833-4559-8fd8-d3d4c80b58d8
+- **25** [stale, verify] Support Vendor Manager, San Francisco (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d4084bb6-f9fa-46df-87ef-da6caed88455
+- **25** [stale, verify] Account Director, Digital Native Large Enterprise, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/673ca4f5-b5dc-448f-be3c-4f888a6d13ed
+- **25** [stale, verify] Account Director, Digital Native Enterprise, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/fbb68247-eb54-4ad1-94b4-26e0dc24fd23
+- **25** [stale, verify] Engineering Manager, Core Services , San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ebc65e7d-d86a-4066-aa82-3a7758d97bb6
+- **25** [stale, verify] Member of Executive Operations, San Francisco (openai)
+    - open 172 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9dfe4c27-84c0-4150-9ebe-8d4f12a95404
+- **25** [stale, verify] Enablement Lead, Government, Washington, DC (openai)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4cfc6b6b-dd8f-4101-897d-3217e45db1e4
+- **25** [stale, verify] Product Manufacturing Engineer - PCBA, San Francisco (openai)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/8a86b02b-6063-4124-863f-7e41e9849e22
+- **25** [stale, verify] Applied AI Engineer, Codex | Tokyo, Tokyo, Japan (openai)
+    - open 91 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6668417f-6878-4244-940f-9a99ae4ebcb0
+- **25** [stale, verify] Engineering Manager, MLE, San Francisco (openai)
+    - open 167 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/8caa3654-aa0e-48f3-a231-5e9dc276253d
+- **25** [stale, verify] Applied AI Engineer, API Platform, Digital Natives, San Francisco (openai)
+    - open 152 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5c3a17db-62f1-4145-93b0-2f207d4d4af8
+- **25** [stale, verify] Forward Deployed Engineer - Sydney, Sydney, Australia (openai)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9e39d642-6c78-4c21-bc86-49b1773c933c
+- **25** [stale, verify] Partner Director, McKinsey Alliance , San Francisco (openai)
+    - open 117 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/28c96920-a412-47c0-88f8-342790d779ff
+- **25** [stale, verify] Machine Learning Engineer, API Multicloud, San Francisco (openai)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5acf4854-1d42-40ca-bff8-4f6f04cdce68
+- **25** [stale, verify] Support Operations Manager, San Francisco (openai)
+    - open 147 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e
+- **25** [stale, verify] Full Stack Software Engineer, Agent Enablement, San Francisco (openai)
+    - open 173 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/2d7f1028-ce9b-49c7-acc8-782714ca1cf4
+- **25** [stale, verify] Software Engineer, Compute Infrastructure, San Francisco (openai)
+    - open 115 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ca300a6d-a2a7-4580-aad7-323fbdfee7b1
+- **25** [stale, verify] Account Associate, Japan, Tokyo, Japan (openai)
+    - open 151 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95
+- **25** [stale, verify] AI Support Engineer - Singapore (Korean Speaking), Singapore (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062
+- **25** [stale, verify] AI Support Engineer - Tokyo (Korean Speaking), Tokyo, Japan (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/3dcfbfbf-9ac2-46fe-8cce-4e2660d98be4
+- **25** [stale, verify] Software Engineer, API Safety, San Francisco (openai)
+    - open 108 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/990397de-c00c-4577-b093-d8c82b4e9145
+- **25** [stale, verify] Manager, Applied AI Engineering (Startups), San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7bdb15f0-1e3b-4352-b948-47fb35f25d71
+- **25** [stale, verify] Safety Transparency Editor, Safety Systems, San Francisco (openai)
+    - open 143 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a6a421a5-0d3d-4f2f-9767-7c25b6e7d2fc
+- **25** [stale, verify] Researcher, Frontier Cybersecurity Risks, San Francisco (openai)
+    - open 126 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/66e76c14-bb6e-4e26-a333-744bbe35abbb
+- **25** [stale, verify] Compensation Business Partner, GTM , San Francisco (openai)
+    - open 143 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/f4720507-3c44-4162-af21-206ac3a78007
+- **25** [stale, verify] Cyber Operations Lead, Critical Harm Operations, San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3
+- **25** [stale, verify] Account Director, Digital Natives - Nordics, Stockholm, Sweden (openai)
+    - open 91 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4e51e1ac-3fe0-46b5-b036-6143826ecfa5
+- **25** [stale, verify] Applied AI Engineer, Startups , Tokyo, Japan (openai)
+    - open 125 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/eacbd123-83fb-42c6-a5d5-e914b8e135b8
+- **25** [stale, verify] Technical Program Manager, Applied API & Product , San Francisco (openai)
+    - open 153 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/cffa3a8d-918a-4e91-a1c6-3fa84a454408
+- **25** [stale, verify] Research Engineer/Research Scientist-Post Training, San Francisco (openai)
+    - open 165 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3
+- **25** [stale, verify] Account Director, Financial Services Industry - Japan, Tokyo, Japan (openai)
+    - open 174 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/570df8ac-dacb-4686-b59c-ef48eed0580c
+- **25** [stale, verify] Research Program Manager, Human Data Campaigns, San Francisco (openai)
+    - open 139 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5edd5a13-2fc9-427c-ad88-2b67c97a0afe
+- **25** [stale, verify] Full Stack Software Engineer, Codex, San Francisco (openai)
+    - open 179 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5ebd5f66-75db-4a96-8d39-babc14f1c582
+- **25** [stale, verify] Software Engineer, Private Computing, San Francisco (openai)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0f887fe6-39f4-44f6-8ee5-230c3002f0d7
+- **25** [stale, verify] GRC Technical Program Manager, Product Lifecycle Assurance, San Francisco (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/cf1e5c80-f42e-45ab-a937-2a4024b961e1
+- **25** [stale, verify] Full Stack Software Engineer, Consumer Verticals, San Francisco (openai)
+    - open 175 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/39e06ef9-5e62-425d-81e2-e8690188011f
+- **25** [stale, verify] System Performance Engineer, Consumer Devices, San Francisco (openai)
+    - open 175 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/3fe77c71-1f20-45b5-8291-62f0d2104989
+- **25** [stale, verify] Account Director, Public Sector - Tokyo, Tokyo, Japan (openai)
+    - open 173 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/e6050096-9dcc-4054-8f3c-02af8b5bcbeb
+- **25** [stale, verify] Forward Deployed Engineer - Seoul, Seoul, South Korea (openai)
+    - open 167 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/b43339a1-e830-4761-a193-3438f34f9ebb
+- **25** [stale, verify] Applied AI Architect, Cyber, San Francisco (openai)
+    - open 167 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/b46ffd99-f9f2-440c-ac13-448eb7911ad6
+- **25** [stale, verify] Applied AI Engineer, Cyber, Singapore (openai)
+    - open 152 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7
+- **25** [stale, verify] Account Director, Life Sciences, San Francisco (openai)
+    - open 166 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0b32c370-a2bb-4784-a326-67dfbb130ef5
+- **25** [stale, verify] Applied AI Engineer, Cyber | Tokyo, Tokyo, Japan (openai)
+    - open 152 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/1328e781-c66c-4f71-8eb0-6c684273833b
+- **25** [stale, verify] Account Associate - Singapore (Mandarin-speaking), Singapore (openai)
+    - open 165 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/974fff14-f2d7-4a99-8740-eb8dc5300d82
+- **25** [stale, verify] Device Safety & Risk Operations Fraud Specialist, San Francisco (openai)
+    - open 164 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/24f3c017-d844-4df1-bc52-71f95b6e731d
+- **25** [stale, verify] Technical Program Manager, Strategic Initiatives, San Francisco (openai)
+    - open 154 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ee047eec-ae79-474b-9f1b-764242bc3c63
+- **25** [stale, verify] Founding Full Stack Software Engineer, Legal, San Francisco (openai)
+    - open 161 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/fcb0ed1a-9329-4e8f-8aab-92bb626d8141
+- **25** [stale, verify] Researcher, Alignment CoT Monitorability, San Francisco (openai)
+    - open 125 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/82492010-ea96-449d-9949-b726b1a22616
+- **25** [stale, verify] Manager, Applied AI Engineering  (Enterprise), New York City (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0a24703f-6108-4422-807e-78831dd98ed1
+- **25** [stale, verify] Software Engineer, ChatGPT Shopping, San Francisco (openai)
+    - open 151 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ca54cd23-2bcc-4327-bcb6-46d81ed414a8
+- **25** [stale, verify] Applied AI Engineer, Enterprise, San Francisco (openai)
+    - open 152 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9
+- **25** [stale, verify] Software Engineer, Model Deployment- ChatGPT Engineering, London, UK (openai)
+    - open 112 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/f8b84ae5-743b-41c9-8432-02dff9993d6b
+- **25** [stale, verify] Full Stack Engineer, Enterprise Expansions, San Francisco (openai)
+    - open 147 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d1c6cb87-a44d-4d04-92a8-dc40eccd090e
+- **25** [stale, verify] Manager, Forward Deployed Engineer - Tokyo, Tokyo, Japan (openai)
+    - open 139 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/bef38cc8-b13c-4ca8-8e1c-7d97139efdea
+- **25** [stale, verify] Engineering Manager, Core Experimentation, Seattle (openai)
+    - open 150 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/eda0d516-94bd-4257-9679-aded0d709fba
+- **25** [stale, verify] PCBA Manufacturing Engineer, Singapore (openai)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a547274b-246c-41a0-8590-a874fcc6f28b
+- **25** [stale, verify] Technical Program Manager, Cloud AI Partnerships, San Francisco (openai)
+    - open 112 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/db993e24-ce4f-4f55-9187-403726bcb957
+- **25** [stale, verify] Applied AI Engineer, Plugins, San Francisco (openai)
+    - open 146 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1
+- **25** [stale, verify] Support Delivery Lead, Government, Washington, DC (openai)
+    - open 143 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/362a91cc-8e64-4922-a650-68161de60daa
+- **25** [stale, verify] Growth - Digital Marketing (Business), San Francisco (openai)
+    - open 138 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3
+- **25** [stale, verify] Growth - Digital Marketing (Enterprise), San Francisco (openai)
+    - open 138 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/2b9fa1aa-d844-4aa5-a762-6ac9bbb27d33
+- **25** [stale, verify] Applied AI Engineer, Sign in with ChatGPT, San Francisco (openai)
+    - open 139 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c1a28411-266b-487b-8ef3-03efb254fc36
+- **25** [stale, verify] Software Engineer, AI accelerator Runtime, San Francisco (openai)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9248eab6-74e0-4940-98eb-ca09b17da532
+- **25** [stale, verify] Commissioning Project Lead, Data Center Delivery, San Francisco (openai)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553
+- **25** [stale, verify] AI Support Engineer - Singapore, Singapore (openai)
+    - open 138 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064
+- **25** [stale, verify] AI Support Engineer - Tokyo, Tokyo, Japan (openai)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/f520fee9-859b-41e4-9f0b-ae03da7fca88
+- **25** [stale, verify] Early Access Deployment Engineer, San Francisco (openai)
+    - open 136 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ee6b7ece-ffcb-4546-8b4c-ef755ec21c14
+- **25** [stale, verify] Software Engineer - Data Aquisition (systems), San Francisco (openai)
+    - open 133 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/70aaaafa-fe2f-4409-9a72-c0faf50d7d01
+- **25** [stale, verify] Mechanical Commissioning Lead, San Francisco (openai)
+    - open 124 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0f58ac8e-6dd2-400d-9c34-29c62b7804b5
+- **25** [stale, verify] Electrical Commissioning Lead, San Francisco (openai)
+    - open 120 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4d0b1eb5-ea5d-460b-8fe6-23c45b0703f5
+- **25** [stale, verify] Software Engineer, Enterprise Verticals, San Francisco (openai)
+    - open 131 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/3229b152-015f-49ad-9921-9c9de95570c8
+- **25** [stale, verify] Data Scientist, Ads Demand, San Francisco (openai)
+    - open 130 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/1eb32675-b1a0-4c0a-9b57-19ceab07e9e0
+- **25** [stale, verify] Data Scientist, SMB Ads Growth , San Francisco (openai)
+    - open 130 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/f5dfd3aa-3bf6-49e2-b780-0da281a21533
+- **25** [stale, verify] Software Engineer, API Multimodal, San Francisco (openai)
+    - open 129 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/96de8acb-556e-451b-bc84-7124bb4b0a20
+- **25** [stale, verify] Software Engineer, API Enterprise Controls, San Francisco (openai)
+    - open 124 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4c0a6cb6-d365-4e5b-bdff-c093d951026d
+- **25** [stale, verify] Account Director, Startups | Tokyo, Tokyo, Japan (openai)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/32905f5c-9405-4073-bc65-c57fcf55a83d
+- **25** [stale, verify] User Safety & Risk Operations Analyst - Global Response (Weekend Shift), San Francisco (openai)
+    - open 126 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d990222d-ecf1-417f-a248-6e962b5a18e0
+- **25** [stale, verify] Researcher, Multimodal Safety, San Francisco (openai)
+    - open 126 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ceef522f-2ee2-49c7-b3a0-2a227e759a72
+- **25** [stale, verify] AI Support Engineer - Dublin (Weekend Shift), Dublin, Ireland (openai)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a611aef9-b53e-4da1-bd1f-da78e0da22a0
+- **25** [stale, verify] Research Engineer / Research Scientist / AI Systems Engineer, RSI, San Francisco (openai)
+    - open 124 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7243bdb7-7f75-4dff-a10f-18bd7296f632
+- **25** [stale, verify] Account Director, Startups - Nordics, Stockholm, Sweden (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9c5161d9-6b13-4a88-b8b9-f17857965897
+- **25** [stale, verify] Product Designer, Payments, San Francisco (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc
+- **25** [stale, verify] Forward Deployed Engineer (FDE), Healthcare - Seattle, Seattle (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a4332746-163e-4506-b62a-90758fb7a950
+- **25** [stale, verify] Forward Deployed Engineer (FDE), Healthcare - NYC, New York City (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/2a931dd1-5002-47d1-a367-ec1a19ef7e9e
+- **25** [stale, verify] Forward Deployed Engineer (FDE), Healthcare - SF, San Francisco (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d8b894e3-c399-4303-a708-3cef8ff5c1a2
+- **25** [stale, verify] Senior Staff Software Engineer, Identity, San Francisco (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1
+- **25** [stale, verify] Partner Director - AWS Alliance Partnership, Japan, Tokyo, Japan (openai)
+    - open 122 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9ea666f7-9b16-481f-a16d-f533d45ca795
+- **25** [stale, verify] Account Director, Startups Expansion, San Francisco (openai)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/72c497c3-0350-42d6-b538-abd9e9af9041
+- **25** [stale, verify] Account Director, Digital Natives, Sydney, Australia (openai)
+    - open 122 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6245809c-5646-4226-9f20-7bc88a4135aa
+- **25** [stale, verify] Technical Systems Program Manager, User Operations, San Francisco (openai)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429
+- **25** [stale, verify] Researcher, Recursive Self-Improvement Safety, San Francisco (openai)
+    - open 122 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5a9e68f6-30b5-40c0-aa8c-c822c59140d0
+- **25** [stale, verify] Researcher, Frontier Risk Mitigations, San Francisco (openai)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ac371165-c2b3-4289-9e97-0abc68287b91
+- **25** [stale, verify] Full Stack Software Engineer - Codex for Finance, New York City (openai)
+    - open 116 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/099dd6af-b017-4a60-85d5-4c79da3a9ead
+- **25** [stale, verify] Backend Software Engineer - Codex for Finance, San Francisco (openai)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a23bd45a-e192-460d-bd34-a0f6c4bc6865
+- **25** [stale, verify] Support Delivery Lead - Toronto, Ontario - Remote (openai)
+    - open 112 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6b8eed3a-d549-4df8-9ac7-134d4d52c600
+- **25** [stale, verify] IT Software Architect, SaaS Enablement and Governance, San Francisco (openai)
+    - open 115 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/1e68e5f6-6bda-4d11-89fd-4be731077031
+- **25** [stale, verify] Hardware Finance Sr. Manager, San Francisco (openai)
+    - open 110 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ccd3c68b-5860-40b5-9aff-e99da9aa669c
+- **25** [stale, verify] AI Support Engineer - Toronto, Ontario - Remote (openai)
+    - open 114 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d7a7c653-19d8-43db-800e-ce4dd2abf9ec
+- **25** [stale, verify] Network Engineer, San Francisco (openai)
+    - open 115 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24
+- **25** [stale, verify] AI Support Engineer, Government - San Francisco, CA, San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/48993416-b5f5-4c3f-b7c8-b8ca7c2395e0
+- **25** [stale, verify] AI Support Engineer, Government - Washington, D.C., Washington, DC (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6d1d835d-5882-4191-b78e-fd04a4c05f11
+- **25** [stale, verify] Technical Program Manager, AI Safety & Safeguards, San Francisco (openai)
+    - open 111 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/3a05c5d7-fdd9-4e0e-823a-2ae08b59958b
+- **25** [stale, verify] Operations Analyst, User Safety & Risk Operations, San Francisco (openai)
+    - open 112 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3
+- **25** [stale, verify] RE/RS, Data Understanding - Foundations, Zurich, Switzerland (openai)
+    - open 110 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5d1a6c05-e18b-43a2-8808-6498929ac253
+- **25** [stale, verify] Technical Program Manager, Actuators, San Francisco (openai)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0728d036-6057-4194-942f-34254610c18f
+- **25** [stale, verify] Software Engineer, Plugin Developer Platform, San Francisco (openai)
+    - open 111 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/71838fdf-4476-490c-81b6-4bf0746f6774
+- **25** [stale, verify] Red Team - Cyber, San Francisco (openai)
+    - open 111 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/badafdf8-116b-4849-b848-2f20a3ff2732
+- **25** [stale, verify] Product Manager, Youth, San Francisco (openai)
+    - open 108 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b
+- **25** [stale, verify] Software Engineer, Model Runtime, San Francisco (openai)
+    - open 105 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ec317080-e2d2-4a73-93e6-e0a9ae6fdf96
+- **25** [stale, verify] Partner Marketing Manager, Technology Partners & ISVs, San Francisco (openai)
+    - open 103 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/333ebd68-cc1d-4706-8d0a-07f3e50d7bfd
+- **25** [stale, verify] Manager, Applied AI Architects - Digital Natives, Munich, Germany (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/e45913b7-b84d-49d3-a0b6-c19b55185272
+- **25** [stale, verify] Partner Director, PwC, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2
+- **25** [stale, verify] Hardware Engineer, Test, San Francisco (openai)
+    - open 102 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d33eec12-e0c3-48a0-bb54-35d1e7aa9ee1
+- **25** [stale, verify] Manager, Applied AI Architects, Paris, France (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/1c4d812f-d6da-4ea3-b1b3-d1877610b731
+- **25** [stale, verify] Executive Programs Lead, Americas, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c6b7bcc8-5454-4e6e-844f-c6a55607309a
+- **25** [stale, verify] Recruiting Coordinator - Contract, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5
+- **25** [stale, verify] Marketing Scientist, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6c21e5e0-a41c-4936-a278-dd7d2c88f25c
+- **25** [stale, verify] Safety Response Operations Lead, San Francisco (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/91653d95-27fc-44bd-bbb3-7078fd6a5718
+- **25** [stale, verify] Manager, Senior Support Engineering, Dublin, Ireland (openai)
+    - open 101 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/36c8356d-b7eb-4aef-b0f5-3a3f3f8dfc5a
+- **25** [stale, verify] Integrated Marketing Lead, Brand & Policy, San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9e39d2ba-2076-4f44-9e07-c8520e9d5cdb
+- **25** [stale, verify] Applied AI Architect, Government, Washington, DC (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6882c919-600e-43c8-92f9-803d4eb3bcd2
+- **25** [stale, verify] Lead, Technical Accounting (Compute Infrastructure), San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7c936cfb-99c4-4e18-a033-75baa07cbb81
+- **25** [stale, verify] Software Engineer, Native Learning Experiences, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/1098311d-3a07-40ad-8107-6245a492a0b3
+- **25** [stale, verify] Software Engineer, Safety Engineering, San Francisco (openai)
+    - open 98 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9371f837-70ef-4387-a4b7-70f252b04aa5
+- **25** [stale, verify] Applied AI Architect, Education, London, UK (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/98bffd0e-05cf-4748-93f1-b115c84e37b4
+- **25** [stale, verify] PCB Layout Engineer, Robotics, San Francisco (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7bee6731-7619-4fb4-a2f4-7f0003a0fd9e
+- **25** [stale, verify] Partner Marketing Manager, Ads, San Francisco (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/66fa2750-ca23-4a3e-8970-dfe7bac97d01
+- **25** [stale, verify] Researcher, Alignment Interpretability, San Francisco (openai)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/d4983a0f-1004-4f27-94b3-e1a38c168c1a
+- **25** [stale, verify] Product Engineer, Cyber, San Francisco (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a
+- **25** [stale, verify] Technical Program Manager, Model Deployment & Capacity, San Francisco (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/58c28108-5bc6-449d-8461-9274f5abd7e6
+- **25** [stale, verify] Technical Program Manager, Developer Velocity, San Francisco (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/ad958934-fd89-4033-8b13-1a4871d8073c
+- **25** [stale, verify] Researcher, Agent Safety, Training and Evaluations, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/e1cc86e5-b56c-49c0-a4a6-8cf766c27281
+- **25** [stale, verify] Software Engineer, Host Assurance, San Francisco (openai)
+    - open 93 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/0b9e565a-ae5f-40fc-8350-b59f71f76df1
+- **25** [stale, verify] Researcher, Agent Safety, Oversight and System Mitigations, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7d49af15-623e-476a-9d35-831c5c9c9bf5
+- **25** [stale, verify] Full Stack Software Engineer, Product Explorations, San Francisco (openai)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91
+- **25** [stale, verify] Applied AI Engineer, Government , Washington, DC (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/485cda77-5d8f-4aaa-bca5-916b011477e6
+- **25** [stale, verify] Software Engineer, HSM Infrastructure Security, Consumer Devices, San Francisco (openai)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/a14780e7-0316-478c-8e6a-d7629c31c49d
+- **25** [stale, verify] Technical Program Manager, Infrastructure Systems & Tooling, San Francisco (openai)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/4a4a2604-b4b3-4944-a2a2-4ec4c5261d7d
+- **25** [stale, verify] Agent Standards Architect, Global Affairs, Washington, DC (openai)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/80f0deef-7c66-4545-91eb-f43a1481f997
+- **25** [stale, verify] Client Partner, Ads Solutions - Travel, San Francisco (openai)
+    - open 94 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/6742bd76-dcc7-4bbd-bdb3-00c315bc0254
+- **25** [stale, verify] Operations Exploratory , Singapore (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/9d26d55c-6989-4607-99be-1fa44cb94983
+- **25** [stale, verify] Hardware Exploratory, Singapore (openai)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/565c001b-c164-477a-88a9-ce81e5e5480d
+- **25** [stale, verify] Technical Program Manager, Storage & Data Infrastructure, San Francisco (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/c0c70d7e-c450-4ca4-842a-dbc5e643c048
+- **25** [stale, verify] Engineering Manager, Client Platform Engineering, San Francisco (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/5df9e349-f8e1-4cfd-ba20-ec9e4115d564
+- **25** [stale, verify] Forward Deployed Engineer - London (Spanish-speaking), London, UK (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706
+- **25** [stale, verify] Software Engineer, AI for Chip Design, San Francisco (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/56d541d3-02b5-44d8-b40b-4df72cdd0405
+- **25** [stale, verify] Forward Deployed Engineer - Madrid (Spanish-speaking), Madrid, Spain (openai)
+    - open 90 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/14c5d693-7e85-4c26-8ca7-0b6f68fe6ace
+- **25** [stale, verify] Software Engineer, Cyber Safeguards, San Francisco (openai)
+    - open 115 days (published date) +25
+    - https://jobs.ashbyhq.com/openai/f430a2e7-78a8-40bc-8501-b7ff191ecad6
+- **25** [stale, verify] Account Executive | Strategic , San Francisco, CA (ramp)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b
+- **25** [stale, verify] Partner Development Representative | Private Equity, New York, NY (HQ) (ramp)
+    - open 131 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/29d188c7-0529-4bc8-a04a-57902df2a7ae
+- **25** [stale, verify] Customer Activation Manager, Scaled, New York, NY (HQ) (ramp)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/94d79eed-34db-42c8-b47c-5edef335b7f2
+- **25** [stale, verify] Account Executive | Commercial - Canada, Toronto, ON (ramp)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/3f94674f-6af8-4e10-9631-77b1b0a410bf
+- **25** [stale, verify] Solutions Consultant | Enterprise , New York, NY (HQ) (ramp)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/29b679a8-9990-48c1-b91e-001c566ced27
+- **25** [stale, verify] Manager, Scaled Customer Activation Strategy & Operations, San Francisco, CA (ramp)
+    - open 161 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/afe866c3-3725-4416-9e5f-530ed89b295d
+- **25** [stale, verify] Lead Recruiter | Design, New York, NY (HQ) (ramp)
+    - open 175 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/ee493d8f-c75e-4ca4-b665-1576e835f522
+- **25** [stale, verify] Partner Consultant, Accounting, Remote (US) (ramp)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/c63ba7d7-5290-4d9b-b002-40b2873b66f6
+- **25** [stale, verify] Technical Consultant | Mid-Market, Remote (US) (ramp)
+    - open 153 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc
+- **25** [stale, verify] Senior Customer Activation Manager | Scaled, New York, NY (HQ) (ramp)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/f0f95d20-fb64-4c06-86ff-6142e937fe0b
+- **25** [stale, verify] Business Development Representative - Canada, Toronto, ON (ramp)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/cce684de-191d-4a8a-bc42-7ded3ccd47af
+- **25** [stale, verify] Senior Customer Activation Manager | Partnerships , New York, NY (HQ) (ramp)
+    - open 119 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/97898101-f97b-47c8-a991-267afc517ae5
+- **25** [stale, verify] Customer Activation Manager, Commercial , New York, NY (HQ) (ramp)
+    - open 125 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/a4ecdd59-e379-4841-9bd3-c3f1f86da008
+- **25** [stale, verify] Head of Brand, New York, NY (HQ) (ramp)
+    - open 159 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/30323399-3039-499d-a0b6-a891ced89e1e
+- **25** [stale, verify]  Account Executive | Mid-Market, New York, NY (HQ) (ramp)
+    - open 174 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/f7c4de3c-1d64-42e9-8111-f38e265327d8
+- **25** [stale, verify] Senior Product Partnerships Manager, New York, NY (HQ) (ramp)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/c0fe115a-6251-4608-af07-d222ab6a0f42
+- **25** [stale, verify] Account Manager | Enterprise, New York, NY (HQ) (ramp)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/f5cf4790-0b77-47be-b332-02ca6ec755fd
+- **25** [stale, verify] Procurement Product Activation Manager, New York, NY (HQ) (ramp)
+    - open 159 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/f0e3a8bb-5f86-4ce1-b345-80d8912f9ddc
+- **25** [stale, verify] Manager, Procurement Product Activation, San Francisco, CA (ramp)
+    - open 159 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/d238a056-3a1f-4dcc-99de-fadc95b9f31c
+- **25** [stale, verify] Business Development, London, UK (ramp)
+    - open 179 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/c495a261-789f-4718-9286-3bba81052b4b
+- **25** [stale, verify] Applied AI Engineer, Fullstack, New York, NY (HQ) (ramp)
+    - open 166 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/6a7e382f-240a-4952-b9e5-7fe2b3856bc9
+- **25** [stale, verify] Manager, Account Executive | Commercial, New York, NY (HQ) (ramp)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/623abf6f-84c6-49d2-8276-385c1ffec097
+- **25** [stale, verify] Software Engineer, Forward Deployed, AI Solutions, New York, NY (HQ) (ramp)
+    - open 132 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27
+- **25** [stale, verify] Senior Scaled Customer Activation Manager | Canada, Toronto, ON (ramp)
+    - open 130 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/70958953-f10f-4dba-a606-80a10f80a8f6
+- **25** [stale, verify] Account Manager | Commercial - Canada , Toronto, ON (ramp)
+    - open 123 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/f65b0f22-e2b1-4081-b4db-a4a0b0e31055
+- **25** [stale, verify] Data Scientist, Finance, New York, NY (HQ) (ramp)
+    - open 118 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/aa5512b1-d973-4d74-9d10-d56446ecf803
+- **25** [stale, verify] Sales Development Representative, Mid-Market, New York, NY (HQ) (ramp)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643
+- **25** [stale, verify] Sales Development Representative, SMB, New York, NY (HQ) (ramp)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f
+- **25** [stale, verify] AI Solutions Strategist, New York, NY (HQ) (ramp)
+    - open 96 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75
+- **25** [stale, verify] GTM Business Systems Engineer, Quote-to-Cash, New York, NY (HQ) (ramp)
+    - open 95 days (published date) +25
+    - https://jobs.ashbyhq.com/ramp/6310f1b3-1ae2-476c-b4ce-affe530ede26
+- **25** [stale, verify] AEO/GEO/SEO Lead, Foster City, CA (replit)
+    - open 109 days (published date) +25
+    - https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190
+- **25** [stale, verify] AI Agent Security Architect, Foster City, CA (replit)
+    - open 97 days (published date) +25
+    - https://jobs.ashbyhq.com/replit/df7b6d30-9da1-4ace-8121-17c2aa55aa6f
+- **25** [stale, verify] Cohort 0 , Foster City, CA (replit)
+    - open 93 days (published date) +25
+    - https://jobs.ashbyhq.com/replit/2c147ccb-2557-40f8-aab9-64422cef220c
+- **25** [stale, verify] AI Success Manager (US East Customer Hours), Bangalore, India (gleanwork)
+    - open 174 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4705011005
+- **25** [stale, verify] AI Success Manager (US West Customer Hours), Bangalore, India (gleanwork)
+    - open 174 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4705017005
+- **25** [stale, verify] Application Security Engineer, Remote - US (gleanwork)
+    - open 102 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4728513005
+- **25** [stale, verify] Enterprise Account Executive, Denver, Remote - US (gleanwork)
+    - open 109 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4726168005
+- **25** [stale, verify] Enterprise Account Executive, Mid-Atlantic, Remote - US (gleanwork)
+    - open 115 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4724264005
+- **25** [stale, verify] Enterprise Account Executive, Oregon, Remote - US (gleanwork)
+    - open 173 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4707231005
+- **25** [stale, verify] Enterprise Account Executive, Southeast, Remote - US (gleanwork)
+    - open 131 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4719454005
+- **25** [stale, verify] Enterprise Account Executive, Texas, Remote - US (gleanwork)
+    - open 111 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4725320005
+- **25** [stale, verify] Machine Learning Engineer, Assistant Quality, San Francisco, CA (gleanwork)
+    - open 126 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4711484005
+- **25** [stale, verify] Partner Solutions Engineer, San Francisco, CA (gleanwork)
+    - open 94 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4729343005
+- **25** [stale, verify] Platform Security Engineer, Remote - US (gleanwork)
+    - open 102 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4728507005
+- **25** [stale, verify] Principal Product Marketing Manager, Glean Intelligence, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 97 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4729392005
+- **25** [stale, verify] Product Manager, API Platform, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 94 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4731388005
+- **25** [stale, verify] Resident Solutions Architect , Remote - US (gleanwork)
+    - open 137 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4717716005
+- **25** [stale, verify] Senior Data Scientist, Growth, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 116 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4723427005
+- **25** [stale, verify] Software Engineer, Cloud Infrastructure & Automation, San Francisco, CA (gleanwork)
+    - open 160 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4709327005
+- **25** [stale, verify] Solutions Engineer, London, London, UK (gleanwork)
+    - open 96 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4729652005
+- **25** [stale, verify]  Strategic Account Executive, San Francisco, CA (gleanwork)
+    - open 175 days (published date) +25
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4706212005
+- **25** [stale, verify] Executive Producer - Brand Creative, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 119 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6140395004
+- **25** [stale, verify] Head of Enterprise and Strategic Partnerships, New York, NY or San Francisco, CA (mercury)
+    - open 150 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6113876004
+- **25** [stale, verify] Senior Backend Engineer - Product, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 159 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6101148004
+- **25** [stale, verify] Senior Data Scientist - Risk ML, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 96 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6179231004
+- **25** [stale, verify] Senior Full-Stack Engineer, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 159 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6101151004
+- **25** [stale, verify] Senior Product Designer - Cards & Credit, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 116 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6143552004
+- **25** [stale, verify] Senior Product Manager - Business Lending, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 168 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6098827004
+- **25** [stale, verify] Senior Product Partnerships Manager , San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
+    - open 166 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6101085004
+- **25** [stale, verify] Senior Product & Regulatory Counsel - Investment Products, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 124 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6135821004
+- **25** [stale, verify] Senior Software Engineer - Investments, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 94 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6183014004
+- **25** [stale, verify] Senior Software Engineer - SRE, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 90 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6184992004
+- **25** [stale, verify] Senior Strategic Partnerships Manager - VC & Accelerator Ecosystem, New York, NY; San Francisco, CA (mercury)
+    - open 147 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6114207004
+- **25** [stale, verify] Software Engineer - Product, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
+    - open 159 days (published date) +25
+    - https://job-boards.greenhouse.io/mercury/jobs/6101145004
+- **25** [stale, verify] Advisory Solutions Architect, Singapore (mongodb)
+    - open 164 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8023912
+- **25** [stale, verify] Commercial Growth Account Executive - Acquisition, Tel Aviv (mongodb)
+    - open 108 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8143761
+- **25** [stale, verify] Critical Situation Manager, Dublin, Ireland (mongodb)
+    - open 137 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8073670
+- **25** [stale, verify] Director, Solutions Architecture, Bengaluru (mongodb)
+    - open 144 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8066684
+- **25** [stale, verify] Engagement Manager (Services Sales), Rome (mongodb)
+    - open 174 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7982616
+- **25** [stale, verify] Engineering Manager, AI Builder Experience, Gurugram (mongodb)
+    - open 123 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8106167
+- **25** [stale, verify] Enterprise Account Executive, AI Natives, Berlin; Frankfurt; Munich (mongodb)
+    - open 98 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8147945
+- **25** [stale, verify] Enterprise Account Executive, Growth	, San Francisco (mongodb)
+    - open 117 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=6755285
+- **25** [stale, verify] Enterprise Account Executive, Growth (Central Ministries), Gurugram (mongodb)
+    - open 95 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8176521
+- **25** [stale, verify] HR Generalist (Employee Experience Manager), Tokyo (mongodb)
+    - open 117 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8089932
+- **25** [stale, verify] Manager, Sales Development, Dublin, Ireland (mongodb)
+    - open 143 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8069203
+- **25** [stale, verify] Manager, Technical Services Engineering (Support), Mexico City (mongodb)
+    - open 103 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8100224
+- **25** [stale, verify] Manager, Travel, New York City; Palo Alto; Seattle (mongodb)
+    - open 131 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8083437
+- **25** [stale, verify] Real Estate Analyst, Bengaluru; Gurugram (mongodb)
+    - open 123 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8094118
+- **25** [stale, verify] Salesforce Technical Lead, Gurugram (mongodb)
+    - open 160 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8018420
+- **25** [stale, verify] Senior Associate, HR Shared Services, Gurugram (mongodb)
+    - open 110 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8128617
+- **25** [stale, verify] Senior Consulting Engineer, California; Colorado; Illinois; Texas; Washington (mongodb)
+    - open 97 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8146372
+- **25** [stale, verify] Senior Data Scientist, Cork, Ireland; Dublin, Ireland (mongodb)
+    - open 108 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8135458
+- **25** [stale, verify] Senior Engineer - GTM Tech, Gurugram (mongodb)
+    - open 115 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8094387
+- **25** [stale, verify] Senior Enterprise Account Executive, Public Sector, Mexico City (mongodb)
+    - open 94 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8180129
+- **25** [stale, verify] Senior IT Specialist, Executive Technology, Palo Alto (mongodb)
+    - open 144 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8046751
+- **25** [stale, verify] Senior Network Engineer, Los Angeles; Oregon; Phoenix; San Diego; Seattle (mongodb)
+    - open 94 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8173399
+- **25** [stale, verify] Senior Platform Engineer, Gurugram (mongodb)
+    - open 138 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8071475
+- **25** [stale, verify] Senior Product Manager, Order to Cash, Palo Alto (mongodb)
+    - open 104 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8082623
+- **25** [stale, verify] Senior Product Manager, Technical Services Engineering, Austin; New York City; Palo Alto; Seattle (mongodb)
+    - open 168 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7975695
+- **25** [stale, verify] Senior Salesforce Developer, Gurugram (mongodb)
+    - open 146 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8008794
+- **25** [stale, verify] Senior Salesforce Engineer, Austin; Boston; Charlotte; Dallas; Miami; New York City; San Francisco; Washington DC (mongodb)
+    - open 179 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7991447
+- **25** [stale, verify] Senior Software Engineer, AI Builder Experience (ABX), Gurugram (mongodb)
+    - open 118 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8106099
+- **25** [stale, verify] Senior Software Engineer, Deployments, Toronto (mongodb)
+    - open 173 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7727913
+- **25** [stale, verify] Senior Software Engineer, Query Execution, Ireland (mongodb)
+    - open 146 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8055471
+- **25** [stale, verify] Senior Software Engineer, Query Optimization, Austin; New York City; United States (mongodb)
+    - open 122 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7870876
+- **25** [stale, verify] Senior Software Engineer, Storage Layer Services, New York City; United States (mongodb)
+    - open 173 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7947560
+- **25** [stale, verify] Senior Solutions Architect (Thai Speaking), Singapore (mongodb)
+    - open 104 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8152623
+- **25** [stale, verify] Software Engineer, United States (mongodb)
+    - open 119 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8065483
+- **25** [stale, verify] Software Engineer 3, Sydney (mongodb)
+    - open 123 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8092317
+- **25** [stale, verify] Software Engineer 3, Atlas Clusters Platform, New York City (mongodb)
+    - open 108 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8089859
+- **25** [stale, verify] Solutions Architect, Germany (mongodb)
+    - open 96 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8170615
+- **25** [stale, verify] Solutions Architect / Sr. Solutions Architect (Pre-Sales), Mexico City (mongodb)
+    - open 123 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8109873
+- **25** [stale, verify] Staff Engineer, Gurugram (mongodb)
+    - open 98 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=7523861
+- **25** [stale, verify] Strategic Customer Success Manager, Frankfurt; Munich (mongodb)
+    - open 90 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8153218
+- **25** [stale, verify] Technical Services Engineer, Mexico City (mongodb)
+    - open 90 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8114235
+- **25** [stale, verify] Technical Services Engineer (Weekend Shift), Mexico City (mongodb)
+    - open 126 days (published date) +25
+    - https://www.mongodb.com/careers/job/?gh_jid=8055356
+- **25** [stale, verify] Director, Business Development, Cambridge, MA; New York (schrdinger)
+    - open 125 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7826221003
+- **25** [stale, verify] Force Field Scientist, New York (schrdinger)
+    - open 160 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7786803003
+- **25** [stale, verify] Machine Learning Force Field Scientist, New York (schrdinger)
+    - open 173 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7776872003
+- **25** [stale, verify] Senior Account Manager, Cambridge, MA (schrdinger)
+    - open 138 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7813017003
+- **25** [stale, verify] Senior Cloud Engineer, New York; Portland (schrdinger)
+    - open 115 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7826914003
+- **25** [stale, verify] Senior / Principal Scientist, Structural Biology — Target Druggability & Structure-Based Drug Design, Framingham; New York (schrdinger)
+    - open 119 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7822246003
+- **25** [stale, verify] Software Developer - Python, Hyderabad, Hyderabad (schrdinger)
+    - open 122 days (published date) +25
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7820024003
+- **25** [stale, verify] Commercial Manager, D2C - Change & Go-To-Market, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 124 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6122462004
+- **25** [stale, verify] Communications Insight Analyst, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 137 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6113803004
+- **25** [stale, verify] COUPA Technical/Functional Lead, United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 166 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6097849004
+- **25** [stale, verify] Data Engineer II, JVM, United States, Aliso Viejo, CA (sonyinteractiveentertainmentglobal)
+    - open 103 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6147069004
+- **25** [stale, verify] Data Scientist - Forecasting, United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 151 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5556304004
+- **25** [stale, verify] Data Scientist - Measurement, Experimentation & Causal Inference, United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 132 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6116526004
+- **25** [stale, verify] Design Director, Canada, Montreal, QC (sonyinteractiveentertainmentglobal)
+    - open 171 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6098184004
+- **25** [stale, verify] Director, Product Management - Data Science, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 105 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5985221004
+- **25** [stale, verify] Graphics Programmer, Netherlands, Utrecht (sonyinteractiveentertainmentglobal)
+    - open 115 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6143015004
+- **25** [stale, verify] IT Support Coordinator (Contract Role), United States, Los Angeles, CA (sonyinteractiveentertainmentglobal)
+    - open 139 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6117397004
+- **25** [stale, verify] Lead Analytics Engineer, Canada, Remote (sonyinteractiveentertainmentglobal)
+    - open 96 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6140335004
+- **25** [stale, verify] Manager, Software Engineering, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 125 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6127233004
+- **25** [stale, verify] Senior Finance Data Governance Consultant (Contract), United States, Remote (sonyinteractiveentertainmentglobal)
+    - open 101 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6167071004
+- **25** [stale, verify] Senior Manager, Integration Engineering, Ireland, Dublin (sonyinteractiveentertainmentglobal)
+    - open 103 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145085004
+- **25** [stale, verify] Senior Optimization Programmer      , Netherlands, Utrecht (sonyinteractiveentertainmentglobal)
+    - open 115 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6142826004
+- **25** [stale, verify] Senior Software Engineer, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 153 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6104596004
+- **25** [stale, verify] Senior Software Engineer – Applied AI & Streaming, United States, Aliso Viejo, CA (sonyinteractiveentertainmentglobal)
+    - open 109 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6128869004
+- **25** [stale, verify] Senior Software Engineer Cloud Engineering (Contractor), United States, Aliso Viejo, CA (sonyinteractiveentertainmentglobal)
+    - open 119 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6118761004
+- **25** [stale, verify] Senior Software Engineer / Software Developer (React Native), Canada, Waterloo, ON (sonyinteractiveentertainmentglobal)
+    - open 136 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6126786004
+- **25** [stale, verify] Software Development Engineer in Test Contractor (SDET Contractor), United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 147 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6015203004
+- **25** [stale, verify] Software Development Manager, United Kingdom, Bristol (sonyinteractiveentertainmentglobal)
+    - open 126 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6017268004
+- **25** [stale, verify] Software Eng II, Ireland, Dublin (sonyinteractiveentertainmentglobal)
+    - open 111 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6118765004
+- **25** [stale, verify] Software Engineer, Ireland, Dublin (sonyinteractiveentertainmentglobal)
+    - open 95 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6176297004
+- **25** [stale, verify] Software Engineer II / Software Developer II (React Native), Canada, Waterloo, ON (sonyinteractiveentertainmentglobal)
+    - open 125 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6134526004
+- **25** [stale, verify] Sr. Account Manager, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 101 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6146034004
+- **25** [stale, verify] Sr. Director, Platform & Product Analytics, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
+    - open 143 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6104878004
+- **25** [stale, verify] Sr Manager, Fraud Operations, Investigations, & Grey Markets, United States, San Diego, CA (sonyinteractiveentertainmentglobal)
+    - open 103 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6162239004
+- **25** [stale, verify] Staff Machine Learning Engineer, United Kingdom, London (sonyinteractiveentertainmentglobal)
+    - open 126 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6124257004
+- **25** [stale, verify] Staff Software Engineer – Data, United States, San Diego, CA (sonyinteractiveentertainmentglobal)
+    - open 116 days (published date) +25
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6141163004
+- **25** [stale, verify] AI Infrastructure System Engineer, Bangalore, India (togetherai)
+    - open 147 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5180155007
+- **25** [stale, verify] Commercial Counsel, San Francisco (togetherai)
+    - open 150 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5182998007
+- **25** [stale, verify] Director of Technical Accounting, San Francisco (togetherai)
+    - open 116 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5210729007
+- **25** [stale, verify] Forward Deployed Engineer, Inference & Post-Training (Mandarin Speaking) , Singapore (togetherai)
+    - open 125 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5199993007
+- **25** [stale, verify] GTM Engineer, San Francisco (togetherai)
+    - open 158 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5178712007
+- **25** [stale, verify] Manager, International Cloud Sourcing, San Francisco or NYC (togetherai)
+    - open 111 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5211627007
+- **25** [stale, verify] Research Engineer, Large-Scale Training, San Francisco (togetherai)
+    - open 130 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5199554007
+- **25** [stale, verify] Senior Network Engineer, San Francisco (togetherai)
+    - open 153 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5180977007
+- **25** [stale, verify] Senior Product Engineer, Fullstack, San Francisco (togetherai)
+    - open 133 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5192898007
+- **25** [stale, verify] Senior Product Manager, Inference, San Francisco (togetherai)
+    - open 112 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5210951007
+- **25** [stale, verify] Senior Software Engineer — Infra Agent Systems , Amsterdam (togetherai)
+    - open 92 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5222294007
+- **25** [stale, verify] Senior Software Engineer — Infra Agent Systems Remote India, India (togetherai)
+    - open 104 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5217063007
+- **25** [stale, verify] Senior Software Engineer — Infra Agent Systems UK, London (togetherai)
+    - open 97 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5222270007
+- **25** [stale, verify] Staff Platform Infrastructure Engineer, San Francisco (togetherai)
+    - open 150 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5180690007
+- **25** [stale, verify] Strategic Finance Senior Associate - Compute, San Francisco (togetherai)
+    - open 112 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5212018007
+- **25** [stale, verify] Technical Support Engineer (GPU Clusters) - US Weekends, Remote (togetherai)
+    - open 125 days (published date) +25
+    - https://job-boards.greenhouse.io/togetherai/jobs/5202015007

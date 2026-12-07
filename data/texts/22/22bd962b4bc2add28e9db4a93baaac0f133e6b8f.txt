@@ -1,0 +1,66 @@
+ClickHouse is looking to hire an experienced Product Marketing Engineer to join our Product Team. In this role, you will develop deep expertise as a ClickHouse practitioner, and translate key technical aspects of the product into compelling messaging that will resonate with prospective customers. This spans a broad spectrum of content types, from blog posts, to benchmarks, deep dives, guides, demos, conference and meetup presentations, webpages, docs, and more. You will perform competitive analysis and benchmarking to define and adjust our competitive positioning over time. Our objective as a team is to drive increased awareness and the successful adoption of ClickHouse in the market.
+
+What you will do
+
+ - Become a ClickHouse subject matter expert 
+
+ - Create product and marketing collateral such as blog posts, benchmarks, guides, demos, webpages, docs, deliver conference and meetup presentations, and more
+
+ - Help define and drive our content strategy and roadmap
+
+ - Evaluate and iterate on this strategy with metrics and feedback from stakeholders to track efficacy, identify areas for improvement, and make data-driven recommendations
+
+ - Translate technical features and nuance into clear and concise value propositions that address customer needs and pain points
+
+ - Conduct market research and competitive analysis to identify positioning opportunities
+
+ - Collaborate cross-functionally with product management, marketing, and engineering teams
+
+What you will bring
+
+ - 5+ years of engineering or product marketing engineering experience
+
+ - Strong technical background with the ability to understand complex engineering concepts and communicate them effectively 
+
+ - Excellent written and verbal communication skills, with the ability to create compelling engineering content
+
+ - Proven project management skills with the ability to manage multiple tasks and deadlines simultaneously
+
+ - Team player with the ability to collaborate effectively across functions and levels of the organization
+
+ - Passion for technology and innovation, with a drive to stay current on industry trends and advancements
+
+ - Deep understanding of databases, particularly OLAP
+
+ - Fluency in SQL
+
+ - Bachelor's degree (BA/BS) in Computer Science or a related technical field
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

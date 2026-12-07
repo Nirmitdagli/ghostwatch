@@ -1,0 +1,89 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+
+About This Role
+
+We are looking for a Principal Product Manager to lead the strategy and execution of our Data Catalog capabilities. As a key leader within the Data Foundation team, you will be responsible for defining how data is observed, audited, and discovered across the LiveRamp ecosystem. You will drive the unification of our asset management experience, ensuring that internal teams and external customers have a seamless, consistent view of their data lineage, status, and ownership. This role is critical in unlocking self-service validation, enabling data governance, and fueling our “Connect” platform with high-quality metadata.
+
+
+You Will:
+
+
+ - Drive Product Strategy: Lead the roadmap for Data Catalog and Asset Management, prioritizing initiatives that unify disparate asset experiences into a single, cohesive interface.
+
+ - Enhance Data Observability: Build tools that allow customers to “Observe, Audit, Discover, and Collaborate” on their 1st, 2nd, and 3rd party data. This includes delivering detailed insights into data patterns, usage trends, and lineage to reduce “stale” data.
+
+ - Manage Critical Migrations: Oversee complex migrations of legacy asset management systems and support key initiatives like segment-first activation and insights to activations workflows, ensuring zero disruption to customer operations.
+
+ - Manage Technical Debt & Optimize for Scale: Proactively balance new feature development with critical technical debt management. This includes overseeing complex migrations from legacy portals (app.liveramp) to our modern Connect platform and finalizing SingleStore migrations. Ensure the catalog infrastructure can handle the scale of LiveRamp’s growing data ingestion and processing needs, aiming for high reliability and faster turnaround times.
+
+ - Enable Cross-Platform Integration: Collaborate with Engineering and Design to support deep integrations with downstream activation, Universal Segment Builder, and clean room capabilities.
+
+ - Champion Data Governance: Define and implement metadata standards that support compliance across all regional jurisdictions (EU, US, etc.) and facilitate automated data governance.
+
+ - Lead Cross-Functional Execution: Work closely with Engineering, UX, Technical Services, and Product Design to coordinate launches, manage dependencies, and drive adoption of new features through an excellent user experience.
+
+ - Deliver Technical Requirements: Write clear, concise technical requirements (PRDs) that address scale, performance, security, and extensibility, empowering engineers to build robust solutions.
+   
+
+Your Team Will:
+
+
+ - The Data Catalog team is central to the Data Foundation Space. Your team builds the “registry” that powers LiveRamp’s understanding of data. You will work to solve the problem of fragmented data views, where customers currently struggle to track data state across different applications. Your team’s work will directly impact the speed at which customers can activate data and the efficiency with which internal teams can support them.
+
+ 
+
+About You:
+
+
+ - Experience: 5+ years of Product Management experience, preferably in data platforms, metadata management, or enterprise SaaS.
+
+ - Technical Fluency: Strong understanding of data lineage, metadata standards, and backend data infrastructure (SQL knowledge is a must). You possess deep technical credibility and can constructively challenge engineering decisions regarding complex system trade-offs, APIs, and data pipelines.
+
+ - Foundation PM Mindset: You understand that your “customers” are often other Product Managers and internal teams. You excel at building extensible platforms rather than just point solutions.
+
+ - Strategic Thinker: Ability to balance immediate migration/technical debt challenges with a long-term vision for a unified data fabric.
+
+ - Data Expert: You are an acknowledged expert on how data is used, discovered, and evaluated by customers. You understand data lineage, metadata standards, and the “gotchas” of complex data flows.
+
+ - Execution Focused: Proven track record of managing complex dependencies and delivering against strict timelines (e.g., quarterly planning cycles, cutlines).
+
+ - Collaborative Leader: Experience working with remote engineering teams and cross-functional stakeholders (Design, PMM, FinOps) to drive alignment.
+   
+
+Preferred Skills:
+
+
+ - Experience with BigQuery or other cloud data warehouses.
+
+ - Familiarity with data model frameworks and compliance requirements (e.g., GDPR, CCPA).
+
+ - Experience managing products involving UI/UX migration (moving from legacy to modern apps).
+
+ - Background in ad-tech or marketing-tech data workflows (segmentation, activation, measurement).
+
+ 
+
+Benefits:
+
+
+ - People: Work with talented, collaborative, and friendly people who love what they do.
+
+ - Fun: We host in-person and virtual events such as game nights, happy hours, camping trips, and sports leagues.
+
+ - Work/Life Harmony: Flexible paid time off, paid holidays, options for working from home, and paid parental leave.
+
+ - Comprehensive Benefits Package: Medical, dental, vision, life, and disability insurance, plus an employee assistance program and perks for a healthy lifestyle.
+
+ - Savings: 401K matching plan  
+
+ - Location: Work in the heart of our office locations (San Francisco, New York, Seattle).
+
+ - LiveRamp is an affirmative action and equal opportunity employer (AA/EOE/W/M/Vet/Disabled) and does not discriminate in recruiting, hiring, training, promotion or other employment of associates or the awarding of subcontracts because of a person’s race, color, sex, age, religion, national origin, protected veteran, disability, sexual orientation, gender identity, genetics or other protected status.
+   
+   
+   The approximate annual base compensation range is $159,500 to $234,000. The actual offer, reflecting the total compensation package and benefits, will be determined by a number of factors including the applicant's experience, knowledge, skills, and abilities, geography, as well as internal equity among our team.
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

@@ -1,0 +1,150 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. You’ll partner with Customer Activation to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.
+
+As a Technical Consultant focused on Microsoft Dynamics 365 Business Central, you’ll help Mid-Market customers connect Ramp with their financial systems and build scalable accounting workflows. You’ll serve as a trusted technical and financial advisor to finance teams, system administrators, and implementation partners as customers adopt Ramp and expand its use.
+
+You’ll help define financial and technical success criteria from onboarding through activation and expansion, while bringing customer insights to Product and Engineering to improve the integration experience.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Own scoped technical requests for Mid-Market customers, providing hands-on guidance on Ramp and Microsoft Dynamics 365 Business Central integration and financial workflows.
+
+ - Lead technical discovery and customer working sessions to understand company structures, chart of accounts, dimensions, posting groups, and relevant extensions or customizations.
+
+ - Partner with customer administrators and implementation partners on integration prerequisites, permissions, data mapping, and configuration, including dependencies that affect how data moves between systems.
+
+ - Design and, where appropriate, configure Ramp workflows such as accounting rules, approval matrices, and automations that support the customer’s Business Central setup.
+
+ - Help customers test representative General Ledger, purchase invoice, vendor, card, payment, and reconciliation workflows, validating the resulting data and posting behavior.
+
+ - Investigate synchronization, validation, and configuration issues, including vendor and accounting data discrepancies; identify supported options or workarounds and coordinate reproducible escalations with Support, Product, and Engineering.
+
+ - Partner with Customer Activation on the technical workstream, clearly communicating recommendations, open questions, owners, and next steps while Customer Activation leads the overall implementation.
+
+ - Document repeatable patterns and share customer feedback with Product and Engineering to improve the Business Central experience and help teams resolve recurring issues.
+
+
+WHAT YOU NEED
+
+ - Bachelor’s degree in computer science, engineering, finance, business, or a related field.
+
+ - 2+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.
+
+ - Hands-on experience configuring, implementing, administering, or supporting Microsoft Dynamics 365 Business Central; experience with Dynamics 365 Finance alone is not a substitute for Business Central expertise.
+
+ - Strong understanding of Business Central finance workflows, including General Ledger, purchasing and payables, dimensions, posting groups, and company structures.
+
+ - Comfort with APIs, integration logic, data mapping, and the ways extensions can affect standard workflows.
+
+ - Strong communication skills and the ability to translate technical decisions into business value for finance and operations stakeholders.
+
+ - Exceptional organization, problem-solving skills, and ownership across multiple customer engagements.
+
+ - A collaborative and adaptable approach to partnering with customers, implementation partners, Product, and Engineering.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

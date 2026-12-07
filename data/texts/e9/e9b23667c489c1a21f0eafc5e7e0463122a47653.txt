@@ -1,0 +1,150 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. You’ll partner with Customer Activation to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.
+
+As a Technical Consultant focused on Sage Intacct, you’ll serve as a technical and financial subject matter expert for Mid-Market customers. You’ll help growing finance teams connect Ramp with their accounting environment and support increasingly sophisticated, multi-entity financial workflows through scalable integration and configuration decisions.
+
+You’ll help define financial and technical success criteria from onboarding through activation and expansion, while partnering with Product and Engineering to improve how Ramp serves Sage Intacct customers at scale.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Own scoped technical requests for Mid-Market customers, providing hands-on guidance as they connect Ramp with Sage Intacct and configure financial workflows.
+
+ - Lead technical discovery and customer working sessions to understand accounting requirements, entity structures, dimensions, chart of accounts, and integration dependencies.
+
+ - Partner with customer administrators and implementation partners on integration readiness, permissions, field mapping, and configuration, including entity and transaction-coding decisions.
+
+ - Design and, where appropriate, configure Ramp workflows such as accounting rules, approval matrices, and automations that support the customer’s Sage Intacct setup.
+
+ - Help customers evaluate and test representative card, reimbursement, Accounts Payable, vendor, payment, and reconciliation workflows, including how transactions post across entities and dimensions.
+
+ - Investigate sync failures, mapping issues, and configuration blockers; identify supported options or workarounds and escalate reproducible product issues to Support, Product, or Engineering as appropriate.
+
+ - Partner with Customer Activation on the technical workstream, clearly communicating recommendations, open questions, owners, and next steps while Customer Activation leads the overall implementation.
+
+ - Create reusable guidance and share customer feedback with Product and Engineering to improve the Sage Intacct experience and help teams resolve recurring issues.
+
+
+WHAT YOU NEED
+
+ - Bachelor’s degree in computer science, engineering, finance, business, or a related field.
+
+ - 2+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.
+
+ - Hands-on experience configuring, implementing, administering, or supporting Sage Intacct.
+
+ - Strong understanding of Sage Intacct General Ledger, Accounts Payable, entity structures, and dimensional accounting.
+
+ - Comfort working with APIs, integration logic, data mapping, and system architecture.
+
+ - Ability to translate finance requirements into clear technical recommendations and explain tradeoffs to technical and non-technical stakeholders.
+
+ - Strong organization and problem-solving skills, with the ability to manage competing priorities across customer engagements.
+
+ - A collaborative mindset, high ownership, and adaptability in a fast-paced, evolving environment.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

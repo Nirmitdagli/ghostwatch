@@ -1,0 +1,76 @@
+We are currently growing our support team at ClickHouse who provides excellent service to our customers around the world. We are seeking a Senior Technical Customer Support Engineer to join our global Support Engineering team. We hope to find you ready to take on a large variety of tasks related to our customers locally in Singapore, as well as more regionally across APJ, APAC, and EMEA. This is a customer-facing role that will include customer interactions via chat, calls, Slack messages, and virtual meetings over video. You will be owning a wide variety of tasks: from triaging support tickets to user community support, helping with both pre- and post- sales customer activities, partnering with our Go To Market team with deeply technical aspects of POCs, and suggesting improvements to how we do things in Support at ClickHouse. This is a great opportunity for someone ready to roll-up their sleeves and help us continue to provide excellent customer support to our rapidly growing user base.
+
+Note: This is a remote position, but candidates must be located in Singapore.
+
+What you will be doing:
+
+ - Supporting and guiding our ClickHouse users, customers, and prospects via cases, chat, Slack, community, and meetings
+
+ - Develop solutions based on ClickHouse Cloud and ClickHouse open-source that can be shared with our users, community, and customers via documentation, knowledge base, blogs, meetups, webinars, and training
+
+ - Work closely with our global Support Services, Engineering, Go to Market, and Product Management teams to help define functionality required by users and customers
+
+ - Assist with mentoring, training, and sharing your knowledge with colleagues, users, and customers 
+
+And of course:
+
+ - You will deliver excellent customer service as a first-line technical engineer and representative of ClickHouse. Our Support Engineers provide professional response, on-call coverage, and guidance within the required Service Level Agreements ("SLAs") on technical cases that are opened via a ticketing system, email, Slack, chat, and/or phone
+
+ - You will build strong, trusted relationships with colleagues, customers, and partners
+
+What you bring along:
+
+ - Technical breadth and depth in ClickHouse open-source or ClickHouse Cloud, or in domains relevant to ClickHouse, such as: SQL databases, OLAP, cloud-native SaaS, distributed systems
+
+ - Previous technical experience in roles such as Support Engineer, Consultant, Database Administrator, Site Reliability Engineer, Solutions Engineer, Software Engineer, and/or Systems Engineer
+
+ - Be present and available according to the scheduling required to deliver high-quality 24x7 Support in a global, distributed environment
+
+ - Strong written and verbal English communication skills and the ability to work fully remote with reliable connectivity
+
+ - A mindset of teamwork, global engagement, empathy, and solving challenging problems
+
+ - A sense of adventure and urgency in building the most scalable, high-performing, largest, and fastest databases on the planet
+
+ - The ability to build trusted relationships with colleagues, customers, and partners
+
+ - You are self-driven, curious, and eager to continuously learn and grow
+
+Bonus points:
+
+ - Experience with ClickHouse
+
+ - Experience with OSS and open-source technologies, as a user, community member, or contributor
+
+ - Experience with Azure, GCP or AWS
+
+ - Experience with data pipelines such as Kafka, Kinesis, Spark, RabbitMQ, or others
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

@@ -1,0 +1,93 @@
+LOCATION AND TRAVEL
+
+You can be based in Europe; across several countries that we hire in.
+
+We expect significant travel across the Europe, with occasional travel to other regions when the audience quality justifies it. The exact cadence will change with the event calendar, but you should expect travel to be a meaningful part of the job.
+
+ 
+
+
+WHY THIS ROLE?
+
+Langfuse has grown mostly through product-led, open-source adoption. We built a strong product, wrote useful docs and examples, stayed close to users, shipped in public, and helped developers understand how to build better AI applications.
+
+However, many of the highest-signal moments happen in person: hallway conversations, workshops, meetups, dinners, conference demos, and technical talks.
+
+We want someone who can own that motion end to end; put Langfuse in the right AI engineering rooms, make the product clear to technical audiences, and turn in-person conversations into durable marketing momentum.
+
+The goal is not to do every event. The goal is to make the right events excellent, scalable, and measurable.
+
+ 
+
+
+WHAT YOU'LL DO
+
+ - Represent Langfuse at conferences, meetups, workshops, customer events, partner events, and community gatherings across Europe
+
+ - Run live demos and technical sessions on tracing, evals, prompt management, datasets, metrics, and related LLM engineering workflows.
+
+ - Build and maintain field-ready material: demo flows, workshop runbooks, talk abstracts, event landing pages, follow-up emails, signup flows, and conference-in-a-box assets.
+
+ - Organize Langfuse-hosted meetups, workshops, dinners, and smaller technical gatherings around the highest-quality audiences.
+
+ - Partner with ClickHouse field marketing, sales, solutions, product marketing, and engineering teams where it helps Langfuse show up well.
+
+ - Turn event learnings into useful artifacts: better messaging, better demos, better docs, better talks, better customer stories, and sharper product feedback.
+
+ 
+
+
+WHAT WE'RE LOOKING FOR
+
+ - You have worked in DevRel, product marketing engineering, solutions engineering, field engineering, developer advocacy, or technical community roles.
+
+ - You have spoken at developer conferences, meetups, workshops, webinars, or technical customer events.
+
+ - You already create technical content, demos, videos, talks, open source projects, or educational material.
+
+ - You should be excited to travel, give talks, run demos, host events, talk to developers and technical leaders, and bring what you learn back into the company.
+
+ - You care about developer experience, open source, AI engineering, and the quality of the rooms you spend time in.
+
+ - You are comfortable with ambiguity and can independently decide what to do before there is a mature playbook.
+
+ - Excellent written and verbal communication skills, with the ability to articulate complex concepts clearly and concisely.
+
+A strong plus:
+
+ - You are a former engineer, or deeply technical operator who can credibly explain software to experienced developers.
+
+ - You can write code well enough to build, debug, and maintain demos or workshop material.
+
+ - You are deep in AI engineering, LLM observability, evals, agents, or developer tools.
+
+ - You have original opinions that experienced developers value.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

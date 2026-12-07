@@ -1,0 +1,167 @@
+Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.
+
+
+ABOUT THE ROLE
+
+We're looking for a Security Engineer with deep incident response experience to help defend Replit, a fast-moving, cloud-native AI vibe-coding platform. You'll be the person who takes charge when something goes wrong. You'll lead investigations from first signal to root cause, coordinate containment across Security, SRE, and Engineering, and keep stakeholders informed while the incident is moving fast.
+
+This isn't a pure responder role. We want a well-rounded security engineer who has run real incidents and wants to make the next one faster. You'll write the scripts, automations, and tooling that take manual work out of triage, evidence collection, and containment. You'll also turn lessons from each incident into better detections, playbooks, and platform hardening.
+
+ 
+
+
+RESPONSIBILITIES
+
+Incident Response
+
+ - Serve as incident commander or technical lead for security incidents, from detection and triage through containment, eradication, recovery, and post-incident review.
+
+ - Coordinate response across Security, SRE, Engineering, Legal, and leadership. Drive decisions under pressure and keep a clear record of actions taken.
+
+ - Communicate incident status, impact, and risk clearly to technical and executive audiences.
+
+ - Participate in and help shape the security on-call rotation.
+
+
+Investigation & Forensics
+
+ - Investigate suspicious activity across cloud infrastructure, containers, identity systems, and application layers using SIEM, Cloud Logging, telemetry, and host and container artifacts.
+
+ - Determine scope, root cause, attacker behavior, and blast radius for confirmed incidents.
+
+ - Quickly assess whether emerging threats (0-days, active exploitation campaigns, bug bounty findings, customer reports) apply to Replit, and whether we're already affected.
+
+
+IR Automation & Tooling
+
+ - Build scripts, automations, and tools (Python, Go, Bash, or directly on Replit) that speed up response, such as automated enrichment, evidence collection, credential and session revocation, workload isolation, and alert triage.
+
+ - Develop and maintain response playbooks and runbooks, and automate them where possible.
+
+ - Integrate response workflows with SIEM, SOAR, ticketing, and chat tooling to cut time-to-contain.
+
+
+
+Detection & Continuous Improvement
+
+ - Turn incident findings into new or improved detections, logging coverage, and visibility.
+
+ - Lead blameless post-incident reviews and drive remediation items to completion.
+
+ - Run tabletop exercises and simulations to test readiness and find gaps.
+
+ 
+
+
+REQUIRED SKILLS & EXPERIENCE
+
+ - Proven experience leading or serving as technical lead on security incidents in a cloud or SaaS environment.
+
+ - Strong hands-on investigation skills with SIEM, cloud audit logs, and log-based analysis. Comfortable working through large datasets under time pressure.
+
+ - Proficiency writing production-quality scripts or tools in Python, Go, or Bash for investigation and automation.
+
+ - Solid knowledge of cloud architecture and security, especially Google Cloud Platform (IAM, audit logging, GKE, networking).
+
+ - Working knowledge of Kubernetes and containers, including how to investigate and contain compromised workloads.
+
+ - Understanding of identity systems, SaaS architectures, and common cloud attack paths (credential theft, privilege escalation, supply chain, token abuse).
+
+ - Familiarity with software engineering fundamentals, CI/CD pipelines, and package ecosystems, so you can work effectively with Engineering on code-level fixes.
+
+ - Understanding of IR frameworks and lifecycle (for example NIST 800-61), plus the vulnerability lifecycle and exploitability analysis.
+
+ 
+
+
+PREFERRED QUALIFICATIONS
+
+ - Experience building or operating SOAR or other response automation platforms.
+
+ - Digital forensics experience with cloud, Linux hosts, or containers.
+
+ - Experience with threat intelligence, threat hunting, or security research.
+
+ - Experience with bug bounty programs or coordinated vulnerability disclosure.
+
+ - Familiarity with detection-as-code practices and writing detection rules.
+
+ - Experience in fast-paced, cloud-native, or AI/ML-driven environments.
+
+ - Relevant certifications (such as GCIH, GCFA, GCFR), or equivalent hands-on experience.
+   
+
+
+WHAT WE VALUE
+
+ - Curiosity & initiative: Strong desire to understand attacker behaviors, emerging threats, and how they apply to real-world systems.
+   
+
+ - Speed & analytical rigor: Ability to quickly assess high-risk vulnerabilities with clear, evidence-based reasoning.
+   
+
+ - Collaboration: Comfort working across cross-functional teams spanning Security, SRE, Engineering, and Infrastructure.
+   
+
+ - Clear communication: Ability to explain findings, risks, and mitigation strategies to stakeholders at all levels.
+   
+
+ - Ownership mindset: Takes initiative to drive investigations, improvements, and remediations to completion.
+   
+
+ - Continuous learning: Passion for staying up to date on new vulnerabilities, exploit trends, and cloud-native security best practices.
+   
+
+
+
+
+
+Full-Time Employee Benefits Include:
+
+💰 Competitive Salary & Equity
+
+💹 401(k) Program with a 4% match (US Only)
+
+⚕️ Health, Dental, Vision and Life Insurance
+
+🩼 Short Term and Long Term Disability
+
+🚼 Paid Parental, Medical, Caregiver Leave
+
+🏝 Flexible Time Off (FTO) + Holidays
+
+🚗 Commuter Benefits  (In-Office & US Only)
+
+📱 Monthly Wellness Stipend
+
+🧑‍💻 Autonomous Work Environment
+
+🖥 In Office Set-Up Reimbursement (In-Office Only)
+
+🚀 Quarterly Team Gatherings
+
+☕ In Office Amenities (In-Office Only)
+
+
+
+Want to learn more about what we are up to?
+
+ - Self-driving Company https://replit.com/blog/self-driving-company
+
+ - Replit Agent at Scale https://replit.com/blog/evaluating-and-improving-agent-at-scale
+
+ - AI Adoption https://replit.com/blog/ai-adoption
+
+ - Build Open-Source Apps https://replit.com/build/open-source-app-builder
+   
+    
+
+Interviewing + Culture at Replit
+
+ - Operating Principles https://blog.replit.com/operating-principles
+
+ - Reasons not to work at Replit https://blog.replit.com/reasons-not-to-join-replit
+
+
+
+To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.

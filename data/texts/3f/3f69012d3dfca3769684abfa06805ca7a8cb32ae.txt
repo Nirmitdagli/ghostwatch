@@ -1,0 +1,81 @@
+ABOUT THE TEAM
+
+ClickHouse is known for blazing-fast queries at petabyte scale, at a cost that makes real-time analytics practical. ClickHouse Cloud must deliver that promise to every customer, on every cloud, every day. The ClickHouse operator is the heart of ClickHouse Cloud. It turns a customer’s request into a running, performant ClickHouse cluster, then keeps it that way as it grows, upgrades, and changes. Thousands of clusters run under its supervision, across 35+ regions and all major cloud environments.
+
+We build the foundational platform behind the most important features in ClickHouse Cloud, including cross-region clusters, stateless workers, and distributed cache. Our team spans India, Europe, and the United States, so we rely on clear writing and self-directed work. Design docs capture our decisions, and engineers own their work from first sketch to production rollout. Your closest collaborators are the teams that build on the operator, along with Product and Support.
+
+ 
+
+
+WHAT YOU WILL DO
+
+ - Shape the evolution of the cloud operator and the wider ClickHouse Cloud offering.
+
+ - Design, build, and maintain software for our cloud and on-premises services.
+
+ - Help turn the operator into a modular platform, so other teams can add features with less effort.
+
+ - Review designs and code from other teams, and help them meet our quality bar.
+
+ - Take part in our on-call rotation and solve production incidents.
+
+ - Work with Support engineers to resolve customer problems.
+
+ - Proactively improve our services for security, stability, and reliability.
+
+
+WHAT WE ARE LOOKING FOR
+
+ - Professional software development experience in Go, C, C++, Java, or a similar language.
+
+ - Experience building cloud infrastructure services on Kubernetes.
+
+ - A track record of owning complex, cross-team work from design to delivery.
+
+ - Experience running customer-facing cloud services that must stay up, with a strong record in operational excellence.
+
+ - Experience working with large scale distributed data stores.
+
+ - A BS, MS, or PhD in Computer Science, or equivalent practical experience.
+
+
+NICE TO HAVE
+
+ - Experience in security, privacy, and compliance.
+
+ - Experience with Linux and container environments.
+
+ - Contributions to open source projects.
+
+ - Experience working across the major cloud providers.
+
+ - A focus on designing high performance systems.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

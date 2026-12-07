@@ -1,0 +1,159 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+Ramp is looking for a Senior Web Designer who combines strong visual craft with the technical skills to bring campaign ideas to life. You’ll design and develop landing pages and microsites for Growth Marketing, from concept through launch and optimization, creating clear, high-performing experiences that move people to act.
+
+Partnering with marketers, writers, producers, engineers, and Ramp’s central web team, you’ll shape content, showcase product and customer proof, and build on shared brand and web systems. You’ll also improve existing pages and create reusable layouts that make future campaigns easier to launch.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Translate campaign briefs and business goals into page strategies, structures, wireframes, and responsive designs. Align the audience, traffic source, message, offer, customer proof, and call to action.
+
+ - Lead landing pages and microsites from concept through development, QA, and launch. Partner with Growth Marketing, writers, producers, and engineers to shape the approach, resolve dependencies, and deliver production-ready experiences.
+
+ - Create clear, compelling experiences that connect the story in an ad to the page, balance Ramp’s brand with conversion goals, and make complex ideas easy to understand.
+
+ - Use Kirby, Ramp’s web design system, and approved page-building tools. Work with the Web and Brand Systems teams to identify gaps and build reusable patterns, components, templates, and workflows without making every campaign feel the same.
+
+ - Develop concepts and prototypes, then collaborate with Growth on experiments across messaging, hierarchy, layouts, and calls to action. Use performance results and customer feedback to iterate quickly and share learnings.
+
+ - Ensure pages work across devices and browsers, with attention to accessibility, load speed, interaction details, maintainability, forms, tracking, and integrations.
+
+ - Keep design files, handoffs, and guidance clear for the people who will build, maintain, or adapt the work. Use AI tools thoughtfully to explore and prototype while balancing creative ambition with practical delivery.
+
+
+WHAT YOU’LL BRING
+
+ - 5–7+ years of web or digital design experience, with a portfolio of shipped landing pages, microsites, or marketing websites that shows strong craft and clear content and user-journey decisions.
+
+ - Ability to design and build polished, responsive web experiences, using Figma and modern development or visual-building tools; working knowledge of HTML, CSS, and JavaScript.
+
+ - Strong visual and interaction design fundamentals, including typography, composition, hierarchy, and responsive design.
+
+ - Experience designing for conversion, understanding user journeys and experimentation, and using results to improve acquisition experiences.
+
+ - Experience working within established brand and component systems, and improving reusable templates, components, or workflows.
+
+ - Practical awareness of accessibility, usability, and performance; ability to partner with engineers and review implemented work.
+
+ - Proven ability to deliver high-quality work quickly, manage multiple projects, respond to feedback, and collaborate with creative, marketing, and technical partners.
+
+ - Thoughtful use of AI tools in design and production, with the judgment to evaluate and refine their output.
+
+
+WHAT MAKES YOU STAND OUT
+
+ - Designer’s Eye, Builder’s Instinct: You care as much about how a page works in the browser as how it looks in Figma.
+
+ - Creative Range: You can create an unexpected campaign experience and a focused conversion page—and know when each is the right answer.
+
+ - Performance Mindset: You see data as a creative input, using results to sharpen your ideas without defaulting to generic solutions.
+
+ - Thoughtful Ownership: You anticipate dependencies, communicate trade-offs, and keep projects moving from an ambiguous brief to a polished launch.
+
+ - Speed Through Systems: You know when to build something bespoke and when to extend an existing pattern, making every project an opportunity to improve the next one.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

@@ -1,0 +1,86 @@
+WHY PRODUCT ENGINEERING AT LANGFUSE
+
+Your work will have an outsized impact.
+
+Everything you build is open source (MIT-licensed) and immediately visible. Langfuse has 35,000+ GitHub stars and our SDKs are downloaded more than a hundred million times per month. When you ship a new feature the community notices in GitHub issues, on X, and in our community channels.
+
+Product engineers at Langfuse are the people who deliver new features end-to-end to our users. You own the product thinking from understanding the user problem to deciding what to build to shipping the solution.
+
+You will also have direct exposure to how cutting-edge LLM applications are built. The users you serve are some of the best and most ambitious software engineers leveraging Langfuse to improve their applications. Deeply understanding the problems they solve will help you design the best possible product and along the way makes you an expert on LLM engineering yourself.
+
+ 
+
+
+YOU WILL GROW AT LANGFUSE BY
+
+ - Own features end-to-end: from talking to users, to writing the spec, to shipping the code and docs, to writing the changelog post https://langfuse.com/changelog with your name on it. To give you a sense: recent features a single engineer owned include the Langfuse for Agents https://langfuse.com/changelog/2025-11-05-langfuse-for-agents release (new trace views, agent graphs, semantic span labels), the TypeScript SDK v4 https://langfuse.com/changelog/2025-08-28-typescript-sdk-v4-ga rewrite on OpenTelemetry, and managing dashboards via API/CLI/MCP https://langfuse.com/changelog/2026-07-17-dashboard-and-widget-operations-in-api.
+
+ - Work across the full stack: and we mean full. Our surface area is wide: React frontend, Next.js backend, ClickHouse analytics, Python and TypeScript SDKs, public docs, Terraform modules, and more. You'll touch whatever the feature needs. One week you might be writing a new ClickHouse query for cost analytics, the next you're designing an SDK API, the next you're building a new rust worker for faster data processing.
+
+ - Talk to users constantly: jump on calls, respond in community channels, and route support requests. At Langfuse, support is how we build conviction about what to build next. Our handbook says it best: support by engineers is a core value proposition.
+
+ - Write public documentation about the features you own. At Langfuse, docs are product.
+
+ - Ship publicly during Launch Weeks: we've run four Launch Weeks https://langfuse.com/blog/2025-10-29-launch-week-4 so far, dropping a new feature every day for a week. Engineers present the features they built to the community.
+
+ 
+
+
+WHAT WE’RE LOOKING FOR
+
+ - Someone who has built features or even entire products from scratch end-to-end
+
+ - Experience building and shipping user-facing products end-to-end, ideally in TypeScript/React and with exposure to data-intensive backends
+
+ - Someone who can manage projects themselves. You know how to develop strong conviction about what to build and how to ship it.
+
+ - Taste for great developer experience: you care about API design, UI details, and clear documentation
+
+ - Interest in open source software and genuine excitement about talking to developers about their problems
+
+ - Thrives in a small, accountable team where your output is visible and matters
+
+ - CS or quantitative degree preferred
+
+Bonus points:
+
+ - Experience with ClickHouse, analytics databases, or building complex data visualizations
+
+ - Former founder or early startup experience
+
+ - Contributions to popular open source projects
+
+ - ML/AI background or familiarity with the LLM framework ecosystem
+
+No candidate checks all boxes. If you feel you are a good fit for this role, please go ahead and apply.
+
+ 
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

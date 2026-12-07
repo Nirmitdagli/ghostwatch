@@ -1,0 +1,115 @@
+Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.
+
+
+
+ABOUT THE ROLE
+
+Search is being rebuilt in real time. Millions of people now start with a question to ChatGPT, Claude, Gemini, or Perplexity, and the answer they get decides which products they try. When someone asks how to build an app, a website, or a tool for their business, Replit needs to be the answer.
+
+We're hiring an AEO/GEO/SEO Lead to own how Replit gets discovered, across AI-generated answers and traditional search. This is a zero-to-one role. You'll define the strategy, then execute it yourself with AI-leveraged production, agency partners, and cross-functional teams behind you. You'll work daily with our Web, Growth, Brand, Content, Product, Engineering, and Analytics teams.
+
+The fastest-growing AI-native companies have already turned AI answers into a primary acquisition channel. Your mandate is to do the same for Replit: grow AI referral traffic into one of our largest sources of new builders, keep our traditional search presence compounding, and make Replit the platform AI assistants recommend when anyone wants to build software.
+
+Replit moves fast. We ship continuously, experiment relentlessly, and aim to make every builder more productive and creative. We're looking for someone who thrives in that environment: part strategist, part operator, part scientist of a channel that changes every month.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Own the AEO/GEO Strategy Define where Replit must show up across ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews, for which prompts and buyer intents, and build the playbook to win those answers. Set targets, sequence the roadmap, and defend the strategy with data.
+
+ - Win Citations Across the Open Web LLMs cite what they trust: Reddit threads, YouTube videos, high-authority publications, community content, and well-structured owned pages. Build durable programs on each of these surfaces, understand the half-life of an AI citation, and keep Replit ranked as models retrain and retrieval systems shift.
+
+ - Run SEO End to End Own keyword strategy, on-page optimization, technical SEO, and content-driven organic growth in partnership with our Head of Web. Protect and grow search equity through a major site relaunch, and coordinate with our paid search team on keyword coverage.
+
+ - Build the Content Engine Produce and direct content designed for two readers at once: LLM crawlers and humans. Blogs, comparison pages, videos, and structured resources, created at volume with AI-assisted workflows and held to a high quality bar. The durable human work here is judgment: strategy, editorial quality, and distribution.
+
+ - Stand Up Measurement Build reporting for a channel that lacks perfect attribution: AI referral traffic, share of voice in AI answers, citation tracking, and downstream signups and revenue. Run controlled experiments, isolate what actually moves citations, and teach the rest of the company what you learn.
+
+ - Direct Agencies and Tools Own our agency and vendor relationships across search and AI visibility, plus the tool stack that powers tracking and production. Write the briefs, hold the quality bar, and decide what stays in-house.
+
+
+
+YOU'LL BE A GOOD FIT IF YOU:
+
+ - Have 4+ years in growth marketing, SEO, content, or technical marketing (SaaS, technology, or developer-focused businesses a plus)
+
+ - Have owned a channel end to end and can walk through what you built, what moved, and the numbers behind it
+
+ - Have taught yourself a new channel or skill from zero and turned it into shipped results
+
+ - Use AI daily as a builder (automations, agents, dashboards, small apps you can show) and are forming your own point of view on how AI assistants find and cite sources
+
+ - Have working technical SEO literacy (crawling, indexing, structured data, site architecture) and the appetite to go much deeper
+
+ - Write clearly and quickly, and can direct people, agencies, and AI tools to produce content that earns citations
+
+ - Have a founder mindset: you identify gaps and fill them, move quickly, don't wait for someone else to define the playbook, and dig into the details with low ego\\
+   
+   
+   Bonus Points:
+
+ - Shipped AEO/GEO work with results you can show, especially if you helped make AI answers an acquisition channel
+
+ - Earned presence on surfaces you don't own: Reddit communities, YouTube, digital PR
+
+ - Hands-on with AI visibility and citation tracking tools (Profound, Peec, Ahrefs Brand Radar, or similar)
+
+ - Programmatic SEO at meaningful scale
+
+ - You've built with Replit or other AI building tools and understand our audience firsthand
+
+ 
+
+
+
+Full-Time Employee Benefits Include:
+
+💰 Competitive Salary & Equity
+
+💹 401(k) Program with a 4% match (US Only)
+
+⚕️ Health, Dental, Vision and Life Insurance
+
+🩼 Short Term and Long Term Disability
+
+🚼 Paid Parental, Medical, Caregiver Leave
+
+🏝 Flexible Time Off (FTO) + Holidays
+
+🚗 Commuter Benefits  (In-Office & US Only)
+
+📱 Monthly Wellness Stipend
+
+🧑‍💻 Autonomous Work Environment
+
+🖥 In Office Set-Up Reimbursement (In-Office Only)
+
+🚀 Quarterly Team Gatherings
+
+☕ In Office Amenities (In-Office Only)
+
+
+
+Want to learn more about what we are up to?
+
+ - Self-driving Company https://replit.com/blog/self-driving-company
+
+ - Replit Agent at Scale https://replit.com/blog/evaluating-and-improving-agent-at-scale
+
+ - AI Adoption https://replit.com/blog/ai-adoption
+
+ - Build Open-Source Apps https://replit.com/build/open-source-app-builder
+   
+    
+
+Interviewing + Culture at Replit
+
+ - Operating Principles https://blog.replit.com/operating-principles
+
+ - Reasons not to work at Replit https://blog.replit.com/reasons-not-to-join-replit
+
+
+
+To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.

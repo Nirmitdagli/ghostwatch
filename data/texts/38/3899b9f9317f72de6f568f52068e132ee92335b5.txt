@@ -1,0 +1,80 @@
+ClickHouse is hiring a Marketing Manager, Startup and Ecosystem to own how we grow the number of startups building on ClickHouse. You will build the foundations of our Startup Program, and scale it through venture partners, taking ownership of the tiers, the benefits, the data behind the program and the partners that bring founders to us.
+
+You will work closely with Sales, Marketing Ops, RevOps, GTM Engineering, Product, Finance, DevRel and Partnerships, as well as the AWS, Google and Azure startup teams and Langfuse. This is an individual contributor role reporting to our Senior Partner Marketing Manager.
+
+What You Will Be Doing
+
+ - Own the Startup Program strategy and roadmap: define which startups to focus on, how to reach them and what to give them, building the plan with marketing leadership and mid-market sales. Lead the program’s evolution, deciding the benefits at each tier, the graduation process and the funnel from new user to champion, and ship a new hub in the ClickHouse navigation with supporting campaigns.
+
+ - Set the standards for how ClickHouse works with startups: define the program’s tiering criteria, credit-eligibility and fraud-prevention standards, and success metrics, and document the playbooks that Marketing, Sales and Partnerships follow.
+
+ - Build the measurement foundation: automate and optimize tracking of applications, members, credits issued, utilization, activation and conversion, with clear quality and fraud checks. You own the requirements and QA while Marketing Ops, RevOps and GTM Engineering own the systems. Consolidate data to forecast the credit budget and set utilization goals.
+
+ - Build and run the venture partner program: prioritize and track partners and set up fast-track benefits for their portfolio companies, starting with YC.
+
+ - Own the Startup Program funnel: improve credit consumption and the path from trial to paid usage, and agree with Sales and AEs on the signals, such as usage and credit spend, that show a startup is ready for a sales conversation.
+
+ - Lead the program across functions and clouds: coordinate Marketing Ops, RevOps, GTM Engineering, Sales, Product, Finance, DevRel and Partnerships, plus the AWS, Google, Azure and Langfuse startup teams, around one roadmap, one funnel and shared goals, as the single point of accountability for the startup motion.
+
+ - Drive key decisions with senior leaders: build the case and secure alignment from Marketing LT, Sales leadership and Finance on credit budget, tier investment and venture partner priorities, and present program performance and recommendations to leadership regularly.
+
+ - Be the company’s expert on startups and ecosystem growth: advise leadership and peers on how developer-first startups choose data infrastructure, what drives credit-to-paid conversion and how to structure venture and accelerator partnerships, and represent ClickHouse with founders, accelerators and venture firms.
+
+What You Bring Along
+
+ - 5+ years in startup, partner, ecosystem, growth or lifecycle marketing.
+
+ - You've set strategy and standards for a program that spans multiple teams, and you've influenced senior leaders (Director level and above) on budget and investment decisions.
+
+ - You're recognized as a go-to expert in startup, developer or ecosystem marketing, through your relationships with founders and accelerators, speaking or published work, or advising peers.
+
+ - You've built a program from the ground up and scaled it, such as a startup, partner, ecosystem or lifecycle program, and you can show how it grew and what you measured.
+
+ - You communicate clearly and build strong relationships with founders, accelerators and venture firms.
+
+ - You use funnel, usage and CRM data to decide what to scale, change or stop, and you talk in terms of activation, credit consumption and conversion to paid. You know how to drive top-of-funnel sign-ups at low cost and how to guard against credit abuse.
+
+ - You've worked closely with sales, operations, product and finance, and you know what a useful handoff to sales looks like, including on credit budget and consumption.
+
+ - You're hands-on: you do the work yourself, including campaigns, onboarding and nurture, and work with Ops and GTM Engineering on systems rather than waiting on them. You use AI and automation with good judgment, and you own the quality of the final work.
+
+Preferred 
+
+ - Experience marketing developer or data products
+
+ - Experience running a startup or credits program at a developer-tool, data or cloud company
+
+ - Existing relationships with venture firms, accelerators or founders (these can also be built over time)
+
+ - Comfort with technical tools such as Salesforce and product usage data.
+
+ - Senior influence and expertise as a trusted advisor on startup and ecosystem strategy
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

@@ -1,0 +1,95 @@
+The Director, People Systems will own the strategy, architecture, and ongoing evolution of ClickHouse’s global people systems ecosystem, with Workday at its core. This role will serve as the senior subject matter expert and strategic partner for People systems, ensuring our technology, data, and processes scale with the organization.
+
+This is a highly hands-on leadership role with significant ownership and autonomy. While the role will not initially have direct reports, the Director will lead cross-functional initiatives, manage external partners, establish systems governance, and influence People technology decisions across the organization.
+
+
+
+
+WHAT YOU WILL DO:
+
+ - Own the global People Systems strategy and roadmap, with Workday serving as the core HR platform
+
+ - Lead the design, configuration, optimization, and ongoing evolution of Workday across modules including Core HCM, Compensation, Benefits, Payroll, Absence, and Time Tracking
+
+ - Establish systems architecture, governance, security, data integrity, and change management standards across the People technology ecosystem
+
+ - Partner with People, Finance, IT, Security, and business leaders to translate organizational needs into scalable technology solutions
+
+ - Lead Workday releases, enhancements, integrations, testing, and adoption of new functionality
+
+ - Own the strategy and governance for integrations between Workday and other internal and external systems
+
+ - Drive the evolution of People data, reporting, and analytics capabilities to support business and workforce decision-making
+
+ - Evaluate the People technology landscape and recommend investments, enhancements, and consolidation opportunities
+
+ - Identify and implement opportunities for automation and AI to improve People processes, data quality, and employee experience
+
+ - Manage external vendors, consultants, and implementation partners and ensure effective delivery against business priorities
+
+ - Establish scalable processes and documentation that support a growing global organization
+
+ - Serve as the senior escalation point and subject matter expert for complex People Systems issues
+
+
+WHAT YOU BRING ALONG:
+
+ - 10+ years of experience in HRIS / People Systems, with significant ownership of Workday in a complex or global organization
+
+ - Deep Workday expertise and experience leading or playing a significant leadership role in at least one full-cycle Workday implementation
+
+ - Strong understanding of Workday architecture, configuration, integrations, security, reporting, and data governance
+
+ - Experience developing and executing a People Systems strategy and roadmap
+
+ - Experience scaling People technology within a high-growth, global organization
+
+ - Strong understanding of HR processes and the intersection between People, Payroll, Benefits, Finance, and IT systems
+
+ - Demonstrated ability to lead complex, cross-functional initiatives and influence senior stakeholders without direct authority
+
+ - Strong vendor and implementation-partner management experience
+
+ - Ability to operate both strategically and hands-on, particularly while building out the People Systems function
+
+
+BONUS POINTS FOR:
+
+ - Workday certifications
+
+ - Experience across multiple Workday modules
+
+ - Experience with additional People systems such as Ashby, Culture Amp, Enboarder, or similar platforms
+
+ - Experience building reporting and People analytics capabilities
+
+ - Experience applying AI and automation to People systems and operational workflows
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

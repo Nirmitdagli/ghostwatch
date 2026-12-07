@@ -1,0 +1,93 @@
+About the Role
+
+ClickHouse is launching a strategic Postgres initiative to extend our developer-first cloud platform, so teams can easily integrate Postgres with ClickHouse and power end-to-end data workflows.
+
+We’re looking for a Senior Software Engineer to join the team building this platform. You’ll work across a range of areas — from control plane services and automation to operational tooling and developer experience. This is a flexible, full-stack systems role for an engineer who thrives in environments where boundaries are fluid, problems are complex, and impact is tangible.
+
+
+WHAT YOU’LL DO
+
+ - Design and build backend services that orchestrate and manage database clusters in ClickHouse Cloud.
+
+ - Extend our platform control plane — written in Ruby, Go, and TypeScript — to support new Postgres capabilities.
+
+ - Contribute to PostgreSQL extensions and data plane agents, written in C, C++ or Rust
+
+ - Contribute to automation and tooling that simplify cluster provisioning, scaling, and lifecycle management.
+
+ - Collaborate with infrastructure, SRE, and product teams to ensure operational excellence, performance, and reliability.
+
+ - Develop APIs and integrations that expose new Postgres functionality to customers and internal systems.
+
+ - Improve observability, deployment safety, and debugging workflows for database services.
+
+ - Participate in design discussions, code reviews, and on-call rotations, contributing to the overall reliability and velocity of the team.
+
+ - Operate with autonomy — identifying opportunities, driving execution, and delivering meaningful impact.
+
+
+ABOUT YOU
+
+ - Experience: 6+ years in software engineering, ideally with experience building or operating database or cloud platform systems.
+
+ - Postgres Expertise: Deep understanding of Postgres — configuration, extensions, operations, and performance tuning.
+
+ - Technical Skills:
+   
+   - Strong programming experience in one or several of Ruby, Go, Rust, C or Python (and willingness to work across languages).
+   
+   - Familiarity with cloud infrastructure, APIs, and automation tools (Terraform, Kubernetes, CI/CD).
+   
+   - Understanding of distributed systems, data replication, and service orchestration patterns.
+
+ - Mindset: Pragmatic, detail-oriented, and comfortable with both greenfield development and operational ownership.
+
+ - Flexibility: Happy to contribute where needed — from backend APIs and platform automation to Postgres internals and debugging.
+
+ - Collaboration: Strong communicator who works effectively across teams in a fast-paced, cross-functional environment.
+
+ - Ownership: You operate with a founder’s mindset — take initiative, move quickly, and care deeply about outcomes.
+
+
+WHY JOIN US
+
+ - Be part of a strategic new offering that expands the scope and impact of ClickHouse Cloud.
+
+ - Work with cutting-edge database and infrastructure technologies at scale.
+
+ - Operate with high autonomy in a small, focused team that values deep expertise and collaboration.
+
+ - Shape foundational systems for reliability, automation, and developer experience in managed database.
+
+ 
+
+#LI-remote
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

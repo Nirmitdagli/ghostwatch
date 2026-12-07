@@ -1,0 +1,150 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. You’ll partner with Customer Activation to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.
+
+As a Technical Consultant focused on NetSuite, you’ll serve as a technical and financial subject matter expert for Commercial customers. You’ll help high-growth companies connect Ramp with their accounting workflows, navigate integration and configuration decisions, and adopt repeatable solutions that drive fast time-to-value.
+
+You’ll help define financial and technical success criteria from onboarding through activation and expansion, and translate customer feedback into actionable insights for Product and Engineering.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Serve as a technical advisor to Commercial customers, with a focus on NetSuite integrations and the financial workflows that connect Ramp to their accounting environment.
+
+ - Own a portfolio of scoped technical requests, investigating questions asynchronously and leading technical discovery and working sessions with customers, their administrators, and implementation partners.
+
+ - Understand customers' goals, existing processes, accounting structures, and constraints, then recommend practical approaches to integration, transaction coding, data flows, and reconciliation.
+
+ - Guide customers through NetSuite connection prerequisites, permissions, field mapping, configuration, and ERP migrations, including cutover considerations and in-flight transactions.
+
+ - Design and, where appropriate, configure Ramp workflows such as approval routing, accounting rules, and automations across Bill Pay, Procurement, and other spend workflows.
+
+ - Develop and execute appropriate test plans with customers and internal partners, using representative transactions to validate configurations, accounting outcomes, and integration behavior before rollout.
+
+ - Investigate sync errors, data-mapping issues, and workflow blockers; identify product limitations and practical alternatives, and coordinate with customer administrators and internal technical teams when escalation is needed.
+
+ - Partner with Customer Activation on technical workstreams, clearly communicating progress, tradeoffs, owners, and next steps while the implementation team leads the overall customer implementation.
+
+ - Create reusable guides, troubleshooting resources, and enablement for teammates, and share recurring customer needs and integration gaps with Product and Engineering.
+
+
+WHAT YOU NEED
+
+ - Bachelor’s degree in computer science, engineering, finance, business, or a related field.
+
+ - 2+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.
+
+ - Hands-on experience configuring, implementing, administering, or supporting NetSuite, with a strong understanding of finance and accounting workflows (ideally, NetSuite certifications).
+
+ - Comfort with APIs, integration logic, and data mapping, and the ability to explain technical concepts to finance and operations stakeholders.
+
+ - Strong communication skills and the judgment to guide customers toward scalable solutions within product capabilities.
+
+ - Exceptional organization, problem-solving skills, and ownership while supporting multiple customer engagements.
+
+ - A collaborative, adaptable approach to working with Customer Activation, Product, and Engineering in a fast-paced environment.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

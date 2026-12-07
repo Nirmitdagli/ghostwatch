@@ -1,0 +1,68 @@
+About the Team
+
+The Billing Engineering team is responsible for building the billing platform behind ClickHouse Cloud. Our team is looking for exceptional software engineers who can work on a variety of technologies including frontend and backend while integrating with various external systems. You’ll work on mission-critical flows with a direct impact on the business. The team collaborates with stakeholders from across the business to provide the best experience for our customers (reliability, scalability, privacy, security, observability) while keeping accuracy and compliance a priority in everything we build. 
+
+What will you do?
+
+ - Build ClickHouse cloud’s billing and metering platform - Design and build mission-critical processes that literally keep the lights on.
+
+ - Create with purpose. Have a reason and rationale for the decisions you make throughout the creative process to empower you and the rest of the team to present our ideas and sell our solutions to various peers and stakeholders.
+
+ - Deliver frameworks and platforms that are secure, efficient, mature, and highly available that abstract away infrastructure complexity.
+
+ - Partner with multi-disciplinary teams to define business strategies, user needs, and optimal solutions.
+
+ - Integrate with a variety of systems (Billing, Metering, Logging, Monitoring, Support, etc…)
+
+About you:
+
+ - You have 5+ years of relevant software development industry experience building front-end systems running on the cloud.
+
+ - Hands-on development experience leading and shipping large-scope technical projects in collaboration with multiple experienced engineers.
+
+ - Technologies: Typescript, Serverless, EKS, SQS, Mongo, Node.JS (Proficiency in multiple languages preferred), React.
+
+ - Experience with billing concepts, such as credit card processing, usage-based billing, metering, CSP marketplaces (AWS, GCP, Azure), invoicing, sales tax, auditing and record-keeping.
+
+ - Strong ownership and experience building and operating  high-scale, distributed systems across the full software life cycle.
+
+ - Expertise with a public cloud provider (AWS, GCP, Azure) and their infrastructure as a service offering.
+
+ - You have excellent communication skills and the ability to work well within a team and across engineering teams.
+
+ - You are a strong problem solver and have solid production debugging skills.
+
+ - You thrive in a fast-paced environment and see yourself as a partner with the business with the shared goal of moving the business forward.
+
+ - You have a high level of responsibility, ownership, and accountability.
+
+#LI-JL1
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

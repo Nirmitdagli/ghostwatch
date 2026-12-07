@@ -1,0 +1,68 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+
+
+The Global SRE team is responsible for owning and supporting deployments of global products, and providing first line operational support. We are looking for a Senior Site Reliability Engineer who is excited about establishing and advocating for best practices for product deployments and SRE. Relevant industry experience is important (Software Engineer, Site Reliability Engineer (SRE), Systems Engineer, DevOps Engineer, Network Engineer, Database Administrator or similar role), but ultimately less so than your demonstrated abilities and attitude. You will be able to leverage your software engineering expertise to understand the needs of teams and guide them in improving their systems. 
+
+ 
+
+You will:
+
+ - Support and/or own the deployment of global products including setting up production and internal environments  
+
+ - Provide 24/7 first line of Engineering support (via follow the sun teams in all regions) for any issues related to global product deployment, availability and internal operations support.
+
+ - Drive effective resolutions of core product issues with Engineering teams
+
+ - Setup and maintain Infrastructure & Product Reliability monitoring and alerting 
+
+ - Maintain and enhance CI/CD Tooling and Terraform scripts in support of the mission in close collaboration with DevOps team
+
+ - Maintain and enhance Engineering Operational Documentation for supported products.
+
+ - Provide expertise to build and maintain products operational documentation and setting up product SRE practices
+
+ - Experience working with real-time and NoSQL Databases such as SingleStore DB, ScyllaDB, Cassandra or Dynamodb
+
+ - Optimize the performance and cost of the systems and rightsize Kubernetes containers.
+
+ - Work in close collaboration with SRE team members and Engineering organizations based in California, Paris, Nantong, Singapore, Australia and others.
+    
+
+About you:
+
+ - 5+ years of experience in the fields of SRE, DevOps or production engineering
+
+ - Experience in Infrastructure as code (IaC) using Terraform
+
+ - Experience in building continuous integration declarative pipelines in Jenkins or CircleCI
+
+ - Experience with platforms like Kubernetes, Containers and public clouds (GCP or AWS)
+
+ - Experience with deployment and monitoring of highly scalable products.
+
+ - Hands on experience on FinOps and autoscaling Kubernetes clusters.
+
+ - Experience in Python or Go programming language.
+
+ - Experience with SRE best practices, working knowledge of observability principles is a big plus
+
+ - Ability to lead and mentor other engineers in the team for SRE best practices
+
+ - Ability to diagnose technical problems, debug code, and automate routine tasks
+
+ - Experience with securing systems in a public cloud environment
+
+ - Understands how to engage other engineers as stakeholders
+
+ - Enjoy working as part of a distributed team: smart, ethical, friendly, hard-working, and productive
+
+ - Bachelor’s degree in Computer Science, Engineering, Mathematics, or a related technical field.
+
+ 
+
+The approximate annual base compensation range is $127,000 to $196,500. The actual offer, reflecting the total compensation package and benefits, will be determined by a number of factors including the applicant's experience, knowledge, skills, and abilities, geography, as well as internal equity among our team.
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

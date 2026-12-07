@@ -1,0 +1,156 @@
+THE ROLE
+
+ClickHouse is the fastest, most resource-efficient open-source database for real-time analytics, and ClickHouse Cloud is growing across every region and segment. We are hiring go-to-market talent faster than ever: Account Executives and Solutions Architects across AMER, EMEA, and APJ.
+
+This role owns that first impression and everything that follows it for the first months. You will define, build, run, and continuously improve ClickHouse's global GTM onboarding program as a single, coherent system: the strategy, the curriculum, the certifications, the facilitation, the manager playbook, the tooling, and the scorecard. You decide what a new GTM hire must know and be able to do by day 30, 60, and 90; you make it true for a distributed cohort that will rarely be in the same room; and you prove it with numbers.
+
+We are virtual-first. The program you build has to produce ramp-ready sellers and engineers through live virtual facilitation, hands-on labs, asynchronous paths, AI-assisted practice, and manager-led reinforcement.
+
+This is a Manager role with the opportunity to build a team as we scale the business. You lead through the quality of the system you build, the credibility you bring to the field, and your ability to get Sales, SAs, Product, Marketing, People, and RevOps leaders to row in the same direction without a reporting line.
+
+
+
+
+WHAT YOU'LL OWN
+
+
+
+
+STRATEGY AND DESIGN
+
+ - Define the global GTM onboarding strategy and its operating model: one program, role-based tracks (AE, SA, Partner relationship managers), regional adaptations, and a clear line from each learning objective to a business outcome.
+
+ - Build the competency and certification framework. Define what “ramp-ready” means for each role, with observable, assessable milestones at 30/60/90 days: discovery and qualification, ClickHouse technical fundamentals, demo and POC craft, competitive positioning, pricing and packaging, our sales process and tools.
+
+ - Design the learner journey end to end: pre-boarding, week-one orientation, cohort-based live sessions, self-paced paths, labs and sandboxes, role-plays and certifications, and the hand-off into ongoing (everboarding) enablement.
+
+ - Own the manager side of onboarding. Build the first-line manager playbook, ramp check-ins, and coaching guides so hiring managers are accountable partners in ramp, not spectators.
+
+
+VIRTUAL-FIRST DELIVERY
+
+ - Lead training yourself. Facilitate live virtual sessions for cohorts across AMER, EMEA, and APJ — engaging, interactive, and built for a distributed audience.
+
+ - Make virtual the advantage. Use breakouts, hands-on ClickHouse labs, recorded and AI-scored role-plays, peer teach-backs, async video, and spaced reinforcement so the program scales across time zones without a single physical bootcamp.
+
+ - Build the bench. Recruit and prepare SMEs and guest facilitators from the field, create train-the-trainer materials, and quality-gate every session so the learner experience is consistent whoever is teaching.
+
+ - Run the calendar. Own cohort scheduling, session logistics, communications, and learner support globally, and automate what you can.
+
+
+MEASURE, ITERATE, PROVE
+
+ - Define the scorecard and own the number. Time-to-first-meeting, time-to-first-opportunity, time-to-first-close, time-to-quota (or role equivalents), certification pass rates, ramp attainment versus cohort baseline, manager and learner satisfaction, and early-tenure attrition. Report it monthly and quarterly to GTM leadership.
+
+ - Instrument the program. Connect the LMS, CRM, call-intelligence, and BI tools so ramp metrics are pulled, not surveyed.
+
+ - Iterate on evidence. Treat every cohort as an experiment: ship, measure, compare, change. Kill what does not move ramp; double down on what does; publish what you learned.
+
+ - Close the loop with the business. Feed what new hires struggle with back to Product, PMM, Sales leadership, and Recruiting as actionable recommendations.
+
+
+CONTENT AND TOOLING
+
+ - Own the onboarding content library and its single source of truth: curate from PMM, Product, SA, and Sales; fill the gaps yourself; retire what is stale; keep every asset accurate and current.
+
+ - Use AI as a force multiplier. Generate first drafts, build practice bots and role-play scenarios, personalize learning paths, and automate reinforcement.
+
+ - Own the enablement stack for onboarding: Content management, certification and assessment tooling, and their integration with Salesforce and our call-intelligence platform.
+
+
+OPERATE LIKE AN OWNER
+
+ - Be the connective tissue between Recruiting and People (pre-boarding, day-one experience), Sales and SA leadership (ramp expectations), Product and PMM (what to teach), and RevOps (how we measure).
+
+ - Protect the plan. Run multiple cohorts and workstreams in parallel, resist ad-hoc drift.
+
+
+WHAT SUCCESS LOOKS LIKE IN THE FIRST YEAR
+
+ - Every GTM new hire worldwide goes through one global, role-based onboarding program delivered virtually, with defined 30/60/90 milestones and certifications.
+
+ - Ramp is measured, not estimated: a published baseline exists for each role, and time-to-productivity is trending down against it quarter over quarter.
+
+ - Leadership receives a monthly ramp scorecard that ties onboarding cohorts to pipeline, first deals, and quota attainment, and uses it to make decisions.
+
+ - Hiring managers have a playbook and a cadence, and new-hire and manager satisfaction with onboarding are both measured and improving.
+
+ - Sales and SA leaders describe you as part of their extended leadership team, not a service desk.
+
+
+WHAT YOU BRING
+
+
+REQUIRED
+
+ - 8+ years in GTM enablement, sales onboarding, sales training, or a closely related role at an enterprise software or data infrastructure company, including 3+ years owning a sales or GTM onboarding program end to end.
+
+ - A proven, quantified track record. You can show the before-and-after: the ramp time you reduced, the cohort attainment you lifted, the attrition you lowered, and how you measured it.
+
+ - Exceptional live virtual facilitation. You have led engaging training for distributed cohorts of 5 to 100+, across time zones, and you know how to hold a virtual room, run breakouts, and coach on camera. You are comfortable being the face of the program.
+
+ - Strategic and hands-on in equal measure. You can write the strategy memo, build the curriculum, run the session, pull the Salesforce report, and fix the LMS setting.
+
+ - A self-starter with a bias for building. You create the plan when there is none, ship version one before it is perfect, and improve it from evidence. You do not wait for a ticket.
+
+ - Data-driven and operational. Comfortable defining KPIs, instrumenting programs, pulling your own CRM and call-intelligence data, and debating the numbers with stakeholders.
+
+ - Strong instructional design foundation: adult learning principles, competency-based design, blended and asynchronous modalities, assessment and certification design.
+
+ - Fluency in how B2B software is sold: discovery, qualification (MEDDPICC or similar), demos and POCs, technical and economic buyers.
+
+ - Technical curiosity. You can learn ClickHouse well enough to teach the fundamentals, comfort with SQL and the modern data stack is expected.
+
+ - Leads through influence. You can secure sponsorship from VPs, align cross-functional peers, and hold hiring managers to a standard without a reporting line.
+
+ - Global mindset. Experience onboarding across AMER, EMEA, and APJ, and willingness to flex hours for cohorts and travel ~10–15% for kickoffs and regional field time.
+
+
+NICE TO HAVE
+
+ - Hands-on experience with ClickHouse, analytical databases, or the broader data and AI ecosystem.
+
+ - Experience at a high-growth infrastructure or open-source company during rapid GTM headcount expansion.
+
+ - Experience with Kirkpatrick-style evaluation (levels 1–4) and tying learning data to CRM outcomes.
+
+ - Experience using AI tooling to build practice simulations, personalize paths, or automate content and reinforcement.
+
+ - Experience with manager onboarding, partner onboarding, or sales kickoff programming.
+
+ - Familiarity with Salesforce, Gong (or similar), a modern LMS/LXP, and a content platform such as Highspot.
+
+
+
+
+
+
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

@@ -1,0 +1,91 @@
+As Director of Product Management, you'll define the multi-year strategy for the ClickHouse Cloud platform. You'll lead the product direction for foundational cloud capabilities such as multi-region replication, distributed query execution, fault tolerance, disaster recovery, storage architecture, and release management working closely with Engineering leadership to ensure ClickHouse Cloud continues to scale with the needs of our customers.
+
+
+YOU WILL
+
+ - Define the multi-year product strategy and roadmap for ClickHouse Cloud, covering cloud-native database capabilities including multi-region replication, distributed query execution, fault tolerance, storage tiering, schema evolution, and disaster recovery.
+
+ - Partner closely with Engineering leadership to prioritize investments across the core database engine, storage layer, and query execution framework, ensuring Cloud evolves alongside our open-source platform while meeting enterprise customer needs.
+
+ - Coach and mentor Product Managers across adjacent platform areas, helping drive prioritization, resolve cross-team dependencies, and maintain a cohesive platform strategy.
+
+ - Partner with Design, Engineering, Sales, Marketing, Support, and Customer Success to deliver compelling product launches and customer experiences.
+
+ - Balance long-term platform investments with near-term customer commitments and business priorities.
+
+ - Partner with Engineering leadership to make informed investment and resourcing decisions across the platform roadmap.
+
+ - Serve as a trusted advisor to executives and cross-functional partners, providing clear visibility into product strategy, execution, risks, and trade-offs.
+
+ - Represent ClickHouse with strategic customers, partners, and at industry events, translating customer needs into long-term product direction.
+
+
+YOU BRING
+
+ - 10+ years of Product Management experience, including significant experience defining strategy for cloud infrastructure, enterprise SaaS, developer platforms, or database products.
+
+ - Demonstrated ability to influence product direction across multiple engineering teams and drive large cross-functional initiatives.
+
+ - Strong understanding of distributed systems, cloud-native architectures, and modern data infrastructure.
+
+ - Comfortable working at both strategic and technical levels, partnering closely with senior engineering leaders on architectural decisions.
+
+ - Excellent written and verbal communication skills, with the ability to communicate effectively with engineers, executives, customers, and external audiences.
+
+
+TECHNICAL EXPERIENCE
+
+ - Strong understanding of SQL, query execution, indexing, partitioning, and database performance optimization.
+
+ - Experience working with databases such as ClickHouse, PostgreSQL, MySQL, Snowflake, BigQuery, Redshift, or other distributed or analytical database systems.
+
+ - Familiarity with modern data infrastructure, including data lakes, ETL pipelines, CDC, orchestration platforms, and cloud-native data architectures.
+
+ - Ability to discuss technical concepts such as schema management, query planning, storage engines, replication, consistency models, backup and recovery, and distributed systems design with engineering teams.
+
+ - Experience shipping or contributing to complex infrastructure capabilities such as replication, disaster recovery, storage systems, consistency models, or backup and restore workflows.
+
+
+LEADERSHIP EXPERIENCE
+
+ - Proven ability to influence cross-functional stakeholders without direct authority.
+
+ - Experience representing products with customers, analysts, or at industry conferences.
+
+ - Track record of coaching, mentoring, or guiding Product Managers, either formally or informally.
+
+
+BONUS
+
+ - Experience working on or contributing to open-source projects.
+
+ - Experience in high-growth startup environments.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

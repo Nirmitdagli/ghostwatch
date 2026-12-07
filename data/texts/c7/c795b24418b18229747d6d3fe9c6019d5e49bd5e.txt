@@ -1,0 +1,118 @@
+Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.
+
+
+As a Support Engineer you are at the forefront of helping those developers create. In a given day you’ll help folks with all sorts of things ranging from general Replit usage questions, identifying and debugging issues on the platform and helping to build and maintain the tools we use. We use tools like Zendesk, Linear, Slack, and Replit itself to get the job done. We also value solving the problems we can ourselves. We have a number of tools we build and maintain ourselves.
+
+
+
+You will work on a small, global team of support specialists and engineers united by Replit's mission to make the next billion software creators. Together, you'll ensure developers worldwide have the support they need to bring their ideas to life.
+
+
+
+
+IN THIS ROLE YOU WILL:
+
+ - Work directly with Replit customers via support tickets to solve technical product issues, bugs, and provide technical guidance while meeting daily ticket volume and resolution time targets.
+
+ - Collaborate with the rest of the Support team in telling the story of our users to the rest of Replit.
+
+ - Directly contribute to and maintain the Support team's Knowledge Base.
+
+ - Support customer-facing communications for outages and incidents and swiftly report ongoing bugs for Eng to triage and fix.
+
+
+
+
+REQUIRED SKILLS AND EXPERIENCE:
+
+ - Prior experience in software development or relevant technical support experience
+
+ - Proven ability to work efficiently in fast-paced, high-volume support environments with strict productivity metrics.
+
+ - Strong time management and ticket triage skills with comfort in performance tracking and regular reporting.
+
+ - Excellent communication skills with initiative to ask questions when encountered with the unknown.
+
+ - Experience with support tools and ticketing systems (e.g. Zendesk)
+
+
+
+
+NICE TO HAVE:
+
+ - Has used Replit in the last 3 to 6 months.
+
+ - Experience working with IDEs, terminals, or other common developer tools.
+
+ - Experience with AI tools (Claude, ChatGPT, etc.)
+
+
+
+
+WHAT WE VALUE:
+
+ - Problem-solving mindset: Ability to approach complex operational challenges systematically and devise effective solutions
+
+ - Self-directed and autonomous: Capable of working independently while collaborating effectively with cross-functional teams
+
+ - Strong communication skills: Ability to explain complex technical concepts to both technical and non-technical audiences
+
+ - Continuous learning: Passion for staying current with industry best practices and new technologies
+
+ - Focus on automation: Strong belief in automating repetitive tasks and building self-healing systems
+
+
+
+This is a full-time role that can be held from our Foster City, CA office. The schedule follows a Wednesday through Sunday work week, with an in-office requirement on Wednesdays and Fridays.
+
+
+
+Full-Time Employee Benefits Include:
+
+💰 Competitive Salary & Equity
+
+💹 401(k) Program with a 4% match (US Only)
+
+⚕️ Health, Dental, Vision and Life Insurance
+
+🩼 Short Term and Long Term Disability
+
+🚼 Paid Parental, Medical, Caregiver Leave
+
+🏝 Flexible Time Off (FTO) + Holidays
+
+🚗 Commuter Benefits  (In-Office & US Only)
+
+📱 Monthly Wellness Stipend
+
+🧑‍💻 Autonomous Work Environment
+
+🖥 In Office Set-Up Reimbursement (In-Office Only)
+
+🚀 Quarterly Team Gatherings
+
+☕ In Office Amenities (In-Office Only)
+
+
+
+Want to learn more about what we are up to?
+
+ - Self-driving Company https://replit.com/blog/self-driving-company
+
+ - Replit Agent at Scale https://replit.com/blog/evaluating-and-improving-agent-at-scale
+
+ - AI Adoption https://replit.com/blog/ai-adoption
+
+ - Build Open-Source Apps https://replit.com/build/open-source-app-builder
+   
+    
+
+Interviewing + Culture at Replit
+
+ - Operating Principles https://blog.replit.com/operating-principles
+
+ - Reasons not to work at Replit https://blog.replit.com/reasons-not-to-join-replit
+
+
+
+To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.

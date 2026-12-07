@@ -1,0 +1,52 @@
+About the Team The SysAdmin team owns ClickHouse Cloud's internal operations ecosystem: the web application, backend admin APIs, and CLI tooling used by SRE, Support, Billing, Sales Ops, and Engineering to inspect and operate on customer fleets. Our mission is to make high-stakes operational actions safe, audited, and frictionless.
+
+What You Will Do
+
+ - Architect and scale the internal SysAdmin console, admin APIs, and Go-based CLI plugins used across the company.
+
+ - Enforce safety mechanisms on high-impact actions: fine-grained permissions, staff SSO enforcement, scoped service tokens, guardrails, and immutable audit logging.
+
+ - Build unified integrations across third-party platforms (Salesforce, Pylon, billing platforms, feature flags) to surface holistic customer state in one pane.
+
+ - Partner directly with internal stakeholders (Support, SREs, Sales Ops) to eliminate operational toil and streamline crisis response workflows.
+
+What We Are Looking For
+
+ - Experience: 6+ years in full-stack software engineering, specifically building back-office tooling, admin consoles, or internal developer platforms.
+
+ - Core Stack: Strong TypeScript/Node.js and React for dense, data-heavy UIs. Experience or willingness to write Go for CLI tooling is a major plus.
+
+ - Safety & Auth Infrastructure: Deep understanding of internal authorization, staff access policies, rate-limiting, and audit trail design.
+
+ - Integration Expertise: Comfortable connecting external APIs, managing authentication contracts, handling rate limits, and ensuring data freshness.
+
+Ideal Backgrounds: Internal tools, trust & safety, fintech ops platforms, or developer productivity teams at cloud platforms (e.g., Stripe Ops, Shopify, Atlassian, Datadog, Cloudflare).
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.
