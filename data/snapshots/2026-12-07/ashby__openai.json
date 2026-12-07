@@ -6249,17 +6249,6 @@
  },
  {
   "board": "openai",
-  "id": "31df540f-4062-46e8-918f-b747a90c7052",
-  "location": "San Francisco",
-  "published_at": "2026-10-13T16:57:23.821+00:00",
-  "source": "ashby",
-  "text_sha1": "1562b022c130336587af205919061dab4f4fe352",
-  "title": "Compensation Operations Analyst",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/openai/31df540f-4062-46e8-918f-b747a90c7052"
- },
- {
-  "board": "openai",
   "id": "d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
   "location": "Munich, Germany",
   "published_at": "2026-10-13T17:54:12.732+00:00",
@@ -9417,6 +9406,17 @@
  },
  {
   "board": "openai",
+  "id": "a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+  "location": "US - Remote",
+  "published_at": "2026-12-07T15:03:09.292+00:00",
+  "source": "ashby",
+  "text_sha1": "b059c7b10ef3df399c881603d23e27edfb030976",
+  "title": "Geotechnical Engineer, Data Center Development",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9"
+ },
+ {
+  "board": "openai",
   "id": "87f5a624-fc66-4bc0-91f5-9cc51acc7829",
   "location": "US - Remote",
   "published_at": "2026-12-02T20:12:26.895+00:00",
@@ -9590,6 +9590,17 @@
   "title": "Senior Employee Relations Partner \u2014 APAC",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/openai/6a0143d8-d21c-42c2-b6f2-ae52b5b1fbaa"
+ },
+ {
+  "board": "openai",
+  "id": "13aea5c2-b971-48a7-8e8a-c105afd6c2ef",
+  "location": "US - Remote",
+  "published_at": "2026-12-07T15:02:42.573+00:00",
+  "source": "ashby",
+  "text_sha1": "c130daaeebeb2dec9ccb3a1862348bd4055f9f02",
+  "title": "Controls Engineer, Power Generation & Microgrid",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef"
  },
  {
   "board": "openai",

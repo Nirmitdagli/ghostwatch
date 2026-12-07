@@ -859,6 +859,17 @@
  },
  {
   "board": "ramp",
+  "id": "24e4023e-6923-4ada-8af3-4716d047fc29",
+  "location": "San Francisco, CA",
+  "published_at": "2026-12-07T15:00:11.283+00:00",
+  "source": "ashby",
+  "text_sha1": "253d4b9b36e6a16bfdd8eb6b914f0a1617cb3cc6",
+  "title": "Office Manager, SF",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/ramp/24e4023e-6923-4ada-8af3-4716d047fc29"
+ },
+ {
+  "board": "ramp",
   "id": "b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
   "location": "New York, NY (HQ)",
   "published_at": "2026-07-28T17:56:57.225+00:00",

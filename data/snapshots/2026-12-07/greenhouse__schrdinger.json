@@ -156,12 +156,12 @@
  {
   "board": "schrdinger",
   "id": "7698572003",
-  "location": "Germany; New York; San Diego",
+  "location": "New York; San Diego",
   "published_at": "2026-09-10T17:47:52-04:00",
   "source": "greenhouse",
   "text_sha1": "64c51e161e5b849e5cb4b305e253edd8780dee17",
   "title": "Global Portfolio Leader, Electronics",
-  "updated_at": "2026-12-02T16:11:19-05:00",
+  "updated_at": "2026-12-07T09:48:16-05:00",
   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/7698572003"
  },
  {
@@ -254,17 +254,6 @@
  },
  {
   "board": "schrdinger",
-  "id": "8209723003",
-  "location": "Tokyo",
-  "published_at": "2026-12-02T12:45:38-05:00",
-  "source": "greenhouse",
-  "text_sha1": "1866d57b46540e4b29404b1b70b49d742527c8c7",
-  "title": "Sales Development Representative",
-  "updated_at": "2026-12-02T16:11:19-05:00",
-  "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8209723003"
- },
- {
-  "board": "schrdinger",
   "id": "8215528003",
   "location": "Portland; San Diego",
   "published_at": "2026-11-25T20:38:33-05:00",
@@ -273,6 +262,17 @@
   "title": "Sales Development Representative",
   "updated_at": "2026-12-02T16:11:19-05:00",
   "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8215528003"
+ },
+ {
+  "board": "schrdinger",
+  "id": "8209723003",
+  "location": "Tokyo",
+  "published_at": "2026-12-02T12:45:38-05:00",
+  "source": "greenhouse",
+  "text_sha1": "1866d57b46540e4b29404b1b70b49d742527c8c7",
+  "title": "Sales Development Representative",
+  "updated_at": "2026-12-02T16:11:19-05:00",
+  "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8209723003"
  },
  {
   "board": "schrdinger",

@@ -408,17 +408,6 @@
  },
  {
   "board": "clickhouse",
-  "id": "086c4dd1-217d-48f8-9d62-e57542e16dbe",
-  "location": "EMEA",
-  "published_at": "2026-02-02T18:50:01.486+00:00",
-  "source": "ashby",
-  "text_sha1": "1547aef13ed4b67e252076c8cacaef98afc44b59",
-  "title": "Cloud Database Infrastructure Engineer (EMEA Remote)",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/clickhouse/086c4dd1-217d-48f8-9d62-e57542e16dbe"
- },
- {
-  "board": "clickhouse",
   "id": "b196cca6-6cb3-4019-8d0f-1eaa7850bc07",
   "location": "United States",
   "published_at": "2026-06-01T12:28:19.188+00:00",
@@ -713,28 +702,6 @@
   "title": "Principal Database Performance Engineer - Core Engineering (C++)",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/clickhouse/54bbf446-8b59-419d-b52e-035ed06fa645"
- },
- {
-  "board": "clickhouse",
-  "id": "b6e7fb97-e7e2-4e29-9476-b777d787a94c",
-  "location": "Singapore",
-  "published_at": "2026-07-22T19:17:28.933+00:00",
-  "source": "ashby",
-  "text_sha1": "1547aef13ed4b67e252076c8cacaef98afc44b59",
-  "title": "Senior Cloud Data Infrastructure Engineer (APJ Remote)",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/clickhouse/b6e7fb97-e7e2-4e29-9476-b777d787a94c"
- },
- {
-  "board": "clickhouse",
-  "id": "9e205698-0e50-42e5-8783-a79a7ff7efaa",
-  "location": "United States",
-  "published_at": "2026-07-22T19:18:27.991+00:00",
-  "source": "ashby",
-  "text_sha1": "693c003a13d52038b310c6a9e9d74e1f25bd43e9",
-  "title": "Senior Cloud Data Infrastructure Engineer (US Remote)",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa"
  },
  {
   "board": "clickhouse",
@@ -2176,17 +2143,6 @@
   "title": "Senior GTM Recruiter, APJ",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/clickhouse/6cc6872b-e397-4225-b12b-1d3159f3d91a"
- },
- {
-  "board": "clickhouse",
-  "id": "b8799d90-9d53-40c7-be9b-6fb9cc061be0",
-  "location": "NAMER and LatAm",
-  "published_at": "2026-11-20T20:45:19.647+00:00",
-  "source": "ashby",
-  "text_sha1": "5e3172877eb6f5ebf941368b7a6c45561ae6bb14",
-  "title": "Cloud Data Infrastructure Engineer",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/clickhouse/b8799d90-9d53-40c7-be9b-6fb9cc061be0"
  },
  {
   "board": "clickhouse",
