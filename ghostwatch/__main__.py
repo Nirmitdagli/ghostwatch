@@ -81,7 +81,7 @@ def main(argv=None):
         days = sorted({d for h in hist.values() for d, _ in h})
         os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
         with open(args.out, "w", encoding="utf-8") as f:
-            f.write(site.render_site(_score_all(hist), days[-1], len(days)))
+            f.write(site.render_site(_score_all(hist), days[-1], len(days), store.read_board_names()))
         print("wrote", args.out)
         return 0
 

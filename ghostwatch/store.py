@@ -92,3 +92,16 @@ def read_boards(path="boards.txt"):
                 source, board = line.split()[:2]
                 out.append((source, board))
     return out
+
+
+def read_board_names(path="boards.txt"):
+    """{board_token: display name} from an optional third column onward."""
+    names = {}
+    if not os.path.exists(path):
+        return names
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            parts = line.split("#", 1)[0].split()
+            if len(parts) >= 3:
+                names[parts[1]] = " ".join(parts[2:])
+    return names

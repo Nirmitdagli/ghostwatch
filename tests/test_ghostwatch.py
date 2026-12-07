@@ -252,6 +252,15 @@ class TestSite(unittest.TestCase):
         self.assertIn("Engineering Talent Community", out)
 
 
+class TestSiteHelpers(unittest.TestCase):
+    def test_initials_and_names(self):
+        from ghostwatch import site
+        self.assertEqual(site._initials("Schrödinger"), "S")
+        self.assertEqual(site._initials("Sony Interactive Entertainment"), "SI")
+        self.assertEqual(site._display("liveramp-inc", {}), "Liveramp Inc")
+        self.assertEqual(site._reason_parts("open 517 days (published date) +25"), ("Open 517 days (published date)", "+25"))
+
+
 class TestStore(unittest.TestCase):
     def test_roundtrip(self):
         with tempfile.TemporaryDirectory() as d:

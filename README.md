@@ -1,5 +1,9 @@
 # ghostwatch
 
+**Live report:** https://nirmitdagli.github.io/ghostwatch/ (rebuilt daily)
+
+![ghostwatch report: summary, companies and flagged postings](docs/screenshot.png)
+
 Monitors job-board data quality. Two jobs:
 
 1. **Board monitor.** Daily snapshots of public company job boards (Greenhouse, Ashby, Lever).
@@ -13,7 +17,7 @@ Standard library only (Python 3.9+). No ML model; every flag carries a plain-Eng
 ## Quick start
 
     python -m ghostwatch demo                 # synthetic data, no network
-    python -m unittest discover -s tests      # 36 tests
+    python -m unittest discover -s tests      # 37 tests
     python -m ghostwatch collect              # snapshot every board in boards.txt
     python -m ghostwatch analyze --out REPORT.md
     python -m ghostwatch audit teardown/matches.csv --out teardown/AUDIT.md
