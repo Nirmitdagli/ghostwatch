@@ -29,15 +29,17 @@ Snapshots keep one small record per job per day; each distinct description is st
 
 | Signal | Points |
 |---|---|
-| Open 30 / 60 / 90 / 180+ days (source published date, else first seen) | 5 / 15 / 25 / 35 |
+| Open 60 / 90 / 180 / 365+ days (source published date, else first seen) | 5 / 10 / 15 / 25 |
 | Reposted: job disappears and a new id appears with the same title, a matching location ("Remote - US" = "Remote (United States)") and >=80% shared 3-word runs | 30 once, 50 twice+ |
 | "Updated" date refreshed while the text is identical | 5 once, 15 twice+ |
-| Talent-pool / evergreen wording | 50 |
+| Talent-pool wording that describes the posting itself ("this is a talent pool", "not a specific vacancy", "join our talent community") or in the title | 50 |
 | Same posting copied to 5+ locations | 10 |
 
 Score 50+ = "likely ghost or evergreen", 25-49 = "stale, verify".
-Age alone caps at 35, so an old posting is "verify", never "ghost", without a second signal.
-Explicit talent-pool wording or repeated reposting is enough on its own.
+On live boards a third of postings are 90+ days old, so age is weak evidence: alone it only
+reaches "verify" at a year. Talent-pool self-descriptions or repeated reposting are enough on
+their own. The talent-pool pattern ignores job duties ("source niche talent pools") and marketing
+copy ("evergreen programs"); on 2,420 live postings it matched 2, both real.
 
 ## Match audit checks
 
@@ -57,7 +59,8 @@ Anything else is reported as "not checked" with the reason, never as a problem.
 
 ## Known limits
 
-- Always-hiring roles (a real SRE req open all year) score as evergreen. The demo includes one on purpose.
+- Always-hiring roles open a year+ still get "verify". Multi-location copies alone are no longer flagged
+  (the demo's 6-city posting is a known miss).
 - Age signals need history: a brand-new install only sees "first seen today" until snapshots build up,
   unless the source exposes a published date (Greenhouse `first_published`, Ashby `publishedAt`, Lever `createdAt`).
 - Workday, iCIMS and other ATSs are not parsed yet.

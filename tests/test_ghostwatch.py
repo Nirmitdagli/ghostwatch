@@ -123,7 +123,7 @@ class TestSignals(unittest.TestCase):
         self.globex = self.scored[("greenhouse", "globex")]
 
     def test_age_points(self):
-        self.assertEqual([signals.age_points(d) for d in (10, 30, 60, 90, 180)], [0, 5, 15, 25, 35])
+        self.assertEqual([signals.age_points(d) for d in (10, 60, 90, 180, 365)], [0, 5, 10, 15, 25])
         self.assertLess(signals.age_points(10000), signals.LIKELY_GHOST)  # age alone never says ghost
 
     def test_fresh_job_ok(self):
@@ -144,9 +144,25 @@ class TestSignals(unittest.TestCase):
         self.assertTrue(any("6 locations" in r for r in self.globex["g30"]["reasons"]))
 
     def test_known_false_alarm(self):
-        # always-hiring role open 200 days is still flagged for review (a false alarm at the
-        # 25 threshold) but no longer called a ghost on age alone
-        self.assertEqual(self.acme["a2"]["label"], "stale, verify")
+        # always-hiring role open 200 days: age alone no longer flags it
+        self.assertEqual(self.acme["a2"]["label"], "ok")
+
+    def test_talent_pool_phrases(self):
+        yes = ["This is a talent pool for GTM Sales and Partnerships professionals",
+               "This is a general expression of interest rather than a specific vacancy",
+               "Join our talent community to hear about future opportunities.",
+               "This is an evergreen requisition."]
+        # real false positives seen on live boards with the old pattern
+        no = ["launch and improve evergreen programs safely at scale",
+              "always looking for ways to improve how work gets done",
+              "share strategic recommendations and identify future opportunities",
+              "build a talent network that serves OpenAI beyond any one opening",
+              "Build targeted sourcing strategies for niche talent pools"]
+        for t in yes:
+            self.assertTrue(signals.is_talent_pool("Role", t), t)
+        for t in no:
+            self.assertFalse(signals.is_talent_pool("Recruiter", t), t)
+        self.assertTrue(signals.is_talent_pool("Engineering Talent Community", ""))
 
     def test_overlap(self):
         a, b = signals.shingles("one two three four five"), signals.shingles("one two three four six")
@@ -168,16 +184,16 @@ class TestSignals(unittest.TestCase):
     def test_company_rate(self):
         r = signals.company_rate(self.acme)
         self.assertEqual(r["jobs"], 5)
-        self.assertEqual(r["ghost"], 2)
+        self.assertEqual(r["ghost"], 2)  # talent pool + triple repost
 
 
 class TestEvaluate(unittest.TestCase):
     def test_demo_eval(self):
         scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
         m = evaluate.evaluate(scored, demo.LABELS)
-        self.assertEqual((m["tp"], m["fp"], m["fn"]), (4, 1, 0))
-        self.assertEqual(m["precision"], 0.8)
-        self.assertEqual(m["recall"], 1.0)
+        # g30 (6-city copy, 70 days) is labeled stale but scores 15 after the age recalibration:
+        # a known miss, deliberately not tuned away to flatter the synthetic eval
+        self.assertEqual((m["tp"], m["fp"], m["fn"]), (3, 0, 1))
 
 
 class TestAudit(unittest.TestCase):

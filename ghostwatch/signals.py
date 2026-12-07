@@ -6,10 +6,28 @@ from datetime import date
 LIKELY_GHOST = 50
 STALE = 25
 
+# Talent-pool wording must describe the posting itself. Bare phrases like "evergreen",
+# "talent pool" or "future opportunities" fire on ordinary job text (marketing "evergreen
+# programs", recruiters "sourcing niche talent pools"), so the text pattern only matches
+# self-descriptions. Tuned on 2,420 live postings (2026-12-07): 2 hits, both real.
+_TALENT_TITLE = re.compile(
+    r"talent (?:pool|community|network)|general application|expression of interest|"
+    r"evergreen|future opportunit", re.I)
 _TALENT = re.compile(
-    r"talent (pool|community|network)|future (opportunit|openings)|evergreen|"
-    r"always (accepting|looking)|general application|expression of interest|"
-    r"pipeline for future", re.I)
+    r"\bthis (?:is|role is|posting is|position is) (?:a|an|our) (?:general |evergreen )?"
+    r"(?:talent pool|talent community|pipeline|evergreen|general application|expression of interest)|"
+    r"\bhow (?:the|our) talent (?:pool|community) works|"
+    r"\b(?:join|submit to|apply to|be added to|added to) our talent (?:pool|community|network)|"
+    r"\bgeneral expression of interest|"
+    r"\bnot (?:a|tied to a|for a) (?:specific|current|particular) (?:vacancy|opening|role|position|requisition)|"
+    r"\b(?:no|not any) (?:current|immediate) (?:openings|vacancies)|"
+    r"\b(?:future|upcoming) (?:openings|vacancies|roles|positions) (?:as they|that may|when they)|"
+    r"\bevergreen (?:role|requisition|req|posting|position|opening|job)s?\b|"
+    r"\balways accepting applications\b|\bgeneral application\b", re.I)
+
+
+def is_talent_pool(title, text):
+    return bool(_TALENT_TITLE.search(title or "") or _TALENT.search(text or ""))
 _WORD = re.compile(r"[a-z0-9]+")
 
 
@@ -38,15 +56,15 @@ def _day(s):
 
 
 def age_points(days):
-    """Age alone tops out at 35: plenty of real roles stay open for months, so being old
-    can make a posting 'stale, verify' but never 'likely ghost' without another signal."""
-    if days >= 180:
-        return 35
-    if days >= 90:
+    """On live boards a third of postings are 90+ days old (2,420 postings, 2026-12-07), so age
+    is weak evidence. Alone it reaches 'stale, verify' only at a year; it never says 'ghost'."""
+    if days >= 365:
         return 25
-    if days >= 60:
+    if days >= 180:
         return 15
-    if days >= 30:
+    if days >= 90:
+        return 10
+    if days >= 60:
         return 5
     return 0
 
@@ -140,7 +158,7 @@ def score_board(history, today=None):
             pts += p
             reasons.append("'updated' date refreshed %d time(s) with identical text +%d" % (u, p))
 
-        if _TALENT.search((j.get("title") or "") + " " + (j.get("text") or "")):
+        if is_talent_pool(j.get("title"), j.get("text")):
             pts += TALENT_POINTS
             reasons.append("talent-pool / evergreen wording +%d" % TALENT_POINTS)
 
