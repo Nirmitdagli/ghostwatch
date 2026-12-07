@@ -223,6 +223,21 @@ class TestAudit(unittest.TestCase):
         self.assertIn("A\\|B", weird)
 
 
+class TestExport(unittest.TestCase):
+    def test_export_demo(self):
+        import json
+        from ghostwatch import export
+        scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
+        with tempfile.TemporaryDirectory() as d:
+            export.export(scored, d, demo.TODAY.isoformat(), 3)
+            b = json.load(open(os.path.join(d, "boards.json")))
+            f = json.load(open(os.path.join(d, "flagged.json")))
+        self.assertEqual([r["board"] for r in b["rows"]], ["acme", "globex"])
+        self.assertEqual(f["rows"][0]["verdict"], "likely ghost")
+        self.assertEqual(len({r["id"] for r in f["rows"]}), len(f["rows"]))
+        self.assertEqual(b["meta"][0]["type"], "code")
+
+
 class TestStore(unittest.TestCase):
     def test_roundtrip(self):
         with tempfile.TemporaryDirectory() as d:
