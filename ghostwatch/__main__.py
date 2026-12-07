@@ -38,6 +38,7 @@ def main(argv=None):
     e = sub.add_parser("eval"); e.add_argument("--labels", required=True); e.add_argument("--root", default=store.DEFAULT_DIR)
     u = sub.add_parser("audit"); u.add_argument("csv"); u.add_argument("--out")
     w = sub.add_parser("site"); w.add_argument("--root", default=store.DEFAULT_DIR); w.add_argument("--out", default="site/index.html")
+    r = sub.add_parser("readme"); r.add_argument("--root", default=store.DEFAULT_DIR); r.add_argument("--file", default="README.md")
     x = sub.add_parser("export"); x.add_argument("--root", default=store.DEFAULT_DIR); x.add_argument("--out-dir", default="dashboard")
     args = p.parse_args(argv)
 
@@ -84,6 +85,22 @@ def main(argv=None):
         with open(args.out, "w", encoding="utf-8") as f:
             f.write(site.render_site(_score_all(hist), days[-1], len(days), store.read_board_names()))
         print("wrote", args.out)
+        return 0
+
+    if args.cmd == "readme":
+        from . import readme
+        hist = store.load_history(args.root)
+        if not hist:
+            print("no snapshots under", args.root, file=sys.stderr)
+            return 1
+        days = sorted({d for h in hist.values() for d, _ in h})
+        names = store.read_board_names()
+        with open(args.file, encoding="utf-8") as f:
+            text = f.read()
+        new = readme.update_readme(text, readme.stats_blocks(_score_all(hist, names=names), days[-1], names))
+        with open(args.file, "w", encoding="utf-8") as f:
+            f.write(new)
+        print("updated" if new != text else "unchanged", args.file)
         return 0
 
     if args.cmd == "export":

@@ -384,3 +384,22 @@ class TestStore(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReadmeStatsTest(unittest.TestCase):
+    def test_only_marked_blocks_change(self):
+        from ghostwatch import readme
+        text = "keep\n<!-- stats:tldr -->old<!-- /stats:tldr -->\nkeep too\n<!-- stats:findings -->\nx\n<!-- /stats:findings -->"
+        out = readme.update_readme(text, {"tldr": "new line", "findings": "a\nb"})
+        self.assertIn("<!-- stats:tldr -->new line<!-- /stats:tldr -->", out)
+        self.assertIn("<!-- stats:findings -->\na\nb\n<!-- /stats:findings -->", out)
+        self.assertTrue(out.startswith("keep\n") and "keep too" in out)
+
+    def test_blocks_count_postings(self):
+        from ghostwatch import readme
+        scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
+        b = readme.stats_blocks(scored, demo.TODAY.isoformat(), {})
+        n = sum(len(v) for v in scored.values())
+        self.assertIn("%d open postings" % n, b["tldr"])
+        self.assertIn("| Verdict | Count |", b["findings"])
+

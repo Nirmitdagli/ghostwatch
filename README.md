@@ -1,7 +1,7 @@
 # ghostwatch
 
 **Reads 12 companies' public job boards every day and flags dead postings, with the evidence for each.**
-On the 2026-12-07 scan: 2,413 open postings, 24 open two years or more, Glean's oldest open for 1,704 days.
+<!-- stats:tldr -->On the 2026-12-07 scan: 2,414 open postings, 24 open two years or more, Glean's oldest open for 1,704 days.<!-- /stats:tldr -->
 Built by Nirmit Dagli with an AI coding assistant, and recalibrated each round against live data.
 
 **Live report:** https://nirmitdagli.github.io/ghostwatch/ (rebuilt every morning, so its numbers move day to day)
@@ -31,35 +31,36 @@ It has two jobs:
 
 Standard library only (Python 3.9+). No ML model: the rules are in `ghostwatch/signals.py`.
 
-## What it found (scan of 2026-12-07)
+## What it found (latest scan: <!-- stats:scan -->2026-12-07<!-- /stats:scan -->)
 
-12 companies, 2,413 open postings. Every count here and on the live page is a count of postings: a role
-listed in two cities is two postings.
+<!-- stats:findings -->
+12 companies, 2,414 open postings. Every count here and on the live page is a count of postings: a role listed in two cities is two postings.
 
 | Verdict | Count | What it means |
 |---|---|---|
-| Likely ghost | 2 | OpenAI postings that describe themselves as a talent pool, not a vacancy |
-| Evergreen | 24 | Open two years or more; 9 of them three-plus. Glean has 4 engineering roles all published on 2022-04-08, open 1,704 days, 17x Glean's typical posting |
+| Likely ghost | 2 | Evidence beyond age: talent-pool wording, reposts or quiet edits (OpenAI; 2 of them describe themselves as a talent pool) |
+| Evergreen | 24 | Open 730+ days; 9 of them three years or more. Oldest: Glean, 1,704 days, 17x the company's typical posting (4 roles published the same day, 2022-04-08) |
 | Going stale | 89 | Several times older than both the company's and the team's typical posting |
-| OK | 2,298 | |
+| OK | 2,299 |  |
 
-Pay transparency, for postings in places with a pay-range law (CA, NY, CO, WA, IL and others): most
-companies list a range on every one. ClickHouse lists one on 68%: 6 of its 19 such postings have
-none. Sony's misses are mostly contractor roles.
+Pay transparency, for postings in places with a pay-range law (CA, NY, CO, WA, IL and others): 8 of 12 companies list a range on every one. Lowest: ClickHouse at 68% (6 of 19 such postings without one).
+<!-- /stats:findings -->
 
-This is day one of history. Repost detection needs several days of snapshots, so the numbers above
-are mostly age- and text-based for now. The daily workflow keeps collecting.
+The numbers in this section are rewritten by the daily workflow from the same run as the live page,
+so the two always match. History started on 2026-12-07; repost detection needs several days of
+snapshots, so early numbers are mostly age- and text-based.
 
 ## Quick start
 
     python -m ghostwatch demo                 # synthetic data, no network
-    python -m unittest discover -s tests      # 43 tests
+    python -m unittest discover -s tests      # 45 tests
     python -m ghostwatch collect              # snapshot every board in boards.txt
     python -m ghostwatch analyze --out REPORT.md
     python -m ghostwatch audit teardown/matches.csv --out teardown/AUDIT.md
     python -m ghostwatch eval --labels labels.csv
     python -m ghostwatch export --out-dir dashboard   # boards.json + flagged.json for a dashboard
     python -m ghostwatch site --out site/index.html   # static HTML report
+    python -m ghostwatch readme                       # refresh the numbers in this README
 
 The GitHub Action in `.github/workflows/collect.yml` runs `collect` + `analyze` daily, commits
 the snapshot, and publishes the HTML report to GitHub Pages

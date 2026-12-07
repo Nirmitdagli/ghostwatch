@@ -21,11 +21,12 @@ jobs:
       - run: python -m unittest discover -s tests
       - run: python -m ghostwatch collect
       - run: python -m ghostwatch analyze --out REPORT.md
+      - run: python -m ghostwatch readme
       - name: commit snapshot
         run: |
           git config user.name "ghostwatch-bot"
           git config user.email "ghostwatch-bot@users.noreply.github.com"
-          git add data REPORT.md
+          git add data REPORT.md README.md
           git diff --cached --quiet || git commit -m "snapshot $(date -u +%F)"
           git pull --rebase --quiet
           git push
