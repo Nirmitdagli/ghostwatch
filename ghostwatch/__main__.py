@@ -6,12 +6,13 @@
   python -m ghostwatch eval --labels F           precision/recall vs your labels
   python -m ghostwatch audit MATCHES.csv [--out F]  check matches: closed? date right? apply link legit?
   python -m ghostwatch export [--out-dir D]      boards.json + flagged.json for the dashboard
+  python -m ghostwatch site [--out F]            static HTML report (GitHub Pages)
 """
 import argparse
 import sys
 from datetime import date
 
-from . import audit, demo, evaluate, export, report, signals, sources, store
+from . import audit, demo, evaluate, export, report, signals, site, sources, store
 
 
 def _score_all(hist, today=None):
@@ -35,6 +36,7 @@ def main(argv=None):
     a = sub.add_parser("analyze"); a.add_argument("--root", default=store.DEFAULT_DIR); a.add_argument("--out")
     e = sub.add_parser("eval"); e.add_argument("--labels", required=True); e.add_argument("--root", default=store.DEFAULT_DIR)
     u = sub.add_parser("audit"); u.add_argument("csv"); u.add_argument("--out")
+    w = sub.add_parser("site"); w.add_argument("--root", default=store.DEFAULT_DIR); w.add_argument("--out", default="site/index.html")
     x = sub.add_parser("export"); x.add_argument("--root", default=store.DEFAULT_DIR); x.add_argument("--out-dir", default="dashboard")
     args = p.parse_args(argv)
 
@@ -68,6 +70,19 @@ def main(argv=None):
 
     if args.cmd == "eval":
         print(evaluate.evaluate(_score_all(store.load_history(args.root)), evaluate.read_labels(args.labels)))
+        return 0
+
+    if args.cmd == "site":
+        import os
+        hist = store.load_history(args.root)
+        if not hist:
+            print("no snapshots under", args.root, file=sys.stderr)
+            return 1
+        days = sorted({d for h in hist.values() for d, _ in h})
+        os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
+        with open(args.out, "w", encoding="utf-8") as f:
+            f.write(site.render_site(_score_all(hist), days[-1], len(days)))
+        print("wrote", args.out)
         return 0
 
     if args.cmd == "export":

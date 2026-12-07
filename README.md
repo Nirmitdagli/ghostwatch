@@ -13,15 +13,17 @@ Standard library only (Python 3.9+). No ML model; every flag carries a plain-Eng
 ## Quick start
 
     python -m ghostwatch demo                 # synthetic data, no network
-    python -m unittest discover -s tests      # 35 tests
+    python -m unittest discover -s tests      # 36 tests
     python -m ghostwatch collect              # snapshot every board in boards.txt
     python -m ghostwatch analyze --out REPORT.md
     python -m ghostwatch audit teardown/matches.csv --out teardown/AUDIT.md
     python -m ghostwatch eval --labels labels.csv
     python -m ghostwatch export --out-dir dashboard   # boards.json + flagged.json for a dashboard
+    python -m ghostwatch site --out site/index.html   # static HTML report
 
-The GitHub Action in `.github/workflows/collect.yml` runs `collect` + `analyze` daily and commits
-the snapshot, so the repost and age signals get stronger every day.
+The GitHub Action in `.github/workflows/collect.yml` runs `collect` + `analyze` daily, commits
+the snapshot, and publishes the HTML report to GitHub Pages
+(https://nirmitdagli.github.io/ghostwatch/), so the repost and age signals get stronger every day.
 
 Snapshots keep one small record per job per day; each distinct description is stored once under
 `data/texts/` by content hash, so the daily commit stays small even for large boards.

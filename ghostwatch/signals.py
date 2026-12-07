@@ -160,7 +160,7 @@ def score_board(history, today=None):
 
         if is_talent_pool(j.get("title"), j.get("text")):
             pts += TALENT_POINTS
-            reasons.append("talent-pool / evergreen wording +%d" % TALENT_POINTS)
+            reasons.append("talent-pool posting: says it is not a specific vacancy +%d" % TALENT_POINTS)
 
         n_loc = len(copies[(norm_title(j["title"]), text_hash(j.get("text")))])
         if n_loc >= 5:

@@ -238,6 +238,20 @@ class TestExport(unittest.TestCase):
         self.assertEqual(b["meta"][0]["type"], "code")
 
 
+class TestSite(unittest.TestCase):
+    def test_render_site_escapes(self):
+        from ghostwatch import site
+        h = demo.history()
+        h[("greenhouse", "acme")][-1][1]["a1"]["title"] = "<script>alert(1)</script>"
+        h[("greenhouse", "acme")][-1][1]["a4"]["url"] = "javascript:alert(1)"
+        scored = {k: signals.score_board(v, demo.TODAY.isoformat()) for k, v in h.items()}
+        out = site.render_site(scored, demo.TODAY.isoformat(), 3)
+        self.assertIn("<!DOCTYPE html>", out)
+        self.assertNotIn("<script>alert(1)", out)
+        self.assertNotIn('href="javascript:', out)
+        self.assertIn("Engineering Talent Community", out)
+
+
 class TestStore(unittest.TestCase):
     def test_roundtrip(self):
         with tempfile.TemporaryDirectory() as d:
