@@ -125,10 +125,25 @@ class TestSignals(unittest.TestCase):
     def test_age_component(self):
         A = signals.age_component
         self.assertEqual(A(60, 30), 0)              # under 90 days: nothing
-        self.assertEqual(A(120, 30), 20)            # 4x the company median
+        self.assertEqual(A(120, 30), 21)            # 4x the company median
+        self.assertLess(A(400, 31, team_median=200), A(400, 31))  # a slow team is not punished for being slow
+        self.assertGreater(A(1704, 102), A(741, 102))  # no flat cap: older keeps scoring higher
         self.assertEqual(A(120, 120), 0)            # typical for this company
         self.assertGreater(A(400, 31), A(400, 100))  # same age, more unusual at a fast-hiring company
         self.assertLess(A(10000, 10), signals.LIKELY_GHOST)  # age alone never says ghost
+
+    def test_newer_copy_open(self):
+        def job(jid, pub, loc="Remote"):
+            return {"id": jid, "title": "Software Engineer", "location": loc, "text": "x" + jid, "url": jid,
+                    "published_at": pub}
+        fill = [{"id": "f%d" % i, "title": "Role %d" % i, "location": "Remote", "text": "f%d" % i, "url": str(i),
+                 "published_at": "2026-11-01"} for i in range(5)]
+        jobs = [job("old", "2024-01-01"), job("new", "2026-10-01"), job("elsewhere", "2026-10-01", "Tokyo")] + fill
+        sc = signals.score_board([("2026-12-07", {j["id"]: j for j in jobs})])
+        twin = [c for c in sc["old"]["components"] if c["key"] == "twin"]
+        self.assertEqual(len(twin), 1)
+        self.assertIn("same place", twin[0]["detail"])
+        self.assertNotIn("twin", [c["key"] for c in sc["new"]["components"]])
 
     def test_age_detail_is_company_relative(self):
         c = [c for c in self.acme["a2"]["components"] if c["key"] == "age"][0]
@@ -243,8 +258,8 @@ class TestEvaluate(unittest.TestCase):
         scored = {k: signals.score_board(h, demo.TODAY.isoformat()) for k, h in demo.history().items()}
         m = evaluate.evaluate(scored, demo.LABELS)
         # Known misses, deliberately not tuned away to flatter the synthetic eval:
-        # g30 (6-city copy, 70 days) and a5 (95 days, 2 fake refreshes, scores 27 < STALE 30)
-        self.assertEqual((m["tp"], m["fp"], m["fn"]), (2, 0, 2))
+        # g30 (6-city copy, 70 days) is the known miss: copies alone (10) stay under STALE 30
+        self.assertEqual((m["tp"], m["fp"], m["fn"]), (3, 0, 1))
 
 
 class TestAudit(unittest.TestCase):

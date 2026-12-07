@@ -25,8 +25,11 @@ SIGNALS = [  # key, label, colour var, points text, explanation
     ("bumped", "Bumped", "--s-bumped", "+15",
      "Edited this week although open 120+ days, on a board that only edits a few postings a week."),
     ("refreshed", "Fake freshness", "--s-refreshed", "+5 / +15", "The 'updated' date moved while the text stayed identical."),
-    ("age", "Old for the company", "--s-age", "up to +45",
-     "10·log2(days ÷ company median) + 10·log2(days ÷ 180). Capped so age alone is never a ghost."),
+    ("age", "Old for the company", "--s-age", "0 to 49",
+     "10·log2(days ÷ median) + 10·log2(days ÷ 180), where median is the company's or its team's, whichever is "
+     "higher, bent onto a smooth curve that never reaches 50. Age alone is never a ghost."),
+    ("twin", "Newer copy open", "--s-twin", "+10",
+     "The company opened the same role in the same place 90+ days later and left this one up."),
     ("copies", "Copied everywhere", "--s-copies", "+10", "The same posting is listed in five or more locations."),
 ]
 SIGNAL_VAR = {k: v for k, _, v, _, _ in SIGNALS}
@@ -43,7 +46,7 @@ _CSS = """
 :root {
   --bg:#0c0f14; --bg2:#11161d; --panel:#151b23; --panel2:#1b222c; --line:#232c38; --fg:#e8edf3; --muted:#8a96a6;
   --dim:#5d6878; --accent:#6ef2c4; --accent-ink:#06261b; --ghost:#ff6b6b; --ever:#c49bff; --stale:#ffc65c; --okc:#6ef2c4;
-  --s-talent:#ff6b6b; --s-repost:#ff7ab6; --s-bumped:#ffb057; --s-refreshed:#ffd866; --s-age:#8f9bff; --s-copies:#5fd0ff;
+  --s-talent:#ff6b6b; --s-repost:#ff7ab6; --s-bumped:#ffb057; --s-refreshed:#ffd866; --s-age:#8f9bff; --s-copies:#5fd0ff; --s-twin:#b6f36e;
   --mono: ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
   --sans: Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --r:14px;
@@ -51,7 +54,7 @@ _CSS = """
 @media (prefers-color-scheme: light) {
   :root { --bg:#f5f7fa; --bg2:#eef1f5; --panel:#ffffff; --panel2:#f3f5f8; --line:#e1e6ec; --fg:#121821; --muted:#5a6676;
           --dim:#8794a5; --accent:#0d9f74; --accent-ink:#ffffff; --ghost:#d93f3f; --ever:#8a4fe0; --stale:#b97a00; --okc:#0d9f74;
-          --s-talent:#e04848; --s-repost:#d6478f; --s-bumped:#e08516; --s-refreshed:#c9a100; --s-age:#5563e0; --s-copies:#1b95c9; }
+          --s-talent:#e04848; --s-repost:#d6478f; --s-bumped:#e08516; --s-refreshed:#c9a100; --s-age:#5563e0; --s-copies:#1b95c9; --s-twin:#5e9e12; }
 }
 * { box-sizing:border-box; }
 [hidden] { display:none !important; }
@@ -498,7 +501,7 @@ _PAGE = """<!DOCTYPE html>
       <div><span class="eyebrow">Scanned</span><b>{{JOBS}}</b><span class="sub">open postings, {{NB}} boards</span></div>
       <div class="g"><span class="eyebrow">Likely ghost</span><b>{{GHOST}}</b><span class="sub">score {{LG}}+</span></div>
       <div class="e"><span class="eyebrow">Evergreen</span><b>{{EVER}}</b><span class="sub">open {{EVERY}}+ years</span></div>
-      <div class="s"><span class="eyebrow">Going stale</span><b>{{STALE}}</b><span class="sub">score {{ST}}+, old for the company</span></div>
+      <div class="s"><span class="eyebrow">Going stale</span><b>{{STALE}}</b><span class="sub">score {{ST}}+, old for company and team</span></div>
       <div class="a"><span class="eyebrow">Pay listed</span><b>{{PAYPCT}}</b><span class="sub">where the law requires it</span></div>
     </div>
   </section>
@@ -537,7 +540,7 @@ _PAGE = """<!DOCTYPE html>
 
   <section id="method">
     <div class="sh"><div><div class="eyebrow">Method</div><h2>How a posting is scored</h2></div>
-      <p>Points add up. <b>Likely ghost</b>: {{LG}}+ points, which takes evidence beyond age. <b>Evergreen</b>: open {{EVERY}}+ years, a pipeline posting that never closes. <b>Going stale</b>: {{ST}}+ points, mostly from being old for that company. No ML model: the rules are in the code and every flag lists its evidence.</p></div>
+      <p>Points add up. <b>Likely ghost</b>: {{LG}}+ points, which takes evidence beyond age. <b>Evergreen</b>: open {{EVERY}}+ years, a pipeline posting that never closes. <b>Going stale</b>: {{ST}}+ points, mostly from being several times older than that company's and team's typical posting. No ML model: the rules are in the code and every flag lists its evidence.</p></div>
     <div class="how">{{HOW}}</div>
     <p class="note">Limits: thresholds are judgment calls, not yet validated against hand labels. Repost detection needs several days of snapshots. Some roles are genuinely always open. Pay-law locations are matched by place name. Data comes from each company's public Greenhouse or Ashby board.</p>
   </section>

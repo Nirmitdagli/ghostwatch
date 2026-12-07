@@ -17,7 +17,7 @@ Standard library only (Python 3.9+). No ML model; every flag carries a plain-Eng
 ## Quick start
 
     python -m ghostwatch demo                 # synthetic data, no network
-    python -m unittest discover -s tests      # 42 tests
+    python -m unittest discover -s tests      # 43 tests
     python -m ghostwatch collect              # snapshot every board in boards.txt
     python -m ghostwatch analyze --out REPORT.md
     python -m ghostwatch audit teardown/matches.csv --out teardown/AUDIT.md
@@ -36,17 +36,24 @@ Snapshots keep one small record per job per day; each distinct description is st
 
 | Signal | Points |
 |---|---|
-| Open 60 / 90 / 180 / 365+ days (source published date, else first seen) | 5 / 10 / 15 / 25 |
-| Reposted: job disappears and a new id appears with the same title, a matching location ("Remote - US" = "Remote (United States)") and >=80% shared 3-word runs | 30 once, 50 twice+ |
+| Old for the company: `10·log2(days ÷ median) + 10·log2(days ÷ 180)`, where median is the company's or the team's (5+ postings), whichever is higher, bent onto a smooth curve `49·(1 − e^(−raw/35))`. Dates are the board's own published date | 0 to 49, never 50 |
+| Newer copy open: the same title in the same place was opened 90+ days later and this one was left up | 10 |
+| Bumped: edited this week although open 120+ days, on a board that edits under half its postings a week | 15 |
+| Reposted: job disappears and a new id appears with the same title, a matching location and >=80% shared 3-word runs | 30 once, 50 twice+ |
 | "Updated" date refreshed while the text is identical | 5 once, 15 twice+ |
-| Talent-pool wording that describes the posting itself ("this is a talent pool", "not a specific vacancy", "join our talent community") or in the title | 50 |
+| Talent-pool wording that describes the posting itself ("this is a talent pool", "not a specific vacancy") | 50 |
 | Same posting copied to 5+ locations | 10 |
 
-Score 50+ = "likely ghost or evergreen", 25-49 = "stale, verify".
-On live boards a third of postings are 90+ days old, so age is weak evidence: alone it only
-reaches "verify" at a year. Talent-pool self-descriptions or repeated reposting are enough on
-their own. The talent-pool pattern ignores job duties ("source niche talent pools") and marketing
-copy ("evergreen programs"); on 2,420 live postings it matched 2, both real.
+Verdicts, in this order:
+
+- **Likely ghost**: 50+ points. Age alone tops out at 49, so this always needs evidence beyond age.
+- **Evergreen**: open two years or more, a pipeline posting that never closes.
+- **Going stale**: 30+ points, which takes several times the company's *and* the team's typical age.
+- **OK**: everything else.
+
+Age has no flat cap: 741 days and 1,704 days score differently. Measuring against the team as
+well as the company means a slow-hiring team (research, leadership) isn't flagged for being slow.
+On the 2026-12-07 scan of 2,415 postings that cut "going stale" from 190 to 89.
 
 ## Match audit checks
 
@@ -66,8 +73,7 @@ Anything else is reported as "not checked" with the reason, never as a problem.
 
 ## Known limits
 
-- Always-hiring roles open a year+ still get "verify". Multi-location copies alone are no longer flagged
-  (the demo's 6-city posting is a known miss).
+- Multi-location copies alone are not flagged (the demo's 6-city posting is a known miss).
 - Age signals need history: a brand-new install only sees "first seen today" until snapshots build up,
   unless the source exposes a published date (Greenhouse `first_published`, Ashby `publishedAt`, Lever `createdAt`).
 - Workday, iCIMS and other ATSs are not parsed yet.

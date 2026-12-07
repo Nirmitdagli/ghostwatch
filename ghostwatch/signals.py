@@ -110,7 +110,10 @@ _PAY_LAW = re.compile(
     r"redmond|illinois|chicago|maryland|baltimore|massachusetts|boston|cambridge, ma|hawaii|honolulu|"
     r"minnesota|minneapolis|vermont|new jersey|jersey city)\b|,\s*(ca|ny|co|wa|il|md|ma|hi|mn|vt|nj|dc)\b", re.I)
 
-AGE_CAP = 45         # age alone never reaches LIKELY_GHOST
+AGE_CAP = 49         # asymptote of the age curve: age alone never reaches LIKELY_GHOST
+AGE_SOFTNESS = 35    # how fast the curve bends toward AGE_CAP
+TWIN_POINTS = 10     # a newer copy of the same role, same place, is open alongside this one
+TWIN_GAP_DAYS = 90
 EVERGREEN_DAYS = 730  # open two years or more: a pipeline posting that never closes, whatever the score
 
 VERDICTS = ("likely ghost", "evergreen", "stale, verify", "ok")
@@ -147,19 +150,20 @@ def _pctile(sorted_vals, v):
     return bisect.bisect_left(sorted_vals, v) / len(sorted_vals) if sorted_vals else 0.0
 
 
-def age_component(days, company_median):
-    """Points for being old *for this company* plus being old in absolute terms.
+def age_component(days, company_median, team_median=None):
+    """Points for being old *for this company and team* plus being old in absolute terms.
 
-    relative: 10 * log2(days / company median), up to 30 (8x the median)
-    absolute: 10 * log2(days / 180), up to 25 (about 6 years)
-    Only from 90 days; capped at AGE_CAP so age alone is never 'likely ghost'."""
+    raw = 10*log2(days / baseline) + 10*log2(days / 180), where baseline is the company's median age or
+    its team's (5+ postings), whichever is higher: a slow-hiring team is not punished for being slow.
+    The raw value is bent onto a smooth curve, AGE_CAP * (1 - e^(-raw/AGE_SOFTNESS)), so ages never pile
+    up on one capped number (741 and 1,704 days score differently) and age alone stays under LIKELY_GHOST.
+    Nothing below 90 days."""
     import math
     if days < 90:
         return 0
-    m = max(company_median, 14)
-    rel = max(0, min(30, round(10 * math.log2(days / m))))
-    ab = max(0, min(25, round(10 * math.log2(days / 180)))) if days > 180 else 0
-    return min(AGE_CAP, rel + ab)
+    base = max(company_median, team_median or 0, 14)
+    raw = max(0.0, 10 * math.log2(days / base)) + (10 * math.log2(days / 180) if days > 180 else 0.0)
+    return int(round(AGE_CAP * (1 - math.exp(-raw / AGE_SOFTNESS))))
 
 
 def score_board(history, today=None, company=None):
@@ -205,6 +209,12 @@ def score_board(history, today=None, company=None):
     sorted_ages = sorted(ages.values())
     median = sorted_ages[len(sorted_ages) // 2] if sorted_ages else 0
 
+    team_ages, by_title = {}, {}
+    for jid, j in current.items():
+        team_ages.setdefault(j.get("department") or "", []).append(ages[jid])
+        by_title.setdefault(norm_title(j["title"]), []).append(jid)
+    team_median = {t: sorted(a)[len(a) // 2] for t, a in team_ages.items() if t and len(a) >= 5}
+
     # does this board touch 'updated_at' selectively (meaningful) or in bulk (noise)?
     with_upd = [j for j in current.values() if j.get("updated_at")]
     recent = [j for j in with_upd if 0 <= (today - _day(j["updated_at"])).days <= 7]
@@ -218,13 +228,25 @@ def score_board(history, today=None, company=None):
         src = "published" if j.get("published_at") else "first seen"
         pct = _pctile(sorted_ages, days)
         ratio = days / max(median, 1)
-        p = age_component(days, median)
+        team = j.get("department") or ""
+        tm = team_median.get(team)
+        p = age_component(days, median, tm)
         if p:
             rank = ("the oldest of its %d postings" % len(sorted_ages) if days >= sorted_ages[-1]
                     else "older than %d%% of its postings" % min(99, int(100 * pct)))
+            team_note = ("; its %s team's median is %d days" % (team, tm)) if tm else ""
             comps.append({"key": "age", "label": "Old for %s" % company, "points": p,
-                          "detail": "open %d days (%s), %.1fx %s's median of %d days; %s"
-                                    % (days, src, ratio, company, median, rank)})
+                          "detail": "open %d days (%s), %.1fx %s's median of %d days%s; %s"
+                                    % (days, src, ratio, company, median, team_note, rank)})
+
+        newer = [o for o in by_title[norm_title(j["title"])] if o != jid
+                 and ages[o] <= days - TWIN_GAP_DAYS
+                 and same_location(current[o].get("location"), j.get("location"))]
+        if newer and p:
+            gap = days - max(ages[o] for o in newer)
+            comps.append({"key": "twin", "label": "Newer copy open", "points": TWIN_POINTS,
+                          "detail": "%s opened the same role in the same place %d days later and kept this one up"
+                                    % (company, gap)})
 
         if selective and j.get("updated_at") and days >= BUMP_MIN_DAYS and \
                 0 <= (today - _day(j["updated_at"])).days <= 7:
