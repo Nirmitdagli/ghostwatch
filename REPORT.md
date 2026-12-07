@@ -4,600 +4,337 @@
 
 | Board | Jobs | Likely ghost | Evergreen | Stale |
 |---|---|---|---|---|
-| clickhouse (ashby) | 212 | 0 (0.0%) | 0 (0.0%) | 19 (9.0%) |
-| cohere (ashby) | 112 | 0 (0.0%) | 2 (1.8%) | 11 (9.8%) |
+| clickhouse (ashby) | 212 | 0 (0.0%) | 0 (0.0%) | 6 (2.8%) |
+| cohere (ashby) | 112 | 0 (0.0%) | 2 (1.8%) | 6 (5.4%) |
 | liveramp-inc (ashby) | 45 | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
-| openai (ashby) | 884 | 2 (0.2%) | 9 (1.0%) | 65 (7.4%) |
-| ramp (ashby) | 185 | 0 (0.0%) | 0 (0.0%) | 13 (7.0%) |
-| replit (ashby) | 36 | 0 (0.0%) | 0 (0.0%) | 6 (16.7%) |
-| gleanwork (greenhouse) | 116 | 0 (0.0%) | 8 (6.9%) | 16 (13.8%) |
-| mercury (greenhouse) | 67 | 0 (0.0%) | 0 (0.0%) | 4 (6.0%) |
-| mongodb (greenhouse) | 428 | 0 (0.0%) | 1 (0.2%) | 39 (9.1%) |
+| openai (ashby) | 884 | 2 (0.2%) | 9 (1.0%) | 30 (3.4%) |
+| ramp (ashby) | 185 | 0 (0.0%) | 0 (0.0%) | 7 (3.8%) |
+| replit (ashby) | 36 | 0 (0.0%) | 0 (0.0%) | 1 (2.8%) |
+| gleanwork (greenhouse) | 116 | 0 (0.0%) | 8 (6.9%) | 4 (3.4%) |
+| mercury (greenhouse) | 67 | 0 (0.0%) | 0 (0.0%) | 2 (3.0%) |
+| mongodb (greenhouse) | 428 | 0 (0.0%) | 1 (0.2%) | 20 (4.7%) |
 | schrdinger (greenhouse) | 39 | 0 (0.0%) | 1 (2.6%) | 2 (5.1%) |
-| sonyinteractiveentertainmentglobal (greenhouse) | 203 | 0 (0.0%) | 0 (0.0%) | 5 (2.5%) |
-| togetherai (greenhouse) | 86 | 2 (2.3%) | 3 (3.5%) | 10 (11.6%) |
+| sonyinteractiveentertainmentglobal (greenhouse) | 203 | 0 (0.0%) | 0 (0.0%) | 1 (0.5%) |
+| togetherai (greenhouse) | 86 | 0 (0.0%) | 3 (3.5%) | 10 (11.6%) |
 
 ## Flagged postings (score >= 30)
 
-- **57** [likely ghost] Senior Developer Productivity Engineer, San Francisco (togetherai)
-    - open 530 days (published), 6.0x Together AI's median of 88 days; older than 89% of its postings +42
-    - edited in the last 7 days despite being open 530 days (Together AI touched only 15% of its postings this week) +15
-    - https://job-boards.greenhouse.io/togetherai/jobs/4774159007
-- **51** [likely ghost] Senior IT Support Engineer, San Francisco, CA (togetherai)
-    - open 446 days (published), 5.1x Together AI's median of 88 days; older than 84% of its postings +36
-    - edited in the last 7 days despite being open 446 days (Together AI touched only 15% of its postings this week) +15
-    - https://job-boards.greenhouse.io/togetherai/jobs/4906792007
 - **50** [likely ghost] Sales and Partnerships, London, UK (openai)
     - the posting says it is a talent pool, not a specific vacancy +50
     - https://jobs.ashbyhq.com/openai/45a0886d-a60d-4d5a-9afa-785a75042044
 - **50** [likely ghost] Technical Success - EMEA, London, UK (openai)
     - the posting says it is a talent pool, not a specific vacancy +50
     - https://jobs.ashbyhq.com/openai/b3c1b5a9-a8fe-49df-849b-d4a06a47562c
-- **45** [stale, verify] Full Stack Software Engineer - Billing Team, Europe or US (clickhouse)
-    - open 517 days (published), 9.4x ClickHouse's median of 55 days; the oldest of its 212 postings +45
-    - https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592
-- **45** [evergreen] Member of Technical Staff, Modeling, London (cohere)
-    - open 766 days (published), 14.2x Cohere's median of 54 days; the oldest of its 112 postings +45
-    - https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128
-- **45** [evergreen] Member of Technical Staff, Multimodal AI, San Francisco (cohere)
-    - open 734 days (published), 13.6x Cohere's median of 54 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2
-- **45** [stale, verify] Member of Technical Staff, Training Performance Engineer, London (cohere)
-    - open 655 days (published), 12.1x Cohere's median of 54 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6
-- **45** [stale, verify] Member of Technical Staff, Training Infra Engineer, Paris (cohere)
-    - open 655 days (published), 12.1x Cohere's median of 54 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/cohere/a13207e7-dc82-473f-8ca4-e832452fe8c3
-- **45** [stale, verify] Member of Technical Staff, Post-Training, London (cohere)
-    - open 542 days (published), 10.0x Cohere's median of 54 days; older than 95% of its postings +45
-    - https://jobs.ashbyhq.com/cohere/554a9380-ab50-4338-88a9-c6b8ab19d92e
-- **45** [stale, verify] Member of Technical Staff, Pre-Training Data, Toronto (cohere)
-    - open 530 days (published), 9.8x Cohere's median of 54 days; older than 94% of its postings +45
-    - https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265
-- **45** [stale, verify] Research Engineer, San Francisco (openai)
-    - open 611 days (published), 9.9x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b
-- **45** [evergreen] Researcher, Safety Training, San Francisco (openai)
-    - open 1292 days (published), 20.8x OpenAI's median of 62 days; the oldest of its 884 postings +45
-    - https://jobs.ashbyhq.com/openai/2560ed50-5535-42b8-b069-9ebc28ce7493
-- **45** [evergreen] Software Engineer, Data Infrastructure, San Francisco (openai)
-    - open 893 days (published), 14.4x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156
-- **45** [stale, verify] Software Engineer, Developer Productivity, San Francisco (openai)
-    - open 620 days (published), 10.0x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349
-- **45** [evergreen] Data Engineer, San Francisco (openai)
-    - open 1168 days (published), 18.8x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/fc5bbc77-a30c-4e7a-9acc-8a2e748545b4
-- **45** [stale, verify] Research Scientist, San Francisco (openai)
-    - open 611 days (published), 9.9x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10
-- **45** [evergreen] Software Engineer, Collective Communication, San Francisco (openai)
-    - open 961 days (published), 15.5x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/340c0c22-8d8f-4232-b17e-f642b64c25c3
-- **45** [evergreen] Security Engineer, Application Security, San Francisco (openai)
-    - open 796 days (published), 12.8x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/0322d6d8-6588-4209-a304-83e768063a25
-- **45** [evergreen] Software Engineer, Integrity Foundations, San Francisco (openai)
-    - open 909 days (published), 14.7x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/991948b7-0305-4125-bb9a-625f5bc24189
-- **45** [evergreen] Software Engineer, Youth Well-Being, San Francisco (openai)
-    - open 745 days (published), 12.0x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f
-- **45** [stale, verify] Software Engineer, Fleet Infrastructure, San Francisco (openai)
-    - open 662 days (published), 10.7x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/a58add97-1968-4d5c-b504-ab62bea12df3
-- **45** [stale, verify] Software Engineer, Full Stack (People Innovation Labs), US - Remote (openai)
-    - open 503 days (published), 8.1x OpenAI's median of 62 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e
-- **45** [stale, verify] Software Engineer, Research Sandboxing, San Francisco (openai)
-    - open 556 days (published), 9.0x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a
-- **45** [stale, verify] Researcher, Training, San Francisco (openai)
-    - open 572 days (published), 9.2x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/97d3670c-e75a-4bb2-a235-171765f5f10e
-- **45** [evergreen] Researcher, Alignment, San Francisco (openai)
-    - open 832 days (published), 13.4x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/941bad28-7abe-43c7-b20a-2bc7e5b3c6e8
-- **45** [evergreen] Software Engineer, Frontier Systems - Power Management, San Francisco (openai)
-    - open 767 days (published), 12.4x OpenAI's median of 62 days; older than 99% of its postings +45
-    - https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea
-- **45** [stale, verify] Senior Support Engineer - Dublin, Dublin, Ireland (openai)
-    - open 684 days (published), 11.0x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/988016e1-de50-42be-925a-438b97291c5d
-- **45** [stale, verify] Software Engineer, Compute - Storage, San Francisco (openai)
-    - open 727 days (published), 11.7x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/7649205e-20dc-4bb4-9358-69474a851132
-- **45** [stale, verify] Researcher, Safety Oversight, San Francisco (openai)
-    - open 678 days (published), 10.9x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/9b11373c-1643-4ea6-bbcd-033d5b8a0d3e
-- **45** [stale, verify] Full Stack Engineer, Fleet Scheduling, San Francisco (openai)
-    - open 669 days (published), 10.8x OpenAI's median of 62 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/openai/9d11e1d8-af1d-413b-873f-d8fac2bdee99
-- **45** [stale, verify] Software Engineer, Habitat (Online Data), Seattle (openai)
-    - open 602 days (published), 9.7x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/460b4295-3803-4dda-983d-3b0fea0b0fc4
-- **45** [stale, verify] Research Scientist / Research Engineer - Foundations, Search, San Francisco (openai)
-    - open 539 days (published), 8.7x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/020b2aae-8be0-408c-ab49-20eefa8541af
-- **45** [stale, verify] Research Engineer/Research Scientist, RL/Reasoning, San Francisco (openai)
-    - open 572 days (published), 9.2x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/7e198d81-34e0-48b6-b64e-a501a75f9d53
-- **45** [stale, verify] Security Engineer, Agent Security, San Francisco (openai)
-    - open 510 days (published), 8.2x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/e9bea775-7eb6-438a-ab96-27d5f941e69d
-- **45** [stale, verify] Software Engineer, Database Systems, San Francisco (openai)
-    - open 496 days (published), 8.0x OpenAI's median of 62 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/openai/2b5e8e15-7952-4170-a927-2ad68e318ed6
-- **45** [stale, verify] Software Engineer, Core Services, San Francisco (openai)
-    - open 507 days (published), 8.2x OpenAI's median of 62 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/openai/21bfde35-ffec-42d2-a2c6-8a03dad789d5
-- **45** [stale, verify] Software Engineer, Caching Infrastructure, San Francisco (openai)
-    - open 507 days (published), 8.2x OpenAI's median of 62 days; older than 96% of its postings +45
-    - https://jobs.ashbyhq.com/openai/a20b7fc6-6f01-4618-ba35-37b40083f93e
-- **45** [stale, verify] Technical Program Manager, Applied Infrastructure, San Francisco (openai)
-    - open 584 days (published), 9.4x OpenAI's median of 62 days; older than 97% of its postings +45
-    - https://jobs.ashbyhq.com/openai/0a7f5df1-f5aa-4df6-98a8-5afbc660782b
-- **45** [stale, verify] Software Engineer, Android, New York, NY (HQ) (ramp)
-    - open 494 days (published), 10.1x Ramp's median of 49 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040
-- **45** [stale, verify] Software Engineer, iOS, New York, NY (HQ) (ramp)
-    - open 494 days (published), 10.1x Ramp's median of 49 days; older than 98% of its postings +45
-    - https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f
-- **45** [stale, verify] Customer Activation Manager | Enterprise, New York, NY (HQ) (ramp)
-    - open 620 days (published), 12.7x Ramp's median of 49 days; the oldest of its 185 postings +45
-    - https://jobs.ashbyhq.com/ramp/09a9381c-677b-40a5-9ff1-027bd4302c13
-- **45** [stale, verify] Head of Product Design , Mountain View, CA (gleanwork)
-    - open 642 days (published), 6.3x Glean's median of 102 days; older than 89% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4506459005
-- **45** [evergreen] Machine Learning Engineer, Search Quality, Mountain View, CA; San Francisco, CA (gleanwork)
-    - open 1704 days (published), 16.7x Glean's median of 102 days; the oldest of its 116 postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4006735005
-- **45** [stale, verify] Product Manager, AI, San Francisco Bay Area (gleanwork)
-    - open 670 days (published), 6.6x Glean's median of 102 days; older than 91% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4525519005
-- **45** [stale, verify] Product Operations, Mountain View, CA; San Francisco, CA (gleanwork)
-    - open 661 days (published), 6.5x Glean's median of 102 days; older than 90% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4530062005
-- **45** [evergreen] Quality Assurance Engineer, Bangalore, India (gleanwork)
-    - open 1692 days (published), 16.6x Glean's median of 102 days; older than 95% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4012824005
-- **45** [evergreen] Software Engineer, AI/ML Infrastructure, Mountain View, CA (gleanwork)
-    - open 741 days (published), 7.3x Glean's median of 102 days; older than 93% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4501783005
-- **45** [evergreen] Software Engineer, Backend, Bangalore, India (gleanwork)
-    - open 1704 days (published), 16.7x Glean's median of 102 days; the oldest of its 116 postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4006731005
-- **45** [evergreen] Software Engineer, Frontend, Mountain View, CA (gleanwork)
-    - open 1704 days (published), 16.7x Glean's median of 102 days; the oldest of its 116 postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4006733005
-- **45** [evergreen] Software Engineer, Fullstack, Mountain View, CA (gleanwork)
-    - open 1704 days (published), 16.7x Glean's median of 102 days; the oldest of its 116 postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4006734005
-- **45** [evergreen] Software Engineer, Machine Learning, Bangalore, India (gleanwork)
-    - open 1622 days (published), 15.9x Glean's median of 102 days; older than 94% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4012745005
-- **45** [evergreen] Software Engineer, Product Backend, Mountain View, CA (gleanwork)
-    - open 916 days (published), 9.0x Glean's median of 102 days; older than 93% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4428090005
-- **45** [stale, verify] Solutions Architect , Remote - US (gleanwork)
-    - open 725 days (published), 7.1x Glean's median of 102 days; older than 92% of its postings +45
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4508312005
-- **45** [stale, verify] Account Executive - Mid Market (UKI), Cork, Ireland; Dublin, Ireland (mongodb)
-    - open 593 days (published), 11.2x MongoDB's median of 53 days; older than 98% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6826191
-- **45** [stale, verify] Enterprise Account Executive	, Los Angeles (mongodb)
-    - open 647 days (published), 12.2x MongoDB's median of 53 days; older than 98% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6587328
-- **45** [evergreen] Enterprise Account Executive, Acquisition, Mexico City (mongodb)
-    - open 1062 days (published), 20.0x MongoDB's median of 53 days; the oldest of its 428 postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=5607962
-- **45** [stale, verify] Enterprise Account Executive, Federal, Tysons (mongodb)
-    - open 522 days (published), 9.8x MongoDB's median of 53 days; older than 96% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=7028355
-- **45** [stale, verify] Enterprise Account Executive, Growth, Beijing; Shanghai; Shenzhen (mongodb)
-    - open 623 days (published), 11.8x MongoDB's median of 53 days; older than 98% of its postings +45
+- **48** [stale, verify] Enterprise Account Executive, Growth, Beijing; Shanghai; Shenzhen (mongodb)
+    - open 623 days (published), 11.8x MongoDB's median of 53 days; older than 98% of its postings +38
+    - MongoDB opened the same role in the same place 619 days later and kept this one up +10
     - https://www.mongodb.com/careers/job/?gh_jid=6740470
-- **45** [stale, verify] Enterprise Account Executive, Growth (Digital Native), Tel Aviv (mongodb)
-    - open 658 days (published), 12.4x MongoDB's median of 53 days; older than 98% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6640101
-- **45** [stale, verify] Enterprise Account Executive, Public Sector, Brazil (mongodb)
-    - open 690 days (published), 13.0x MongoDB's median of 53 days; older than 99% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6530934
-- **45** [stale, verify] Enterprise Account Manager - OEM, Beijing; Shanghai; Shenzhen (mongodb)
-    - open 592 days (published), 11.2x MongoDB's median of 53 days; older than 97% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6829771
-- **45** [stale, verify] Senior / Enterprise Account Executive, Acquisition, Sydney (mongodb)
-    - open 672 days (published), 12.7x MongoDB's median of 53 days; older than 99% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6586315
-- **45** [stale, verify] Senior Enterprise Account Executive, Growth, Stockholm (mongodb)
-    - open 677 days (published), 12.8x MongoDB's median of 53 days; older than 99% of its postings +45
-    - https://www.mongodb.com/careers/job/?gh_jid=6582052
-- **45** [stale, verify] Applications Scientist, Materials Science, Japan , Tokyo (schrdinger)
-    - open 530 days (published), 8.0x Schrödinger's median of 66 days; older than 94% of its postings +45
-    - https://job-boards.greenhouse.io/schrdinger/jobs/6619838003
-- **45** [evergreen] Materials Science Account Manager, Munich; Mannheim (schrdinger)
-    - open 1384 days (published), 21.0x Schrödinger's median of 66 days; the oldest of its 39 postings +45
-    - https://job-boards.greenhouse.io/schrdinger/jobs/5523003003
-- **45** [stale, verify] Lead Lighting Artist, Finland, Helsinki (sonyinteractiveentertainmentglobal)
-    - open 586 days (published), 11.3x Sony Interactive Entertainment's median of 52 days; the oldest of its 203 postings +45
-    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5528946004
-- **45** [stale, verify] Infrastructure Security Lead, San Francisco (togetherai)
-    - open 664 days (published), 7.5x Together AI's median of 88 days; older than 93% of its postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4649446007
-- **45** [evergreen] Machine Learning Engineer - Inference, San Francisco  (togetherai)
-    - open 914 days (published), 10.4x Together AI's median of 88 days; older than 97% of its postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4385540007
-- **45** [evergreen] Recruiting Coordinator, San Francisco (togetherai)
-    - open 773 days (published), 8.8x Together AI's median of 88 days; older than 96% of its postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4550767007
-- **45** [stale, verify] Solutions Architect, West, San Francisco (togetherai)
-    - open 684 days (published), 7.8x Together AI's median of 88 days; older than 95% of its postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4627491007
-- **45** [stale, verify] Strategic Account Executive, San Francisco, New York City (togetherai)
-    - open 683 days (published), 7.8x Together AI's median of 88 days; older than 94% of its postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4543435007
-- **45** [evergreen] Systems Research Engineer, GPU Programming, San Francisco (togetherai)
-    - open 1056 days (published), 12.0x Together AI's median of 88 days; the oldest of its 86 postings +45
-    - https://job-boards.greenhouse.io/togetherai/jobs/4188119007
-- **44** [stale, verify] Member of Technical Staff, Integration/RL Team (Research Engineer), Paris (cohere)
-    - open 475 days (published), 8.8x Cohere's median of 54 days; older than 93% of its postings +44
-    - https://jobs.ashbyhq.com/cohere/e9ef9420-88e5-403b-82e8-1c36fa010d4d
-- **44** [stale, verify] Software Engineer, Cloud Infrastructure, San Francisco (openai)
-    - open 490 days (published), 7.9x OpenAI's median of 62 days; older than 96% of its postings +44
-    - https://jobs.ashbyhq.com/openai/12342ebb-dcd4-45e2-b875-fc5447fdb7d8
-- **44** [stale, verify] Research Engineer, Codex, San Francisco (openai)
-    - open 489 days (published), 7.9x OpenAI's median of 62 days; older than 96% of its postings +44
-    - https://jobs.ashbyhq.com/openai/793964ae-d40b-45e3-9798-84f4b6da48c5
-- **44** [stale, verify] Associate Recruiter, Gurugram (mongodb)
-    - open 459 days (published), 8.7x MongoDB's median of 53 days; older than 96% of its postings +44
-    - https://www.mongodb.com/careers/job/?gh_jid=7217699
-- **44** [stale, verify] Senior Solutions Architect, Beijing (mongodb)
-    - open 480 days (published), 9.1x MongoDB's median of 53 days; older than 96% of its postings +44
+- **45** [stale, verify] Senior Solutions Architect, Beijing (mongodb)
+    - open 480 days (published), 9.1x MongoDB's median of 53 days; its Solutions Architecture, APAC team's median is 62 days; older than 96% of its postings +35
+    - MongoDB opened the same role in the same place 462 days later and kept this one up +10
     - https://www.mongodb.com/careers/job/?gh_jid=7157100
-- **44** [stale, verify] AI Infrastructure Systems Engineer, Amsterdam  (togetherai)
-    - open 588 days (published), 6.7x Together AI's median of 88 days; older than 91% of its postings +44
-    - https://job-boards.greenhouse.io/togetherai/jobs/4555544007
-- **43** [stale, verify] Member of Technical Staff, Agent Code, London (cohere)
-    - open 447 days (published), 8.3x Cohere's median of 54 days; older than 92% of its postings +43
+- **45** [stale, verify] Senior Developer Productivity Engineer, San Francisco (togetherai)
+    - open 530 days (published), 6.0x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 89% of its postings +30
+    - edited in the last 7 days despite being open 530 days (Together AI touched only 15% of its postings this week) +15
+    - https://job-boards.greenhouse.io/togetherai/jobs/4774159007
+- **43** [evergreen] Quality Assurance Engineer, Bangalore, India (gleanwork)
+    - open 1692 days (published), 16.6x Glean's median of 102 days; older than 95% of its postings +43
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4012824005
+- **43** [evergreen] Materials Science Account Manager, Munich; Mannheim (schrdinger)
+    - open 1384 days (published), 21.0x Schrödinger's median of 66 days; the oldest of its 39 postings +43
+    - https://job-boards.greenhouse.io/schrdinger/jobs/5523003003
+- **42** [evergreen] Enterprise Account Executive, Acquisition, Mexico City (mongodb)
+    - open 1062 days (published), 20.0x MongoDB's median of 53 days; the oldest of its 428 postings +42
+    - https://www.mongodb.com/careers/job/?gh_jid=5607962
+- **42** [stale, verify] Senior IT Support Engineer, San Francisco, CA (togetherai)
+    - open 446 days (published), 5.1x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 84% of its postings +27
+    - edited in the last 7 days despite being open 446 days (Together AI touched only 15% of its postings this week) +15
+    - https://job-boards.greenhouse.io/togetherai/jobs/4906792007
+- **41** [evergreen] Researcher, Safety Training, San Francisco (openai)
+    - open 1292 days (published), 20.8x OpenAI's median of 62 days; its Research / Safety Systems team's median is 98 days; the oldest of its 884 postings +41
+    - https://jobs.ashbyhq.com/openai/2560ed50-5535-42b8-b069-9ebc28ce7493
+- **41** [evergreen] Data Engineer, San Francisco (openai)
+    - open 1168 days (published), 18.8x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 99% of its postings +41
+    - https://jobs.ashbyhq.com/openai/fc5bbc77-a30c-4e7a-9acc-8a2e748545b4
+- **41** [evergreen] Software Engineer, Collective Communication, San Francisco (openai)
+    - open 961 days (published), 15.5x OpenAI's median of 62 days; older than 99% of its postings +41
+    - https://jobs.ashbyhq.com/openai/340c0c22-8d8f-4232-b17e-f642b64c25c3
+- **41** [evergreen] Machine Learning Engineer, Search Quality, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 1704 days (published), 16.7x Glean's median of 102 days; its Engineering team's median is 202 days; the oldest of its 116 postings +41
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006735005
+- **41** [evergreen] Software Engineer, Backend, Bangalore, India (gleanwork)
+    - open 1704 days (published), 16.7x Glean's median of 102 days; its Engineering team's median is 202 days; the oldest of its 116 postings +41
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006731005
+- **41** [evergreen] Software Engineer, Frontend, Mountain View, CA (gleanwork)
+    - open 1704 days (published), 16.7x Glean's median of 102 days; its Engineering team's median is 202 days; the oldest of its 116 postings +41
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006733005
+- **41** [evergreen] Software Engineer, Fullstack, Mountain View, CA (gleanwork)
+    - open 1704 days (published), 16.7x Glean's median of 102 days; its Engineering team's median is 202 days; the oldest of its 116 postings +41
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4006734005
+- **41** [evergreen] Software Engineer, Machine Learning, Bangalore, India (gleanwork)
+    - open 1622 days (published), 15.9x Glean's median of 102 days; its Engineering team's median is 202 days; older than 94% of its postings +41
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4012745005
+- **40** [evergreen] Member of Technical Staff, Modeling, London (cohere)
+    - open 766 days (published), 14.2x Cohere's median of 54 days; the oldest of its 112 postings +40
+    - https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128
+- **40** [evergreen] Member of Technical Staff, Multimodal AI, San Francisco (cohere)
+    - open 734 days (published), 13.6x Cohere's median of 54 days; older than 98% of its postings +40
+    - https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2
+- **40** [evergreen] Software Engineer, Integrity Foundations, San Francisco (openai)
+    - open 909 days (published), 14.7x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 99% of its postings +40
+    - https://jobs.ashbyhq.com/openai/991948b7-0305-4125-bb9a-625f5bc24189
+- **40** [evergreen] Researcher, Alignment, San Francisco (openai)
+    - open 832 days (published), 13.4x OpenAI's median of 62 days; older than 99% of its postings +40
+    - https://jobs.ashbyhq.com/openai/941bad28-7abe-43c7-b20a-2bc7e5b3c6e8
+- **39** [stale, verify] Member of Technical Staff, Training Performance Engineer, London (cohere)
+    - open 655 days (published), 12.1x Cohere's median of 54 days; older than 96% of its postings +39
+    - https://jobs.ashbyhq.com/cohere/d42f5fd4-1ffc-45b9-957c-f09862db6af6
+- **39** [evergreen] Software Engineer, Data Infrastructure, San Francisco (openai)
+    - open 893 days (published), 14.4x OpenAI's median of 62 days; its Scaling / Scaling team's median is 102 days; older than 99% of its postings +39
+    - https://jobs.ashbyhq.com/openai/f763c6b3-5167-4a67-b691-4c3fa2c44156
+- **39** [evergreen] Software Engineer, Frontier Systems - Power Management, San Francisco (openai)
+    - open 767 days (published), 12.4x OpenAI's median of 62 days; older than 99% of its postings +39
+    - https://jobs.ashbyhq.com/openai/633d5574-92e4-4327-9783-7ea831223dea
+- **39** [stale, verify] Enterprise Account Executive, Public Sector, Brazil (mongodb)
+    - open 690 days (published), 13.0x MongoDB's median of 53 days; older than 99% of its postings +39
+    - https://www.mongodb.com/careers/job/?gh_jid=6530934
+- **39** [evergreen] Systems Research Engineer, GPU Programming, San Francisco (togetherai)
+    - open 1056 days (published), 12.0x Together AI's median of 88 days; its Research team's median is 130 days; the oldest of its 86 postings +39
+    - https://job-boards.greenhouse.io/togetherai/jobs/4188119007
+- **38** [evergreen] Software Engineer, Youth Well-Being, San Francisco (openai)
+    - open 745 days (published), 12.0x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 98% of its postings +38
+    - https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f
+- **38** [stale, verify] Enterprise Account Manager - OEM, Beijing; Shanghai; Shenzhen (mongodb)
+    - open 592 days (published), 11.2x MongoDB's median of 53 days; older than 97% of its postings +38
+    - https://www.mongodb.com/careers/job/?gh_jid=6829771
+- **38** [stale, verify] Senior / Enterprise Account Executive, Acquisition, Sydney (mongodb)
+    - open 672 days (published), 12.7x MongoDB's median of 53 days; its Sales APAC (ANZ) team's median is 68 days; older than 99% of its postings +38
+    - https://www.mongodb.com/careers/job/?gh_jid=6586315
+- **38** [stale, verify] Lead Lighting Artist, Finland, Helsinki (sonyinteractiveentertainmentglobal)
+    - open 586 days (published), 11.3x Sony Interactive Entertainment's median of 52 days; the oldest of its 203 postings +38
+    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5528946004
+- **38** [evergreen] Machine Learning Engineer - Inference, San Francisco  (togetherai)
+    - open 914 days (published), 10.4x Together AI's median of 88 days; its Research team's median is 130 days; older than 97% of its postings +38
+    - https://job-boards.greenhouse.io/togetherai/jobs/4385540007
+- **38** [evergreen] Recruiting Coordinator, San Francisco (togetherai)
+    - open 773 days (published), 8.8x Together AI's median of 88 days; its People team's median is 52 days; older than 96% of its postings +38
+    - https://job-boards.greenhouse.io/togetherai/jobs/4550767007
+- **37** [stale, verify] Member of Technical Staff, Pre-Training Data, Toronto (cohere)
+    - open 530 days (published), 9.8x Cohere's median of 54 days; older than 94% of its postings +37
+    - https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265
+- **37** [stale, verify] Research Engineer, San Francisco (openai)
+    - open 611 days (published), 9.9x OpenAI's median of 62 days; older than 97% of its postings +37
+    - https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b
+- **37** [stale, verify] Research Scientist, San Francisco (openai)
+    - open 611 days (published), 9.9x OpenAI's median of 62 days; older than 97% of its postings +37
+    - https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10
+- **37** [evergreen] Security Engineer, Application Security, San Francisco (openai)
+    - open 796 days (published), 12.8x OpenAI's median of 62 days; its Security / Security team's median is 115 days; older than 99% of its postings +37
+    - https://jobs.ashbyhq.com/openai/0322d6d8-6588-4209-a304-83e768063a25
+- **37** [stale, verify] Researcher, Training, San Francisco (openai)
+    - open 572 days (published), 9.2x OpenAI's median of 62 days; older than 97% of its postings +37
+    - https://jobs.ashbyhq.com/openai/97d3670c-e75a-4bb2-a235-171765f5f10e
+- **37** [stale, verify] Software Engineer, Compute - Storage, San Francisco (openai)
+    - open 727 days (published), 11.7x OpenAI's median of 62 days; its Scaling / Compute team's median is 89 days; older than 98% of its postings +37
+    - https://jobs.ashbyhq.com/openai/7649205e-20dc-4bb4-9358-69474a851132
+- **37** [stale, verify] Research Engineer/Research Scientist, RL/Reasoning, San Francisco (openai)
+    - open 572 days (published), 9.2x OpenAI's median of 62 days; older than 97% of its postings +37
+    - https://jobs.ashbyhq.com/openai/7e198d81-34e0-48b6-b64e-a501a75f9d53
+- **37** [stale, verify] Software Engineer, Android, New York, NY (HQ) (ramp)
+    - open 494 days (published), 10.1x Ramp's median of 49 days; older than 98% of its postings +37
+    - https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040
+- **37** [stale, verify] Software Engineer, iOS, New York, NY (HQ) (ramp)
+    - open 494 days (published), 10.1x Ramp's median of 49 days; older than 98% of its postings +37
+    - https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f
+- **37** [stale, verify] Solutions Architect , Remote - US (gleanwork)
+    - open 725 days (published), 7.1x Glean's median of 102 days; older than 92% of its postings +37
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4508312005
+- **37** [stale, verify] Enterprise Account Executive, Federal, Tysons (mongodb)
+    - open 522 days (published), 9.8x MongoDB's median of 53 days; older than 96% of its postings +37
+    - https://www.mongodb.com/careers/job/?gh_jid=7028355
+- **37** [stale, verify] Senior Product Manager, Dublin; Ireland (mongodb)
+    - open 318 days (published), 6.0x MongoDB's median of 53 days; its Core Product Management team's median is 80 days; older than 92% of its postings +27
+    - MongoDB opened the same role in the same place 285 days later and kept this one up +10
+    - https://www.mongodb.com/careers/job/?gh_jid=7113803
+- **37** [stale, verify] Solutions Architect, West, San Francisco (togetherai)
+    - open 684 days (published), 7.8x Together AI's median of 88 days; its Customer Success team's median is 25 days; older than 95% of its postings +37
+    - https://job-boards.greenhouse.io/togetherai/jobs/4627491007
+- **37** [stale, verify] Strategic Account Executive, San Francisco, New York City (togetherai)
+    - open 683 days (published), 7.8x Together AI's median of 88 days; older than 94% of its postings +37
+    - https://job-boards.greenhouse.io/togetherai/jobs/4543435007
+- **36** [stale, verify] Full Stack Software Engineer - Billing Team, Europe or US (clickhouse)
+    - open 517 days (published), 9.4x ClickHouse's median of 55 days; its Engineering / Control Plane Engineering team's median is 41 days; the oldest of its 212 postings +36
+    - https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592
+- **36** [stale, verify] Senior Support Engineer - Dublin, Dublin, Ireland (openai)
+    - open 684 days (published), 11.0x OpenAI's median of 62 days; its User Operations / Support Delivery team's median is 98 days; older than 98% of its postings +36
+    - https://jobs.ashbyhq.com/openai/988016e1-de50-42be-925a-438b97291c5d
+- **36** [stale, verify] Researcher, Safety Oversight, San Francisco (openai)
+    - open 678 days (published), 10.9x OpenAI's median of 62 days; its Research / Safety Systems team's median is 98 days; older than 98% of its postings +36
+    - https://jobs.ashbyhq.com/openai/9b11373c-1643-4ea6-bbcd-033d5b8a0d3e
+- **36** [stale, verify] Software Engineer, Habitat (Online Data), Seattle (openai)
+    - open 602 days (published), 9.7x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 97% of its postings +36
+    - https://jobs.ashbyhq.com/openai/460b4295-3803-4dda-983d-3b0fea0b0fc4
+- **36** [evergreen] Software Engineer, Product Backend, Mountain View, CA (gleanwork)
+    - open 916 days (published), 9.0x Glean's median of 102 days; its Engineering team's median is 202 days; older than 93% of its postings +36
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4428090005
+- **36** [stale, verify] Applications Scientist, Materials Science, Japan , Tokyo (schrdinger)
+    - open 530 days (published), 8.0x Schrödinger's median of 66 days; older than 94% of its postings +36
+    - https://job-boards.greenhouse.io/schrdinger/jobs/6619838003
+- **35** [stale, verify] Member of Technical Staff, Agent Code, London (cohere)
+    - open 447 days (published), 8.3x Cohere's median of 54 days; older than 92% of its postings +35
     - https://jobs.ashbyhq.com/cohere/70a8dc77-ac84-4790-aff6-13b4dcd4554a
-- **43** [stale, verify] Applied AI Architect, San Francisco (openai)
-    - open 476 days (published), 7.7x OpenAI's median of 62 days; older than 96% of its postings +43
+- **35** [stale, verify] Software Engineer, Full Stack (People Innovation Labs), US - Remote (openai)
+    - open 503 days (published), 8.1x OpenAI's median of 62 days; older than 96% of its postings +35
+    - https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e
+- **35** [stale, verify] Software Engineer, Research Sandboxing, San Francisco (openai)
+    - open 556 days (published), 9.0x OpenAI's median of 62 days; its Scaling / Compute team's median is 89 days; older than 97% of its postings +35
+    - https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a
+- **35** [stale, verify] Applied AI Architect, San Francisco (openai)
+    - open 476 days (published), 7.7x OpenAI's median of 62 days; its Go To Market / Technical Success team's median is 45 days; older than 96% of its postings +35
     - https://jobs.ashbyhq.com/openai/98a36c10-3497-4955-9cc0-a6f211e4dc1b
-- **43** [stale, verify] Forward Deployed Software Engineer, Gov, Washington, DC (openai)
-    - open 460 days (published), 7.4x OpenAI's median of 62 days; older than 96% of its postings +43
-    - https://jobs.ashbyhq.com/openai/db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f
-- **43** [stale, verify] Software Engineer, Growth Platform, New York, NY (HQ) (ramp)
-    - open 434 days (published), 8.9x Ramp's median of 49 days; older than 97% of its postings +43
+- **35** [stale, verify] Research Engineer, Codex, San Francisco (openai)
+    - open 489 days (published), 7.9x OpenAI's median of 62 days; its Research / Post-training team's median is 15 days; older than 96% of its postings +35
+    - https://jobs.ashbyhq.com/openai/793964ae-d40b-45e3-9798-84f4b6da48c5
+- **35** [stale, verify] Technical Program Manager, Applied Infrastructure, San Francisco (openai)
+    - open 584 days (published), 9.4x OpenAI's median of 62 days; its Technical Program Management / Technical Program Management team's median is 96 days; older than 97% of its postings +35
+    - https://jobs.ashbyhq.com/openai/0a7f5df1-f5aa-4df6-98a8-5afbc660782b
+- **35** [stale, verify] Software Engineer, Growth Platform, New York, NY (HQ) (ramp)
+    - open 434 days (published), 8.9x Ramp's median of 49 days; older than 97% of its postings +35
     - https://jobs.ashbyhq.com/ramp/f5b60cf1-c0ec-42c1-89db-ece853e998ab
-- **43** [stale, verify] Enterprise Account Executive, Paris (mongodb)
-    - open 445 days (published), 8.4x MongoDB's median of 53 days; older than 95% of its postings +43
-    - https://www.mongodb.com/careers/job/?gh_jid=7256839
-- **43** [stale, verify] Senior Software Engineer - AI Compute, Together Cloud, San Francisco (togetherai)
-    - open 553 days (published), 6.3x Together AI's median of 88 days; older than 90% of its postings +43
-    - https://job-boards.greenhouse.io/togetherai/jobs/4749787007
-- **42** [stale, verify] QA Engineer - Core Database (remote), EMEA (clickhouse)
-    - open 427 days (published), 7.8x ClickHouse's median of 55 days; older than 96% of its postings +42
-    - https://jobs.ashbyhq.com/clickhouse/cbbb4347-341f-4100-8241-2d317ae7effe
-- **42** [stale, verify] Account Executive | Commercial, New York, NY (HQ) (ramp)
-    - open 424 days (published), 8.7x Ramp's median of 49 days; older than 97% of its postings +42
-    - https://jobs.ashbyhq.com/ramp/8c004352-f162-4d89-858f-75a649e77ec4
-- **42** [stale, verify] Product Management Lead, Mountain View, CA (gleanwork)
-    - open 586 days (published), 5.7x Glean's median of 102 days; older than 88% of its postings +42
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4559476005
-- **42** [stale, verify] Account Executive, Growth, Zurich (mongodb)
-    - open 426 days (published), 8.0x MongoDB's median of 53 days; older than 95% of its postings +42
-    - https://www.mongodb.com/careers/job/?gh_jid=7217822
-- **42** [stale, verify] Enterprise Business Development Representative, Boston (mongodb)
-    - open 411 days (published), 7.8x MongoDB's median of 53 days; older than 94% of its postings +42
-    - https://www.mongodb.com/careers/job/?gh_jid=7310552
-- **42** [stale, verify] Enterprise Sales Development Representative, Austin (mongodb)
-    - open 412 days (published), 7.8x MongoDB's median of 53 days; older than 95% of its postings +42
-    - https://www.mongodb.com/careers/job/?gh_jid=7311204
-- **41** [stale, verify] Principal Product Manager - ClickHouse Cloud, United States (clickhouse)
-    - open 403 days (published), 7.3x ClickHouse's median of 55 days; older than 95% of its postings +41
-    - https://jobs.ashbyhq.com/clickhouse/0b37e462-04ce-43c9-b5e1-1f65e279fc05
-- **41** [stale, verify] Senior Research Scientist, Model Evaluation, Toronto (cohere)
-    - open 411 days (published), 7.6x Cohere's median of 54 days; older than 91% of its postings +41
-    - https://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415
-- **41** [stale, verify] Forward Deployed Engineer - Tokyo, Tokyo, Japan (openai)
-    - open 447 days (published), 7.2x OpenAI's median of 62 days; older than 96% of its postings +41
-    - https://jobs.ashbyhq.com/openai/51b17595-3a70-43be-a333-3a3952303284
-- **41** [stale, verify] Software Engineer, Research Developer Productivity, San Francisco (openai)
-    - open 441 days (published), 7.1x OpenAI's median of 62 days; older than 95% of its postings +41
-    - https://jobs.ashbyhq.com/openai/e6d5ca02-f30b-4ac5-a69d-c947efb430f9
-- **41** [stale, verify] Datacenter Networking Technician, AI Compute Deployment - Stargate, San Francisco (openai)
-    - open 440 days (published), 7.1x OpenAI's median of 62 days; older than 95% of its postings +41
-    - https://jobs.ashbyhq.com/openai/3ca637f8-c0d6-4253-8568-1f31b02adf76
-- **41** [stale, verify] Senior Solutions Architect (Pre-Sales), San Francisco (mongodb)
-    - open 402 days (published), 7.6x MongoDB's median of 53 days; older than 94% of its postings +41
-    - https://www.mongodb.com/careers/job/?gh_jid=7368165
-- **40** [stale, verify] Member of Technical Staff - Sovereign AI, Canada (cohere)
-    - open 390 days (published), 7.2x Cohere's median of 54 days; older than 90% of its postings +40
-    - https://jobs.ashbyhq.com/cohere/b9306620-a110-46b5-b4c4-7363e1d03a8d
-- **40** [stale, verify] Member of Technical Staff, Model Efficiency, New York (cohere)
-    - open 395 days (published), 7.3x Cohere's median of 54 days; older than 91% of its postings +40
-    - https://jobs.ashbyhq.com/cohere/2a989030-6d14-4924-88c1-d878911e26fa
-- **40** [stale, verify] Security Engineer, Infrastructure Security, US - Remote (openai)
-    - open 427 days (published), 6.9x OpenAI's median of 62 days; older than 95% of its postings +40
-    - https://jobs.ashbyhq.com/openai/f51f750f-a737-4441-8f96-30133a2a8049
-- **40** [stale, verify] Software Engineer, Infrastructure Security, US - Remote (openai)
-    - open 427 days (published), 6.9x OpenAI's median of 62 days; older than 95% of its postings +40
-    - https://jobs.ashbyhq.com/openai/98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2
-- **40** [stale, verify] Protection Scientist Engineer, Integrity  , London, UK (openai)
-    - open 425 days (published), 6.9x OpenAI's median of 62 days; older than 95% of its postings +40
-    - https://jobs.ashbyhq.com/openai/3fefc615-6950-4a29-9214-eefdc4e659e3
-- **40** [stale, verify] Product Manager, Agent Security & Governance, Mountain View, CA (gleanwork)
-    - open 531 days (published), 5.2x Glean's median of 102 days; older than 87% of its postings +40
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4579657005
-- **40** [stale, verify] Enterprise Business Development Representative , Mexico City (mongodb)
-    - open 398 days (published), 7.5x MongoDB's median of 53 days; older than 94% of its postings +40
-    - https://www.mongodb.com/careers/job/?gh_jid=7318049
-- **40** [stale, verify] Platform Engineer, Model Shaping, San Francisco  (togetherai)
-    - open 509 days (published), 5.8x Together AI's median of 88 days; older than 88% of its postings +40
-    - https://job-boards.greenhouse.io/togetherai/jobs/4790243007
-- **39** [stale, verify] Senior Infrastructure Engineer - Postgres, United States (clickhouse)
-    - open 382 days (published), 6.9x ClickHouse's median of 55 days; older than 95% of its postings +39
-    - https://jobs.ashbyhq.com/clickhouse/cad55156-d34b-4071-9c0f-c730a1d09d55
-- **39** [stale, verify] Software Engineer, Resilience Engineering, San Francisco (openai)
-    - open 416 days (published), 6.7x OpenAI's median of 62 days; older than 94% of its postings +39
-    - https://jobs.ashbyhq.com/openai/1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7
-- **39** [stale, verify] Backend Software Engineer, Gov, Washington, DC (openai)
-    - open 416 days (published), 6.7x OpenAI's median of 62 days; older than 94% of its postings +39
-    - https://jobs.ashbyhq.com/openai/a90cdb7c-1c33-4fca-9a96-26c236006f14
-- **39** [stale, verify] Software Engineer - Privacy & Compliance, San Francisco (openai)
-    - open 416 days (published), 6.7x OpenAI's median of 62 days; older than 94% of its postings +39
-    - https://jobs.ashbyhq.com/openai/23b158fe-709e-4bf5-856c-d10953d32f60
-- **39** [stale, verify] Training Performance Engineer, San Francisco (openai)
-    - open 417 days (published), 6.7x OpenAI's median of 62 days; older than 95% of its postings +39
-    - https://jobs.ashbyhq.com/openai/6eb386ac-9056-4795-aa79-a27e105faf5c
-- **39** [stale, verify] Connectivity Software Engineer, Consumer Devices, San Francisco (openai)
-    - open 417 days (published), 6.7x OpenAI's median of 62 days; older than 95% of its postings +39
-    - https://jobs.ashbyhq.com/openai/9b2c68f2-5ce8-44f9-a30c-d8016ac66d86
-- **39** [stale, verify] Account Manager | Commercial, New York, NY (HQ) (ramp)
-    - open 362 days (published), 7.4x Ramp's median of 49 days; older than 96% of its postings +39
-    - https://jobs.ashbyhq.com/ramp/b9568fb8-a47e-4738-87fb-a6d88c3a505f
-- **39** [stale, verify] Forward Deployed Product Manager, Remote - US (gleanwork)
-    - open 320 days (published), 3.1x Glean's median of 102 days; older than 77% of its postings +24
-    - edited in the last 7 days despite being open 320 days (Glean touched only 10% of its postings this week) +15
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4651950005
-- **39** [stale, verify] Senior Pre-Sales Solutions Architect, Boston (mongodb)
-    - open 382 days (published), 7.2x MongoDB's median of 53 days; older than 93% of its postings +39
-    - https://www.mongodb.com/careers/job/?gh_jid=7409331
-- **39** [stale, verify] Senior Software Engineer, Forward Deployed AI Engineer, Cork, Ireland; Dublin, Ireland (mongodb)
-    - open 382 days (published), 7.2x MongoDB's median of 53 days; older than 93% of its postings +39
-    - https://www.mongodb.com/careers/job/?gh_jid=7392902
-- **39** [stale, verify] Principal Scientist I / II, Medicinal Chemistry, New York; San Diego (schrdinger)
-    - open 423 days (published), 6.4x Schrödinger's median of 66 days; older than 92% of its postings +39
-    - https://job-boards.greenhouse.io/schrdinger/jobs/7482226003
-- **38** [stale, verify] Full-Stack Software Engineer, Intelligence & Investigations, San Francisco (openai)
-    - open 390 days (published), 6.3x OpenAI's median of 62 days; older than 94% of its postings +38
-    - https://jobs.ashbyhq.com/openai/52c72cb9-7c44-4cba-b440-e05262a38491
-- **38** [stale, verify] Staff Software Engineer, Replit Cloud, Foster City, CA (replit)
-    - open 314 days (published), 9.0x Replit's median of 35 days; the oldest of its 36 postings +38
-    - https://jobs.ashbyhq.com/replit/f98605a1-36d2-4b2f-b9be-f66064a02645
-- **38** [stale, verify] Senior Software Engineer, Replit Cloud, Foster City, CA (replit)
-    - open 313 days (published), 8.9x Replit's median of 35 days; older than 94% of its postings +38
-    - https://jobs.ashbyhq.com/replit/7fa1826e-d7fd-4837-8485-97de895ba7fc
-- **38** [stale, verify] Software Engineer, Enterprise Platform, Foster City, CA (replit)
-    - open 306 days (published), 8.7x Replit's median of 35 days; older than 91% of its postings +38
-    - https://jobs.ashbyhq.com/replit/7b4bc2fe-5860-4f56-8746-aabb852cf0e1
-- **38** [stale, verify] Forward Deployed Product Manager, Healthcare, Remote - US (gleanwork)
-    - open 301 days (published), 3.0x Glean's median of 102 days; older than 75% of its postings +23
-    - edited in the last 7 days despite being open 301 days (Glean touched only 10% of its postings this week) +15
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4659407005
-- **38** [stale, verify] Commercial Growth Account Executive, Boston (mongodb)
-    - open 368 days (published), 6.9x MongoDB's median of 53 days; older than 93% of its postings +38
-    - https://www.mongodb.com/careers/job/?gh_jid=7172630
-- **38** [stale, verify] Senior Backend Engineer, Inference Platform, San Francisco (togetherai)
-    - open 472 days (published), 5.4x Together AI's median of 88 days; older than 87% of its postings +38
-    - https://job-boards.greenhouse.io/togetherai/jobs/4835763007
-- **38** [stale, verify] Technical Support Engineer (GPU Cluster), India , Pune or Bangalore, India (togetherai)
-    - open 466 days (published), 5.3x Together AI's median of 88 days; older than 86% of its postings +38
-    - https://job-boards.greenhouse.io/togetherai/jobs/4840844007
-- **37** [stale, verify] Software Engineer, Fleet Management, San Francisco (openai)
-    - open 383 days (published), 6.2x OpenAI's median of 62 days; older than 94% of its postings +37
-    - https://jobs.ashbyhq.com/openai/7809102e-e82a-4678-bf7c-221de8acc0d6
-- **37** [stale, verify] Forward Deployed Software Engineer - SF, San Francisco (openai)
-    - open 387 days (published), 6.2x OpenAI's median of 62 days; older than 94% of its postings +37
-    - https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047
-- **37** [stale, verify] Engineering Manager, UX , Foster City, CA (replit)
-    - open 288 days (published), 8.2x Replit's median of 35 days; older than 88% of its postings +37
-    - https://jobs.ashbyhq.com/replit/7e48291b-6188-46d7-bc21-1d66a512ffcb
-- **36** [stale, verify] Applied AI Engineer, New York, NY (HQ) (ramp)
-    - open 329 days (published), 6.7x Ramp's median of 49 days; older than 96% of its postings +36
-    - https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090
-- **36** [stale, verify] Customer Activation Manager | Strategic Enterprise, New York, NY (HQ) (ramp)
-    - open 325 days (published), 6.6x Ramp's median of 49 days; older than 95% of its postings +36
-    - https://jobs.ashbyhq.com/ramp/f330ccd7-59f5-4032-82b0-4448482769e4
-- **36** [stale, verify] Software Engineer, AI & Security, Mountain View, CA (gleanwork)
-    - open 459 days (published), 4.5x Glean's median of 102 days; older than 87% of its postings +36
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4605446005
-- **36** [stale, verify] Account Development Representative, German Speaking, Dublin (mongodb)
-    - open 336 days (published), 6.3x MongoDB's median of 53 days; older than 93% of its postings +36
-    - https://www.mongodb.com/careers/job/?gh_jid=7337287
-- **36** [stale, verify] Senior Data Scientist -  Experimentation & Measurement, United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
-    - open 333 days (published), 6.4x Sony Interactive Entertainment's median of 52 days; older than 98% of its postings +36
-    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5743956004
-- **36** [stale, verify] Staff Data Scientist -  Experimentation & Measurement , United States, San Mateo, CA (sonyinteractiveentertainmentglobal)
-    - open 333 days (published), 6.4x Sony Interactive Entertainment's median of 52 days; older than 98% of its postings +36
-    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5743955004
-- **35** [stale, verify] Senior Full Stack Engineer - ClickStack, United States (clickhouse)
-    - open 336 days (published), 6.1x ClickHouse's median of 55 days; older than 94% of its postings +35
-    - https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce
-- **35** [stale, verify] Core Software Engineer (C++) - Remote, The Netherlands (clickhouse)
-    - open 325 days (published), 5.9x ClickHouse's median of 55 days; older than 93% of its postings +35
-    - https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c
-- **35** [stale, verify] Staff Software Engineer, Inference Infrastructure, United States (cohere)
-    - open 329 days (published), 6.1x Cohere's median of 54 days; older than 89% of its postings +35
-    - https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64
-- **35** [stale, verify] Forward Deployed Software Engineer - NYC, New York City (openai)
-    - open 362 days (published), 5.8x OpenAI's median of 62 days; older than 94% of its postings +35
-    - https://jobs.ashbyhq.com/openai/533c0fc9-b773-476d-9f96-a0528efbab0e
-- **35** [stale, verify] Software Engineer, Monetization Delivery, San Francisco (openai)
-    - open 362 days (published), 5.8x OpenAI's median of 62 days; older than 94% of its postings +35
-    - https://jobs.ashbyhq.com/openai/a4ea79c8-e79f-4126-8c1f-032289024961
-- **35** [stale, verify] Firmware Engineer, RTOS, Consumer Devices, San Francisco (openai)
-    - open 356 days (published), 5.7x OpenAI's median of 62 days; older than 93% of its postings +35
-    - https://jobs.ashbyhq.com/openai/2710d0c7-8f1c-4e1a-bf7a-4000fc5a8d68
-- **35** [stale, verify] Embedded Systems Software Engineer, Linux Kernel & BSP | Consumer Devices, San Francisco (openai)
-    - open 356 days (published), 5.7x OpenAI's median of 62 days; older than 93% of its postings +35
-    - https://jobs.ashbyhq.com/openai/20f525b7-f958-4c95-a055-f914ab3adb95
-- **35** [stale, verify] Software Engineer, Security, Product, New York, NY (HQ) (ramp)
-    - open 321 days (published), 6.6x Ramp's median of 49 days; older than 94% of its postings +35
-    - https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966
-- **35** [stale, verify] Software Engineer, Security, Privacy, New York, NY (HQ) (ramp)
-    - open 321 days (published), 6.6x Ramp's median of 49 days; older than 94% of its postings +35
-    - https://jobs.ashbyhq.com/ramp/95f450a1-0d38-4d58-9aac-9d7e655adc36
-- **35** [stale, verify] Staff Site Reliability Engineer, Infrastructure Security, Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC (mongodb)
-    - open 326 days (published), 6.2x MongoDB's median of 53 days; older than 92% of its postings +35
-    - https://www.mongodb.com/careers/job/?gh_jid=6982487
-- **35** [stale, verify] Staff Technical Program Manager, GTM Tech, Gurugram (mongodb)
-    - open 327 days (published), 6.2x MongoDB's median of 53 days; older than 93% of its postings +35
-    - https://www.mongodb.com/careers/job/?gh_jid=7493634
-- **34** [stale, verify] Staff Software Engineer, Enterprise Platform, Foster City, CA (replit)
-    - open 258 days (published), 7.4x Replit's median of 35 days; older than 86% of its postings +34
-    - https://jobs.ashbyhq.com/replit/61cfbcb7-cd1e-49ab-82a1-e93c3962e343
-- **34** [stale, verify] Enterprise Account Executive, New York City, Remote - US (gleanwork)
-    - open 431 days (published), 4.2x Glean's median of 102 days; older than 84% of its postings +34
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4615117005
-- **34** [stale, verify] Software Engineer, Developer Productivity , Mountain View, CA (gleanwork)
-    - open 431 days (published), 4.2x Glean's median of 102 days; older than 84% of its postings +34
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4614706005
-- **34** [stale, verify] Software Engineer, Storage, Mountain View, CA (gleanwork)
-    - open 445 days (published), 4.4x Glean's median of 102 days; older than 86% of its postings +34
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4610281005
-- **34** [stale, verify] Revenue Strategy Associate - AI Solutions Consulting, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
-    - open 293 days (published), 6.5x Mercury's median of 45 days; older than 97% of its postings +34
-    - https://job-boards.greenhouse.io/mercury/jobs/5806201004
-- **34** [stale, verify] Senior Product Partnerships Manager , San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
-    - open 166 days (published), 3.7x Mercury's median of 45 days; older than 94% of its postings +19
+- **35** [stale, verify] Head of Product Design , Mountain View, CA (gleanwork)
+    - open 642 days (published), 6.3x Glean's median of 102 days; older than 89% of its postings +35
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4506459005
+- **35** [stale, verify] Senior Product Partnerships Manager , San Francisco, CA, New York, NY, Portland, OR, or Remote within United States (mercury)
+    - open 166 days (published), 3.7x Mercury's median of 45 days; older than 94% of its postings +20
     - edited in the last 7 days despite being open 166 days (Mercury touched only 18% of its postings this week) +15
     - https://job-boards.greenhouse.io/mercury/jobs/6101085004
-- **34** [stale, verify] Senior Software Engineer - AI Experiences, San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (mercury)
-    - open 297 days (published), 6.6x Mercury's median of 45 days; the oldest of its 67 postings +34
-    - https://job-boards.greenhouse.io/mercury/jobs/5803347004
-- **34** [stale, verify] Account Development Representative, Italian Speaking, Dublin (mongodb)
-    - open 315 days (published), 5.9x MongoDB's median of 53 days; older than 92% of its postings +34
-    - https://www.mongodb.com/careers/job/?gh_jid=7338090
-- **34** [stale, verify] Senior Product Manager, Dublin; Ireland (mongodb)
-    - open 318 days (published), 6.0x MongoDB's median of 53 days; older than 92% of its postings +34
-    - https://www.mongodb.com/careers/job/?gh_jid=7113803
-- **34** [stale, verify] Solutions Architect, German speaker, Poland (mongodb)
-    - open 319 days (published), 6.0x MongoDB's median of 53 days; older than 92% of its postings +34
-    - https://www.mongodb.com/careers/job/?gh_jid=7557618
-- **34** [stale, verify] Senior Data Scientist -  Experimentation & Measurement , United States, San Diego, CA (sonyinteractiveentertainmentglobal)
-    - open 319 days (published), 6.1x Sony Interactive Entertainment's median of 52 days; older than 97% of its postings +34
-    - https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5755168004
-- **33** [stale, verify] Applied AI Engineer, Seoul, South Korea (openai)
-    - open 335 days (published), 5.4x OpenAI's median of 62 days; older than 93% of its postings +33
-    - https://jobs.ashbyhq.com/openai/04435c05-7a05-4802-894d-c173327fbac8
-- **33** [stale, verify] Software Engineer, Monetization Product & Platform , San Francisco (openai)
-    - open 333 days (published), 5.4x OpenAI's median of 62 days; older than 93% of its postings +33
-    - https://jobs.ashbyhq.com/openai/c51e48ce-31ad-4176-a6d5-4a785b44ab73
-- **33** [stale, verify] Software Engineer, Codex Enterprise, San Francisco (openai)
-    - open 332 days (published), 5.4x OpenAI's median of 62 days; older than 93% of its postings +33
-    - https://jobs.ashbyhq.com/openai/89f58eb2-519f-4a36-8be0-2e594724e1bc
-- **33** [stale, verify] AI Support Engineer - Dublin, Dublin, Ireland (openai)
-    - open 329 days (published), 5.3x OpenAI's median of 62 days; older than 93% of its postings +33
-    - https://jobs.ashbyhq.com/openai/d5b65a7c-3294-453f-a674-4cb1c0e2aaa7
-- **33** [stale, verify] Product Designer, New York, NY (HQ) (ramp)
-    - open 301 days (published), 6.1x Ramp's median of 49 days; older than 94% of its postings +33
-    - https://jobs.ashbyhq.com/ramp/eca54d0e-232a-4c3e-bfcc-d6c6add393f5
-- **33** [stale, verify] Customer Activation Manager | Mid-Market, New York, NY (HQ) (ramp)
-    - open 291 days (published), 5.9x Ramp's median of 49 days; older than 93% of its postings +33
-    - https://jobs.ashbyhq.com/ramp/8086c65e-b4cc-4bdd-8f1f-5bdf03130ff4
-- **33** [stale, verify] Enterprise Account Executive, Ohio Valley, Remote - US (gleanwork)
-    - open 427 days (published), 4.2x Glean's median of 102 days; older than 83% of its postings +33
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4615635005
-- **33** [stale, verify] Senior Software Engineer, Atlas Clusters, Dublin (mongodb)
-    - open 305 days (published), 5.8x MongoDB's median of 53 days; older than 91% of its postings +33
-    - https://www.mongodb.com/careers/job/?gh_jid=7588895
-- **33** [stale, verify] Sales Development Engineer, San Francisco (togetherai)
-    - open 398 days (published), 4.5x Together AI's median of 88 days; older than 83% of its postings +33
-    - https://job-boards.greenhouse.io/togetherai/jobs/4967737007
-- **33** [stale, verify] Senior Software Engineer, Observability, San Francisco (togetherai)
-    - open 394 days (published), 4.5x Together AI's median of 88 days; older than 82% of its postings +33
-    - https://job-boards.greenhouse.io/togetherai/jobs/4971774007
-- **32** [stale, verify] Software Engineer, Research - Human Data, San Francisco (openai)
-    - open 318 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +32
-    - https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228
-- **32** [stale, verify] Account Director, Large Enterprise, Seoul, South Korea (openai)
-    - open 319 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +32
-    - https://jobs.ashbyhq.com/openai/25920df6-571d-4e05-aa12-384453f406f8
-- **32** [stale, verify] Signal Integrity Engineer, San Francisco (openai)
-    - open 319 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +32
-    - https://jobs.ashbyhq.com/openai/97507b0b-1d56-4801-ab20-4f22fe221593
-- **32** [stale, verify] Applied AI Architect, Large Enterprise, Munich, Germany (openai)
-    - open 318 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +32
-    - https://jobs.ashbyhq.com/openai/c00094f9-e071-4870-afec-104beb3ce499
-- **32** [stale, verify] Backend Engineer, Consumer Devices, San Francisco (openai)
-    - open 321 days (published), 5.2x OpenAI's median of 62 days; older than 93% of its postings +32
-    - https://jobs.ashbyhq.com/openai/8e301350-62fb-4251-bc34-c7036498f08c
-- **32** [stale, verify] iOS Engineer, Applied Foundations, San Francisco (openai)
-    - open 321 days (published), 5.2x OpenAI's median of 62 days; older than 93% of its postings +32
-    - https://jobs.ashbyhq.com/openai/775240dd-6d36-401a-acca-128df0459610
-- **32** [stale, verify] Android Engineer, Applied Foundations , San Francisco (openai)
-    - open 321 days (published), 5.2x OpenAI's median of 62 days; older than 93% of its postings +32
-    - https://jobs.ashbyhq.com/openai/6202038a-323b-43ce-ae10-534acba4145c
-- **32** [stale, verify] Software Engineer, Platform Systems, San Francisco (openai)
-    - open 318 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +32
-    - https://jobs.ashbyhq.com/openai/5e4ed6d1-2417-4bf5-bae0-905931c488e3
-- **32** [stale, verify] Staff Software Engineer, Agent Platform, Foster City, CA (replit)
-    - open 237 days (published), 6.8x Replit's median of 35 days; older than 83% of its postings +32
-    - https://jobs.ashbyhq.com/replit/43bd4e63-22c3-4b80-abd2-67eaf2c89790
-- **32** [stale, verify] Enterprise Account Executive, San Francisco, CA (gleanwork)
-    - open 419 days (published), 4.1x Glean's median of 102 days; older than 82% of its postings +32
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4619072005
+- **35** [stale, verify] Associate Recruiter, Gurugram (mongodb)
+    - open 459 days (published), 8.7x MongoDB's median of 53 days; its Early Talent Recruiting team's median is 31 days; older than 96% of its postings +35
+    - https://www.mongodb.com/careers/job/?gh_jid=7217699
+- **34** [stale, verify] Forward Deployed Engineer - Tokyo, Tokyo, Japan (openai)
+    - open 447 days (published), 7.2x OpenAI's median of 62 days; its Forward Deployed Engineering / Forward Deployed Engineering team's median is 63 days; older than 96% of its postings +34
+    - https://jobs.ashbyhq.com/openai/51b17595-3a70-43be-a333-3a3952303284
+- **34** [stale, verify] Customer Activation Manager | Enterprise, New York, NY (HQ) (ramp)
+    - open 620 days (published), 12.7x Ramp's median of 49 days; its Sales / Customer Success Management team's median is 119 days; the oldest of its 185 postings +34
+    - https://jobs.ashbyhq.com/ramp/09a9381c-677b-40a5-9ff1-027bd4302c13
+- **34** [stale, verify] Enterprise Account Executive, Growth (Digital Native), Tel Aviv (mongodb)
+    - open 658 days (published), 12.4x MongoDB's median of 53 days; its Sales Growth EMEA team's median is 138 days; older than 98% of its postings +34
+    - https://www.mongodb.com/careers/job/?gh_jid=6640101
+- **34** [stale, verify] Senior Enterprise Account Executive, Growth, Stockholm (mongodb)
+    - open 677 days (published), 12.8x MongoDB's median of 53 days; its Sales Growth EMEA team's median is 138 days; older than 99% of its postings +34
+    - https://www.mongodb.com/careers/job/?gh_jid=6582052
+- **34** [stale, verify] Senior Solutions Architect (Pre-Sales), San Francisco (mongodb)
+    - open 402 days (published), 7.6x MongoDB's median of 53 days; older than 94% of its postings +34
+    - https://www.mongodb.com/careers/job/?gh_jid=7368165
+- **34** [stale, verify] Infrastructure Security Lead, San Francisco (togetherai)
+    - open 664 days (published), 7.5x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 93% of its postings +34
+    - https://job-boards.greenhouse.io/togetherai/jobs/4649446007
+- **33** [stale, verify] Member of Technical Staff - Sovereign AI, Canada (cohere)
+    - open 390 days (published), 7.2x Cohere's median of 54 days; older than 90% of its postings +33
+    - https://jobs.ashbyhq.com/cohere/b9306620-a110-46b5-b4c4-7363e1d03a8d
+- **33** [stale, verify] Member of Technical Staff, Model Efficiency, New York (cohere)
+    - open 395 days (published), 7.3x Cohere's median of 54 days; older than 91% of its postings +33
+    - https://jobs.ashbyhq.com/cohere/2a989030-6d14-4924-88c1-d878911e26fa
+- **33** [stale, verify] Training Performance Engineer, San Francisco (openai)
+    - open 417 days (published), 6.7x OpenAI's median of 62 days; older than 95% of its postings +33
+    - https://jobs.ashbyhq.com/openai/6eb386ac-9056-4795-aa79-a27e105faf5c
+- **33** [evergreen] Software Engineer, AI/ML Infrastructure, Mountain View, CA (gleanwork)
+    - open 741 days (published), 7.3x Glean's median of 102 days; its Engineering team's median is 202 days; older than 93% of its postings +33
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4501783005
+- **33** [stale, verify] Senior Pre-Sales Solutions Architect, Boston (mongodb)
+    - open 382 days (published), 7.2x MongoDB's median of 53 days; its Solutions Architecture team's median is 46 days; older than 93% of its postings +33
+    - https://www.mongodb.com/careers/job/?gh_jid=7409331
+- **33** [stale, verify] Senior Software Engineer, Forward Deployed AI Engineer, Cork, Ireland; Dublin, Ireland (mongodb)
+    - open 382 days (published), 7.2x MongoDB's median of 53 days; older than 93% of its postings +33
+    - https://www.mongodb.com/careers/job/?gh_jid=7392902
+- **33** [stale, verify] Principal Scientist I / II, Medicinal Chemistry, New York; San Diego (schrdinger)
+    - open 423 days (published), 6.4x Schrödinger's median of 66 days; its STG team's median is 55 days; older than 92% of its postings +33
+    - https://job-boards.greenhouse.io/schrdinger/jobs/7482226003
+- **32** [stale, verify] Principal Product Manager - ClickHouse Cloud, United States (clickhouse)
+    - open 403 days (published), 7.3x ClickHouse's median of 55 days; its Product / Product Management team's median is 67 days; older than 95% of its postings +32
+    - https://jobs.ashbyhq.com/clickhouse/0b37e462-04ce-43c9-b5e1-1f65e279fc05
+- **32** [stale, verify] Software Engineer, Developer Productivity, San Francisco (openai)
+    - open 620 days (published), 10.0x OpenAI's median of 62 days; its Applied AI / Applied AI Infrastructure team's median is 175 days; older than 98% of its postings +32
+    - https://jobs.ashbyhq.com/openai/2cba0d45-7a4f-4f38-ac73-3f8633bf0349
+- **32** [stale, verify] Forward Deployed Software Engineer - SF, San Francisco (openai)
+    - open 387 days (published), 6.2x OpenAI's median of 62 days; its Forward Deployed Engineering / Forward Deployed Engineering team's median is 63 days; older than 94% of its postings +32
+    - https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047
+- **32** [stale, verify] Security Engineer, Agent Security, San Francisco (openai)
+    - open 510 days (published), 8.2x OpenAI's median of 62 days; its Security / Security team's median is 115 days; older than 97% of its postings +32
+    - https://jobs.ashbyhq.com/openai/e9bea775-7eb6-438a-ab96-27d5f941e69d
+- **32** [stale, verify] Full-Stack Software Engineer, Intelligence & Investigations, San Francisco (openai)
+    - open 390 days (published), 6.3x OpenAI's median of 62 days; its Applied AI / Applied AI team's median is 63 days; older than 94% of its postings +32
+    - https://jobs.ashbyhq.com/openai/52c72cb9-7c44-4cba-b440-e05262a38491
+- **32** [stale, verify] Forward Deployed Software Engineer, Gov, Washington, DC (openai)
+    - open 460 days (published), 7.4x OpenAI's median of 62 days; its OpenAI for Gov / OpenAI for Gov team's median is 84 days; older than 96% of its postings +32
+    - https://jobs.ashbyhq.com/openai/db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f
+- **32** [stale, verify] Applied AI Engineer, New York, NY (HQ) (ramp)
+    - open 329 days (published), 6.7x Ramp's median of 49 days; older than 96% of its postings +32
+    - https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090
+- **32** [stale, verify] Engineering Manager, UX , Foster City, CA (replit)
+    - open 288 days (published), 8.2x Replit's median of 35 days; older than 88% of its postings +32
+    - https://jobs.ashbyhq.com/replit/7e48291b-6188-46d7-bc21-1d66a512ffcb
 - **32** [stale, verify] Senior Strategic Partnerships Manager - VC & Accelerator Ecosystem, New York, NY; San Francisco, CA (mercury)
-    - open 147 days (published), 3.3x Mercury's median of 45 days; older than 86% of its postings +17
+    - open 147 days (published), 3.3x Mercury's median of 45 days; its Sales & Partnerships team's median is 52 days; older than 86% of its postings +17
     - edited in the last 7 days despite being open 147 days (Mercury touched only 18% of its postings this week) +15
     - https://job-boards.greenhouse.io/mercury/jobs/6114207004
-- **32** [stale, verify] Enterprise Account Executive (Cyber), Tel Aviv (mongodb)
-    - open 292 days (published), 5.5x MongoDB's median of 53 days; older than 90% of its postings +32
-    - https://www.mongodb.com/careers/job/?gh_jid=7628750
-- **32** [stale, verify] Services Sales (Engagement Manager), San Francisco (mongodb)
-    - open 300 days (published), 5.7x MongoDB's median of 53 days; older than 91% of its postings +32
+- **32** [stale, verify] AI Infrastructure Systems Engineer, Amsterdam  (togetherai)
+    - open 588 days (published), 6.7x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 91% of its postings +32
+    - https://job-boards.greenhouse.io/togetherai/jobs/4555544007
+- **32** [stale, verify] Technical Support Engineer (GPU Cluster), India , Pune or Bangalore, India (togetherai)
+    - open 466 days (published), 5.3x Together AI's median of 88 days; its Customer Success team's median is 25 days; older than 86% of its postings +32
+    - https://job-boards.greenhouse.io/togetherai/jobs/4840844007
+- **31** [stale, verify] Core Software Engineer (C++) - Remote, The Netherlands (clickhouse)
+    - open 325 days (published), 5.9x ClickHouse's median of 55 days; older than 93% of its postings +31
+    - https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c
+- **31** [stale, verify] Staff Software Engineer, Inference Infrastructure, United States (cohere)
+    - open 329 days (published), 6.1x Cohere's median of 54 days; older than 89% of its postings +31
+    - https://jobs.ashbyhq.com/cohere/41f23dad-9da2-451a-bd1e-a1800437cb64
+- **31** [stale, verify] Backend Software Engineer, Gov, Washington, DC (openai)
+    - open 416 days (published), 6.7x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 94% of its postings +31
+    - https://jobs.ashbyhq.com/openai/a90cdb7c-1c33-4fca-9a96-26c236006f14
+- **31** [stale, verify] Research Scientist / Research Engineer - Foundations, Search, San Francisco (openai)
+    - open 539 days (published), 8.7x OpenAI's median of 62 days; its Research / Foundations team's median is 133 days; older than 97% of its postings +31
+    - https://jobs.ashbyhq.com/openai/020b2aae-8be0-408c-ab49-20eefa8541af
+- **31** [stale, verify] Datacenter Networking Technician, AI Compute Deployment - Stargate, San Francisco (openai)
+    - open 440 days (published), 7.1x OpenAI's median of 62 days; its Scaling / Compute team's median is 89 days; older than 95% of its postings +31
+    - https://jobs.ashbyhq.com/openai/3ca637f8-c0d6-4253-8568-1f31b02adf76
+- **31** [stale, verify] Protection Scientist Engineer, Integrity  , London, UK (openai)
+    - open 425 days (published), 6.9x OpenAI's median of 62 days; its Applied AI / Applied AI Engineering team's median is 84 days; older than 95% of its postings +31
+    - https://jobs.ashbyhq.com/openai/3fefc615-6950-4a29-9214-eefdc4e659e3
+- **31** [stale, verify] Forward Deployed Software Engineer - NYC, New York City (openai)
+    - open 362 days (published), 5.8x OpenAI's median of 62 days; its Forward Deployed Engineering / Forward Deployed Engineering team's median is 63 days; older than 94% of its postings +31
+    - https://jobs.ashbyhq.com/openai/533c0fc9-b773-476d-9f96-a0528efbab0e
+- **31** [stale, verify] Connectivity Software Engineer, Consumer Devices, San Francisco (openai)
+    - open 417 days (published), 6.7x OpenAI's median of 62 days; its Consumer Devices / Software team's median is 82 days; older than 95% of its postings +31
+    - https://jobs.ashbyhq.com/openai/9b2c68f2-5ce8-44f9-a30c-d8016ac66d86
+- **31** [stale, verify] Account Executive | Commercial, New York, NY (HQ) (ramp)
+    - open 424 days (published), 8.7x Ramp's median of 49 days; its Sales / Account Executive team's median is 88 days; older than 97% of its postings +31
+    - https://jobs.ashbyhq.com/ramp/8c004352-f162-4d89-858f-75a649e77ec4
+- **31** [stale, verify] Product Manager, AI, San Francisco Bay Area (gleanwork)
+    - open 670 days (published), 6.6x Glean's median of 102 days; its Product team's median is 209 days; older than 91% of its postings +31
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4525519005
+- **31** [stale, verify] Product Operations, Mountain View, CA; San Francisco, CA (gleanwork)
+    - open 661 days (published), 6.5x Glean's median of 102 days; its Product team's median is 209 days; older than 90% of its postings +31
+    - https://job-boards.greenhouse.io/gleanwork/jobs/4530062005
+- **31** [stale, verify] Solutions Architect, German speaker, Poland (mongodb)
+    - open 319 days (published), 6.0x MongoDB's median of 53 days; its Solutions Architecture team's median is 46 days; older than 92% of its postings +31
+    - https://www.mongodb.com/careers/job/?gh_jid=7557618
+- **31** [stale, verify] Platform Engineer, Model Shaping, San Francisco  (togetherai)
+    - open 509 days (published), 5.8x Together AI's median of 88 days; its Research team's median is 130 days; older than 88% of its postings +31
+    - https://job-boards.greenhouse.io/togetherai/jobs/4790243007
+- **31** [stale, verify] Senior Software Engineer - AI Compute, Together Cloud, San Francisco (togetherai)
+    - open 553 days (published), 6.3x Together AI's median of 88 days; its Engineering team's median is 150 days; older than 90% of its postings +31
+    - https://job-boards.greenhouse.io/togetherai/jobs/4749787007
+- **30** [stale, verify] Applied AI Engineer, Seoul, South Korea (openai)
+    - open 335 days (published), 5.4x OpenAI's median of 62 days; its Go To Market / Technical Success team's median is 45 days; older than 93% of its postings +30
+    - https://jobs.ashbyhq.com/openai/04435c05-7a05-4802-894d-c173327fbac8
+- **30** [stale, verify] Account Manager | Commercial, New York, NY (HQ) (ramp)
+    - open 362 days (published), 7.4x Ramp's median of 49 days; its Sales / Account Manager team's median is 75 days; older than 96% of its postings +30
+    - https://jobs.ashbyhq.com/ramp/b9568fb8-a47e-4738-87fb-a6d88c3a505f
+- **30** [stale, verify] Services Sales (Engagement Manager), San Francisco (mongodb)
+    - open 300 days (published), 5.7x MongoDB's median of 53 days; older than 91% of its postings +30
     - https://www.mongodb.com/careers/job/?gh_jid=7599693
-- **32** [stale, verify] Software Engineer 2, Dublin (mongodb)
-    - open 293 days (published), 5.5x MongoDB's median of 53 days; older than 91% of its postings +32
-    - https://www.mongodb.com/careers/job/?gh_jid=7613695
-- **31** [stale, verify] Senior Cloud Performance Engineer, Singapore (clickhouse)
-    - open 284 days (published), 5.2x ClickHouse's median of 55 days; older than 91% of its postings +31
-    - https://jobs.ashbyhq.com/clickhouse/a7182394-b016-4681-8e76-e71ad22cbe02
-- **31** [stale, verify] Technical Account Manager Architect - Singapore, Singapore (clickhouse)
-    - open 287 days (published), 5.2x ClickHouse's median of 55 days; older than 92% of its postings +31
-    - https://jobs.ashbyhq.com/clickhouse/5012ea5c-05e5-4733-ab32-d1d2b979b716
-- **31** [stale, verify] Software Engineer, GPU Infrastructure - HPC, San Francisco (openai)
-    - open 305 days (published), 4.9x OpenAI's median of 62 days; older than 91% of its postings +31
-    - https://jobs.ashbyhq.com/openai/f58cb1eb-9642-4a4d-a14d-d7a57d583a11
-- **31** [stale, verify] Full Stack Software Engineer, Growth, San Francisco (openai)
-    - open 311 days (published), 5.0x OpenAI's median of 62 days; older than 92% of its postings +31
-    - https://jobs.ashbyhq.com/openai/77bc0b3a-35c1-4ecf-99c7-1b3b19d959ca
-- **31** [stale, verify] ASIC Firmware Engineer, Modeling, San Francisco (openai)
-    - open 307 days (published), 5.0x OpenAI's median of 62 days; older than 91% of its postings +31
-    - https://jobs.ashbyhq.com/openai/e4ef18a1-f2f7-4920-a53c-aeadd184d124
-- **31** [stale, verify] Research Program Manager – Adversarial Model Research, San Francisco (openai)
-    - open 315 days (published), 5.1x OpenAI's median of 62 days; older than 92% of its postings +31
-    - https://jobs.ashbyhq.com/openai/65913e57-80e0-4a1a-bbc3-265ae8a1a41b
-- **31** [stale, verify] Applied AI Architect, Digital Natives, San Francisco (openai)
-    - open 306 days (published), 4.9x OpenAI's median of 62 days; older than 91% of its postings +31
-    - https://jobs.ashbyhq.com/openai/3a64da1c-bf29-4e52-baa3-a8f35f16ff74
-- **31** [stale, verify] Backend Engineer, Ops Engineering, New York, NY (HQ) (ramp)
-    - open 278 days (published), 5.7x Ramp's median of 49 days; older than 92% of its postings +31
-    - https://jobs.ashbyhq.com/ramp/7bfa613e-151c-469b-9973-c89ee3d14838
-- **30** [stale, verify] Forward Deployed Engineer, Agentic Platform, Middle East (cohere)
-    - open 278 days (published), 5.1x Cohere's median of 54 days; older than 88% of its postings +30
-    - https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9
-- **30** [stale, verify] Component and Product Quality Engineer, Interconnects, San Francisco (openai)
-    - open 298 days (published), 4.8x OpenAI's median of 62 days; older than 91% of its postings +30
-    - https://jobs.ashbyhq.com/openai/2c9d0566-69b1-435e-bd8f-4eefc04dd076
-- **30** [stale, verify] Senior Technical Program Manager, Mountain View, CA; San Francisco, CA (gleanwork)
-    - open 391 days (published), 3.8x Glean's median of 102 days; older than 81% of its postings +30
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4628879005
-- **30** [stale, verify] Senior Technical Program Manager, Infrastructure, Mountain View, CA; San Francisco, CA (gleanwork)
-    - open 392 days (published), 3.8x Glean's median of 102 days; older than 81% of its postings +30
-    - https://job-boards.greenhouse.io/gleanwork/jobs/4628714005
-- **30** [stale, verify] Account Development Representative, Tysons (mongodb)
-    - open 279 days (published), 5.3x MongoDB's median of 53 days; older than 90% of its postings +30
-    - https://www.mongodb.com/careers/job/?gh_jid=7669637
+- **30** [stale, verify] Sales Development Engineer, San Francisco (togetherai)
+    - open 398 days (published), 4.5x Together AI's median of 88 days; older than 83% of its postings +30
+    - https://job-boards.greenhouse.io/togetherai/jobs/4967737007
