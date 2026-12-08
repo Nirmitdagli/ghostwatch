@@ -1,0 +1,63 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+As a Software Development Engineer at LiveRamp, Inc., you will contribute to designing, developing, and maintaining scalable backend systems that power our core products. You will work closely with cross-functional teams to build reliable backend services, develop APIs, and deliver solutions that meet evolving business requirements.
+
+
+KEY RESPONSIBILITIES
+
+ - Design, develop, maintain, and enhance backend services and REST APIs using Java, Spring, and Spring Boot.
+
+ - Write clean, efficient, scalable, and maintainable code following established engineering best practices.
+
+ - Collaborate with frontend, product, QA, and DevOps teams to deliver high-quality software solutions.
+
+ - Work with databases and backend integrations to support application functionality and performance.
+
+ - Participate in code reviews, debugging, troubleshooting, and performance optimization.
+
+ - Deploy and support applications in Kubernetes environments.
+
+ - Contribute to improving the reliability, scalability, and maintainability of backend systems.
+
+
+TEAM AND CULTURE
+
+You will join the Console Backend team, working closely with talented engineers, QA specialists, and product managers to build and enhance solutions that support LiveRamp's core products. Our collaborative environment encourages knowledge sharing, technical ownership, and continuous learning.
+
+
+ABOUT YOU
+
+ - 3+ years of hands-on experience in backend software development.
+
+ - Strong proficiency in Java, Go, Spring Framework, and Spring Boot.
+
+ - Good understanding of REST APIs, object-oriented programming, data structures, and database concepts.
+
+ - Experience building and maintaining backend services and applications.
+
+ - Familiarity with Kubernetes and containerized application environments.
+
+ - Strong problem-solving, debugging, and analytical skills.
+
+ - Experience working in Agile development environments is preferred.
+
+ - Bachelor's degree in Computer Science, Information Technology, or a related field is preferred.
+
+
+PREFERRED SKILLS
+
+ - Exposure to Node.js (v18) and experience developing backend services using JavaScript/Node.js.
+
+ - Familiarity with AWS services such as DynamoDB, Glue, and Cognito.
+
+ - Exposure to cloud platforms and cloud-native application development.
+
+ - Understanding of distributed systems and microservices architecture.
+
+ - Familiarity with API security, authentication, and authorization concepts.
+
+ - Exposure to CI/CD pipelines, DevOps practices, application monitoring, and logging tools.
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

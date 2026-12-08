@@ -1,0 +1,171 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+We’re looking for a Web Design Manager to lead the people, systems, and day-to-day decisions behind Ramp’s web experience. You’ll combine excellent hands-on design with a strong ability to organize a team’s work across competing priorities.
+
+You’ll report directly to the Creative Director and manage the web designers. You’ll also direct the agency’s development work, from the brief through the live page. Your team works across the company on the homepage, product and launch pages, landing pages, interactive experiences, and the systems that connect them. You’ll partner closely with Web Engineering, Growth, Product Marketing, and producers.
+
+Your strongest contribution will be making this work easier to plan and better to deliver: clear briefs, realistic scope, early decisions, and time for designers to go deep. You must also have the craft to design an important page yourself, give precise feedback, and recognize what needs to change before an experience ships.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Lead and develop the team. Set expectations, give direct feedback, and support each designer’s growth. Run critiques that improve the work and strengthen each designer’s judgment.
+
+ - Own web design quality. Be accountable for the design quality and delivery of Ramp’s web experience across the company. Guide homepage overhauls, product launches, and everyday improvements from the underlying story through typography, interaction, and responsive detail.
+
+ - Run the work. Own the next one to three months of web work. Agree on priorities with Product Marketing, Growth, Data, and Web Engineering. Work back from each launch date: who writes the brief, when design is final, how much time developers have, and who checks the live build. Give Kirby time on the same calendar.
+
+ - Direct agency work. Set briefs and priorities, plan capacity, review concepts and implementation, and hold external partners to the same standards as the internal team.
+
+ - Own experiments with Growth. Lead the design and delivery of conversion rate optimization (CRO) experiments with Growth and Web Engineering. Connect each experiment to a clear hypothesis, consider the complete user journey, and use results to inform the next iteration.
+
+ - Make the web system self-serve. Own the design direction of Kirby, our web design system. Turn successful work into reusable components, patterns, and guidance that let other teams make high-quality web experiences independently.
+
+ - Stay close to implementation. Bring engineering into the work early, make informed tradeoffs, and review the finished experience for design fidelity, accessibility, responsive behavior, and performance.
+
+ - Make the team more effective with AI. Build practical workflows for exploration, prototyping, and reuse. Help designers and partners use new tools well, with a clear quality standard for what ships.
+
+ - Keep making. Take on key design problems yourself when it will improve the outcome, unblock the team, or establish a stronger direction.
+
+
+WHAT YOU’LL BRING
+
+ - A strong portfolio of websites, homepage redesigns, and web systems you personally designed and helped ship.
+
+ - Deep experience leading multiple web design teams, including direct people management and agency direction.
+
+ - Excellent operational and project-management judgment: you can prioritize, scope, staff, and deliver several important initiatives at once.
+
+ - Strong typography, composition, interaction, and responsive-design skills, with a practical understanding of accessibility and performance.
+
+ - Experience building or evolving a web design system and helping other teams use it successfully.
+
+ - A record of working closely with engineers, product marketers, and growth partners to resolve decisions and deliver finished work.
+
+ - Concrete examples of using AI or other design tools to improve how a team works and what others can create.
+
+
+WHAT MAKES YOU STAND OUT
+
+We’re looking for someone with deep experience that has redone homepages and complete web systems. You know how to talk in growth numbers and balance both experimentation and execution.
+
+You will be doing hands-on work. The majority of it, though, will be planning, organizing, and ensuring that our ICs have plenty of time to do deep work.
+
+
+
+
+YOUR PORTFOLIO
+
+Show both the work and how you led it. Include your own design contribution, the decisions you made about priorities and scope, how you developed the team, and what changed after the work shipped. Be ready to speak about how you create roadmaps, priorities, and work with XFN partners to align on outcomes.
+
+
+
+
+REQUIRED READING
+
+Read Brand as Software https://x.com/PaulJun_/status/2098386367898079729 and Brand as Infrastructure https://x.com/PaulJun_/status/2122714711095468195 before the first interview. Bring one idea for how you’d help another team publish a better page. The homepage deserves original design, and a marketer should be able to publish a good landing page without asking that same designer to make it. If that direction doesn’t resonate with you, this role isn’t for you.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice
