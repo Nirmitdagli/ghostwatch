@@ -1,0 +1,99 @@
+ABOUT THE MANAGED POSTGRES TEAM
+
+The Managed Postgres team is building a high-performance, reliable PostgreSQL service within ClickHouse Cloud. We give developers a familiar PostgreSQL experience, remove operational burden, and connect transactional Postgres workloads with real-time analytics in ClickHouse. The team owns provisioning, high availability, backup and recovery, upgrades, observability, performance, security, and developer experience.
+
+
+
+
+ABOUT THE ROLE
+
+We are looking for a Senior Platform Engineer to expand the team and push forward the core database branching architecture inside ClickHouse Managed Postgres. In this role, you will drive platform automation, deep observability, system reliability, and large-scale infrastructure operations.
+
+We don't expect you to be an expert in every technology we use. We're looking for engineers with deep expertise in one or more areas of infrastructure engineering, strong software engineering fundamentals, and the curiosity and ability to work across the entire stack.
+
+
+
+
+WHAT YOU WILL DO
+
+ - Architect and build the underlying infrastructure, storage layers, and orchestration for instant database branching.
+
+ - Design and build automated CI/CD pipelines, GitOps release workflows, and internal developer tooling for core stateful services.
+
+ - Implement strict pod-level security boundaries, egress filtering, RBAC restrictions, and automated role-sanitization workflows.
+
+ - Establish deep observability, metrics, and automated failure recovery across custom Kubernetes controllers and sidecars.
+
+ - Build and maintain Bring-Your-Own-Cloud (BYOC) deployment architectures while collaborating closely with key enterprise customers.
+
+ - Debug complex distributed systems issues spanning storage nodes, kernel modules, Cilium networking, and PostgreSQL engine internals.
+
+ - Participate in on-call rotations, incident post-mortems, and capacity planning across global multi-cloud cells (AWS, GCP, Azure).
+
+
+WHAT YOU BRING
+
+ - 5+ years of software or platform engineering experience with strong proficiency in Go, C, or Rust.
+
+ - Experience operating large-scale, distributed stateful systems on AWS, GCP, or Azure.
+
+ - Strong background in Linux storage primitives (ZFS, LVM, NVMe-oF, EBS), filesystem copy-on-write (CoW) mechanics, and block storage architectures.
+
+ - Solid foundation in Linux container security (seccomp, AppArmor, eBPF/Tetragon) and multi-tenant isolation patterns.
+
+ - Demonstrated hands-on experience building Kubernetes controllers/operators, Custom Resource Definitions (CRDs), and sidecars.
+
+ - Proven track record managing infrastructure-as-code and GitOps deployments in production.
+
+
+NICE TO HAVE
+
+ - Direct experience with CloudNativePG (CNPG) operator internals or writing custom CNPG-I plugins.
+
+ - Deep knowledge of PostgreSQL internals and operations, including write-ahead logging (WAL), streaming replication, and backup toolchains (WAL-G, pgBackRest).
+
+ - Familiarity with Cilium eBPF networking, IPAM, and Pod Security Admission policies.
+
+ - Prior experience building developer platforms with instant database branching or scale-to-zero capabilities.
+
+ - Hands-on experience with Terraform and/or ArgoCD.
+
+ - Open-source contributions, technical writing, conference speaking, or early-stage startup experience.
+
+
+WHY THIS ROLE
+
+ - Solve cutting-edge storage and Kubernetes engineering problems behind high-velocity database branching.
+
+ - Build core infrastructure that directly powers thousands of modern developer workflows and AI coding agents.
+
+ - Join a deeply technical platform team building world-class database technology at ClickHouse scale.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

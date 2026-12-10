@@ -1,0 +1,82 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+
+
+As a Senior Data Scientist on the Decision Sciences team, you will play a crucial role in driving data-driven decision-making for our clients, including development and application of media measurement methodologies and analytic solutions using LiveRamp’s suite of products.
+
+
+
+This role combines technical proficiency with strategic client engagement, requiring you to be innovative yet logical in applying statistical methods and analytical solutions.  You will lead analytic engagements working directly with our most complex clients and datasets.  This includes leading data discovery sessions to understand our customer’s business needs and translating those needs into specific analytic requirements. You will develop analytical models to inform audience strategy and define measurement frameworks.  You will leverage your consultative, analytical and technical skills to deliver thoughtful insights that inform client business decisions.
+
+
+
+To be successful, you should be data-curious, consultative, have a strong grasp of media measurement and statistical methods, and be eager to dive into technical and analytical detail.  You should be an avid problem solver and embrace new and evolving data tools.
+
+
+
+You will:
+
+ - Lead data discovery sessions with clients to understand their business needs and translate those needs into specific analysis requirements
+
+ - Provide consultation and advisory support to clients and internal teams on audience strategy, experimental design, data requirements gathering, and post-campaign measurement using statistical and mathematical concepts to drive business solutions and actionable recommendations
+
+ - Leverage your deep technical expertise to work with billions of rows of data, generating consistently accurate and statistically sound actionable insights
+
+ - Create compelling presentations and effectively communicate complex analytical concepts to business and technical audiences
+
+ - Build up a strong understanding and expert knowledge of the various data sources brought together for data enrichment and collaboration
+
+ - Advise clients on how to creatively leverage this rich data asset for their respective insight, segmentation, measurement, and activation needs
+
+ - Engage with Engineering and Product teams to provide input into the data science product roadmap based on client requirements and feedback
+
+ - Collaborate with Product teams on development of training material and best practices
+
+ - Provide mentorship and guidance to junior team members
+
+
+
+About you:
+
+ - Master’s degree in Math, Statistics, Predictive Analytics or other quantitative discipline
+
+ - 7+ years of relevant experience within digital adtech or professional services in an analytics function
+
+ - Hands-on fluency in performing data and statistical analysis using SQL, Python, PySpark, and/or BigQuery
+
+ - Hands-on fluency with data visualization tools such as Tableau, Looker and/or others
+
+ - Strong proficiency in campaign test design and measurement, media optimization, statistical modeling and segmentation in a data science or analytic consulting role
+
+ - Strong quantitative and research skills with proven ability to tell data driven stories and articulate strategic business and marketing recommendations
+
+ - Attention to detail and time management, producing high quality, client-ready analytic deliverables across multiple projects and client engagements
+
+ - Proficient in integrating multiple data sources (1st-party, 3rd-party, media activity) and utilizing creative analytical approaches to answer client audience insight or campaign performance questions
+
+ - Excel at working in ambiguous environments in a consultative/advisory manner with clients
+
+
+
+Preferred Skills:
+
+ - Action-oriented - Be a self starter who takes on new challenges with enthusiasm and takes action with minimal guidance
+
+ - Critical thinking – Capable of discerning the unasked questions and enthusiasm for translating data into actionable insight relevant to marketing program objectives
+
+ - Entrepreneurial - Actively collaborates across functional areas to fulfill client requirements
+
+ - Willingness and desire to learn and adopt new skills - both technical and non-technical - in order to craft and deliver the best solutions
+
+
+
+
+The approximate annual base compensation range is $154,000 to $196,500. The actual offer, reflecting the total compensation package and benefits, will be determined by a number of factors including the applicant's experience, knowledge, skills, and abilities, geography, as well as internal equity among our team.
+
+
+
+
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.
