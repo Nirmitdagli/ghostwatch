@@ -1,0 +1,260 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE
+
+Ramp is building a broader platform for finance teams. As the product grows, customers have more choices, more questions, and more ways to compare us with the status quo and other providers. We need a competitive intelligence function that helps the company understand those choices early, explain Ramp’s advantage clearly, and move faster when new products come to market.
+
+As Head of Competitive Intelligence, you will lead and grow the Competitive Intelligence team. You will turn what we learn from the market, customers, products, and live deals into clear recommendations for Product, Product Marketing, Sales, Enablement, and senior leaders.
+
+Much of this role is about helping Ramp make strong decisions before a seller is in a live competitive deal. You will decide where the team should focus, build a reliable view of what competitors and customers are doing, shape positioning and seller guidance, and bring useful insights into product and go-to-market planning. You will also keep a close connection to the field through selected deal support.
+
+You will be measured by the quality and reach of the systems you build, the usefulness and consistency of the insights you deliver, and your ability to help Ramp bring new products to market faster and more effectively.
+
+
+
+
+WHAT YOU’LL DO
+
+
+1. SET THE TEAM’S PRIORITIES & BUILD A CLEAR VIEW OF THE MARKET
+
+ - Decide which competitors, alternatives, customer decision situations, and product areas deserve the team’s attention.
+
+ - Use market, product, customer, and deal evidence to decide where Ramp should compete directly and where it should change the customer’s frame of reference.
+
+ - Track important changes in competitor products, messages, pricing, partnerships, and market direction, then explain what they mean for Ramp.
+
+ - Build clear ways to prioritize work so the team focuses on questions that can change a product, go-to-market, or commercial decision.
+
+ - Keep senior leaders and cross-functional partners informed through a steady, proactive drumbeat of concise insights and recommendations.
+
+
+2. BUILD A TRUSTED SOURCE OF COMPETITIVE & CUSTOMER TRUTH
+
+ - Develop a hands-on view of competitor products, customer workflows, buyer language, and live deal dynamics.
+
+ - Use a mix of product research, customer and seller conversations, call and deal analysis, win/loss work, and market signals to test what is true.
+
+ - Make it easy for teams across Ramp to contribute useful competitive evidence and find approved, current insights when needed.
+
+ - Separate what evidence says from the team’s interpretation, state confidence clearly, and revise conclusions when new facts emerge.
+
+ - Build a strong feedback loop between field learning and upstream Product, Product Marketing, and GTM decisions.
+
+
+3. TURN INSIGHT INTO CLEAR POSITIONING & SELLER HELP
+
+ - Work with Product Marketing and Enablement to turn competitive learning into clear customer reasons to choose Ramp.
+
+ - Create practical guidance for sellers: where to lead, what to ask, what proof to use, which trade-offs matter, and how to respond to credible competitor strengths.
+
+ - Help teams avoid generic feature comparisons and focus instead on the customer’s work, decision criteria, and desired outcome.
+
+ - Test messaging and competitive plays with the field, learn where they help or fall short, and improve them based on real use.
+
+ - Provide focused support for selected high-value competitive deals and capture learning so it improves the broader system.
+
+
+4. HELP RAMP BRING NEW PRODUCTS TO MARKET FASTER
+
+ - Partner with Product and Product Marketing early in the launch process to surface customer alternatives, competitor claims, proof gaps, and likely objections.
+
+ - Bring competitive context into decisions about product positioning, packaging, launch readiness, and field preparation.
+
+ - Give teams a simple way to pressure-test assumptions before a launch reaches the market.
+
+ - Identify questions that slow commercialization and run research needed to answer them quickly.
+
+ - Help turn early customer and field feedback into timely improvements to product and GTM plans.
+
+
+5. BUILD AI-POWERED SYSTEMS THAT MAKE CI FASTER & BETTER
+
+ - Build or lead the build of AI-supported workflows for tracking market changes, finding evidence, supporting research, monitoring product claims, spotting patterns in deals, keeping content current, and reporting insights.
+
+ - Set clear human-review and quality-check steps so AI-supported outputs are accurate, useful, and safe to use.
+
+ - Reduce manual work and repeated research so the team can spend more time on judgment, customer understanding, and important decisions.
+
+ - Create systems that grow with the team and make competitive intelligence easier to use across Ramp.
+
+
+6. LEAD & GROW THE COMPETITIVE INTELLIGENCE TEAM
+
+ - Manage and develop the Competitive Intelligence team with clear goals, thoughtful feedback, and high standards for research, writing, and judgment.
+
+ - Establish simple team routines for setting priorities, reviewing evidence, sharing insights, and following through on decisions.
+
+ - Build strong working relationships across Product, Product Marketing, Sales, Enablement, and senior leadership.
+
+ - Make it clear when and how partners should involve Competitive Intelligence, what they can expect from the team, and who owns the next step.
+
+ - Build a team that is curious, direct, commercially minded, and motivated by helping Ramp win.
+
+
+
+
+WHAT WE’RE LOOKING FOR
+
+ - Prioritization Mastery: You know how to choose where to focus. You can look across a crowded market and identify the few questions, competitors, and customer decisions that deserve real attention.
+
+ - Ground-Truth Orientation: You are comfortable learning products hands-on, listening to customers and sellers, studying deals, and looking for evidence that challenges initial assumptions rather than relying solely on analyst reports or anecdotes.
+
+ - Actionable Synthesis: You turn messy facts into clear, decisive recommendations. Your writing helps executives make decisions and helps sellers have better customer conversations.
+
+ - Credible Positioning: You understand modern competitive positioning—showing why a customer should choose a different path without resorting to feature dumps or superficial comparisons.
+
+ - Empowering Leadership: You bring people together around shared decisions, build simple routines that keep work moving, and develop a team without becoming a single-point bottleneck.
+
+ - AI-Native Mindset: You have used AI and automation to make real business processes faster, more reliable, or easier to scale, with a clear understanding of quality checks and human review steps.
+
+ - Outcome Focus: You measure success by decisions improved, field behavior changed, and faster, more effective product launches—not by report volume or pageviews.
+
+
+
+
+QUALIFICATIONS & EXPERIENCE
+
+
+
+
+REQUIRED EXPERIENCE
+
+ - Proven experience in a commercial, market, product, or strategy role using customer, market, or deal evidence to shape decisions and drive business results.
+
+ - Strong written and verbal communication skills, with the ability to explain complex information clearly to both senior leaders and frontline teams.
+
+ - Sound judgment, curiosity, and a track record of taking ownership in ambiguous environments.
+
+
+
+
+NICE TO HAVE
+
+ - Prior competitive intelligence experience in B2B software, fintech, payments, or a related industry.
+
+ - Experience managing or developing a team.
+
+ - Experience in a quota-carrying sales, growth, product marketing, strategy, or consulting role.
+
+ - Experience researching and comparing B2B software products firsthand.
+
+ - Experience building AI-powered workflows, agents, or automation for research, go-to-market, or commercial operations.
+
+ - Experience supporting product launches, positioning, packaging, or GTM strategy.
+
+ - Experience building win/loss, market-research, or field-intelligence programs.
+
+
+
+
+WHY THIS ROLE, WHY NOW
+
+Competitive intelligence is becoming a central driver of how Ramp builds and brings products to market. The company needs a team that can move quickly from a market signal or customer pattern to a well-supported recommendation, then help cross-functional teams act on it.
+
+
+
+You will have the opportunity to build this function from the ground up: shaping the team, systems, working relationships, and habits that integrate competitive learning into Ramp's core operating rhythm. Your work will directly enable leaders to see market shifts sooner, empower product teams to make better strategic choices, and give the field high clarity and confidence in every customer conversation.
+
+
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

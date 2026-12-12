@@ -1,0 +1,90 @@
+ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike. You'll own core areas of the first-time user experience and drive activation, with a focus on identifying and removing friction across the new-user journey. You want to build for a future where the agentic experience rivals the human one.
+
+This is a hands-on product role: you'll own day-to-day prioritization and delivery for growth initiatives, turning customer feedback, data, and business goals into a clear backlog and shipped improvements. You'll partner with the Growth lead on direction and make the decisions needed to keep work moving. Success is measured in metrics moved, not features shipped.
+
+You'll work closely with Growth Engineers, design, and data science, partner with Unified Console and app teams (including Observability, Agents, and Postgres) on shared product surfaces, and work cross-functionally with marketing, finance, docs, sales, product, and engineering.
+
+You Will:
+
+ - Own core areas of the first-time experience from signup to first value, whether a human clicks through the console or an agent provisions through a CLI or MCP server, and improve activation for both.
+
+ - Own the growth backlog: triage incoming requests, lead backlog refinement, and prioritize based on user impact, business value, engineering effort, and dependencies.
+
+ - Go from idea to shipped fast: prototype to test ideas before committing engineering time, write crisp specs when they're needed, and partner with engineers to ship in small, measurable increments.
+
+ - Drive delivery with engineering and design: resolve open product questions, coordinate dependencies across teams, validate the experience before launch, and follow through on results.
+
+ - Close the gap between what we market and what the product looks like, working with marketing and docs so what users hear matches what they find.
+
+ - Help develop growth strategy across multiple solution areas (including Observability, Agents, and Postgres) to drive LTV and multi-product growth.
+
+ - Shape the human experience with design (first-run flows, empty states, navigation, upgrade paths) with a high bar for clarity.
+
+ - Define the agentic experience (AI-assisted onboarding, in-product agents, MCP and CLI-driven setup flows, agent-friendly docs) so agents can discover, set up, and get value from ClickHouse without a human in the loop.
+
+ - Measure the impact of what you ship on acquisition, activation, adoption, and monetization, using experiments where they're the right tool.
+
+You Bring:
+
+ - Product management experience on a growth, PLG, or self-serve product.
+
+ - A genuine passion for agentic experiences: you understand how agents discover, onboard to, and use technical products, and have strong opinions on what makes great human UX and great agent AX.
+
+ - A track record of improving activation or other funnel metrics.
+
+ - Demonstrated ability to independently take ambiguous problems from discovery through launch: defining scope, writing actionable requirements, making prioritization tradeoffs, and working closely with engineers to deliver measurable results.
+
+ - Experience shaping onboarding and first-run flows for technical users.
+
+ - Strong SQL: you query your own product data and build your own funnels and cohorts.
+
+ - AI-fluent: you use AI in your everyday product management workflow and are constantly testing and adopting new AI tools.
+
+ - Technical fluency to partner closely with engineers on scoping, APIs, and event instrumentation.
+
+ - Excellent communication skills. You'll work daily with engineering, design, data science, marketing, finance, docs, and sales.
+
+ - Driven and high-ownership: you don't wait for permission to go find the answer.
+
+Bonus Points:
+
+ - Experience at a successful PLG company, ideally in databases or broader data infrastructure, where the audience is developers and data teams.
+
+ - Experience with experimentation tools (e.g. GrowthBook, Optimizely, LaunchDarkly) and product analytics instrumentation.
+
+ - You've owned both polished UI and agentic or AI-assisted product experiences (not just prototypes).
+
+ - Experience with ClickHouse or other data-intensive/analytics products.
+
+ - Experience with open-source or developer-focused products and communities.
+
+ - Experience with usage-based monetization, trial-to-paid conversion, or tier upgrade flows.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

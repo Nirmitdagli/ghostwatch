@@ -1,0 +1,165 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+About the Role
+
+Integrations are core to Ramp's product, and every one depends on a partner. Before Engineering can build, someone has to get Ramp into the partner's program, secure sandbox and API access, get our app through the partner's reviews, and build the relationship. You'll make sure that access is in place before Engineering needs it, so partner processes never set the pace of what Ramp ships.
+
+This is a true ownership role. You'll own the partner side of several integrations on our priority lists, from first contact to ready-to-build, across ERPs, AI and platform connectors, and procurement. You'll work across Product, Engineering, AI Operations, Procurement and our Strategic Partnerships team, with high visibility and exposure to how the whole business runs.
+
+No two partners work the same way, and few have a ready-made path for what we need. One has no sandbox to offer, another keeps its newest API in a closed beta, and the person who can say yes is rarely the first one you meet. You'll work out what Engineering needs and why, find the people who can make it happen, and bring back clear options: what we can build on today and what is worth holding out for. Customer demand and Ramp's wider relationship with each partner give them a reason to move, and you'll use both to keep integrations on our pace. You're measured on how quickly partners move from first outreach to ready-to-build, and on keeping integrations ready ahead of Engineering capacity.
+
+What You'll Do
+
+ - Own the partner side of every integration on the priority lists, from first contact to ready-to-build, creating a system and framework the whole company trusts
+
+ - Prioritize integrations with each product team by customer demand and start partner conversations before customers ask
+
+ - Build the relationship with each partner: find the people who can say yes, earn their trust and become their first call at Ramp
+
+ - Get Engineering what it needs to build: secure the right API, sandbox and beta access for each integration, including through a shared customer when a partner requires one
+
+ - Get Ramp approved: lead partner program applications, app and security reviews and certifications, and turn feedback around fast
+
+ - Set the pace with every partner in flight. When one stalls, find another route and escalate on clear triggers, with executive outreach as the last resort
+
+ - Work with Strategic Partnerships on partner agreements, so commercial terms and access move forward together
+
+ - Stay accountable after launch: catch partner changes, re-reviews and new requirements early and bring them to the product team before they affect customers
+
+ - Use AI and automation to cut repetitive work and keep improving how Ramp works with partners
+
+What You Need
+
+ - 2+ years in partnerships, partner operations, technical program management, solutions or implementation at a B2B software, fintech or developer platform company
+
+ - Hands-on experience working through other companies' partner processes: program applications, sandbox and API access requests, marketplace submissions and security reviews. You know where these requests stall
+
+ - A track record of getting unstuck: when a partner goes quiet, you find another contact
+
+ - You build trusted working relationships quickly, with partner contacts and with Product and Engineering, and you keep them strong when you have to push
+
+ - Fluency with APIs, OAuth and sandboxes. You come in with a deep understanding of how these processes work: you can scope what Engineering needs from a partner, read developer docs, hold your own with a partner's developers, and turn a technical blocker into a clear partner ask. You don't need to code
+
+ - You get documentation right the first time: security questionnaires, app review submissions and certification paperwork
+
+ - You work across Product, Engineering and partner teams without direct authority, and you know when to push on your own and when to escalate
+
+ - Clear, concise writing, reliable follow-through and a tracker people trust
+
+ - Comfort running dozens of threads at once and ranking them by what unblocks Engineering first
+
+ - You use AI every day in your work
+
+Nice-to-Haves
+
+ - Architectural understanding and experience explaining technical concepts to non-technical partners
+
+ - Experience with ERP or accounting system integrations, such as Sage, SAP, NetSuite or vertical ERPs
+
+ - Experience getting apps approved in marketplaces and directories, such as Salesforce AppExchange or the Google Workspace Marketplace
+
+ - Relationships with partner teams at ERPs, workplace software companies or large suppliers
+
+ - Familiarity with MCP servers and AI agent connectors
+
+ - Experience with procurement punchouts (cXML) or supplier enablement
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice
