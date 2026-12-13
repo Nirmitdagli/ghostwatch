@@ -1,7 +1,7 @@
 # ghostwatch
 
 **Reads 12 companies' public job boards every day and flags dead postings, with the evidence for each.**
-<!-- stats:tldr -->On the 2026-12-12 scan: 2,427 open postings, 25 open two years or more, Glean's oldest open for 1,709 days.<!-- /stats:tldr -->
+<!-- stats:tldr -->On the 2026-12-13 scan: 2,429 open postings, 24 open two years or more, Glean's oldest open for 1,710 days.<!-- /stats:tldr -->
 Built by Nirmit Dagli with an AI coding assistant, and recalibrated each round against live data.
 
 **Live report:** https://nirmitdagli.github.io/ghostwatch/ (rebuilt every morning, so its numbers move day to day)
@@ -31,17 +31,17 @@ It has two jobs:
 
 Standard library only (Python 3.9+). No ML model: the rules are in `ghostwatch/signals.py`.
 
-## What it found (latest scan: <!-- stats:scan -->2026-12-12<!-- /stats:scan -->)
+## What it found (latest scan: <!-- stats:scan -->2026-12-13<!-- /stats:scan -->)
 
 <!-- stats:findings -->
-12 companies, 2,427 open postings. Every count here and on the live page is a count of postings: a role listed in two cities is two postings.
+12 companies, 2,429 open postings. Every count here and on the live page is a count of postings: a role listed in two cities is two postings.
 
 | Verdict | Count | What it means |
 |---|---|---|
-| Likely ghost | 7 | Evidence beyond age: talent-pool wording, reposts or quiet edits (MongoDB, OpenAI; 2 of them describe themselves as a talent pool) |
-| Evergreen | 25 | Open 730+ days; 9 of them three years or more. Oldest: Glean, 1,709 days, 15x the company's typical posting (4 roles published the same day, 2022-04-08) |
-| Going stale | 142 | Several times older than both the company's and the team's typical posting |
-| OK | 2,253 |  |
+| Likely ghost | 11 | Evidence beyond age: talent-pool wording, reposts or quiet edits (Glean, MongoDB, OpenAI; 2 of them describe themselves as a talent pool) |
+| Evergreen | 24 | Open 730+ days; 8 of them three years or more. Oldest: Glean, 1,710 days, 15x the company's typical posting (3 roles published the same day, 2022-04-08) |
+| Going stale | 145 | Several times older than both the company's and the team's typical posting |
+| OK | 2,249 |  |
 
 Pay transparency, for postings in places with a pay-range law (CA, NY, CO, WA, IL and others): 6 of 12 companies list a range on every one. Lowest: ClickHouse at 78% (4 of 18 such postings without one).
 <!-- /stats:findings -->
