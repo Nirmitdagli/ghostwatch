@@ -1,0 +1,67 @@
+ABOUT THE ROLE
+
+
+
+OpenAI’s Delivery team builds and operates the software that rolls out product and infrastructure changes across hundreds of Kubernetes clusters around the world. Our goal is to make the safest path to production the fastest one.
+
+
+
+We’re building toward agentic delivery, where an agent can test a change in isolation, roll it out gradually, and use evidence from production to decide when to proceed, roll back, or ask for help.
+
+You bring deep, hands-on experience building and operating distributed systems at scale. You’re excited about AI engineering and constantly experimenting with new ways to build, test, and ship software with agents.
+
+
+
+What you might work on
+
+ 
+
+ - Build and scale OpenAI’s deployment stack to handle an order of magnitude more releases across hundreds of Kubernetes clusters.
+
+ - Define the technical roadmap for OpenAI’s delivery stack. Set targets for deployment latency and throughput, and lead the architectural changes needed to meet them.
+
+ - Build change-aware delivery systems. Teach agents to use the code change and its dependencies to decide what to test, how quickly to roll out, and which metrics to watch.
+
+ - Make spinning up an isolated, production-like environment as easy as creating a branch, so engineers and agents can test changes across services before merging.
+
+ - Improve resilience and fault tolerance by making long-running rollouts safe to pause and resume without repeating work.
+
+
+
+Our technology stack
+
+Kubernetes, Python, FastAPI, Terraform, Argo CD, and Flux.
+
+
+
+You might thrive in this role if you
+
+ - Have at least 7 years of professional software engineering experience and have led the design, implementation, and operation of distributed systems that multiple teams rely on.
+
+ - Write production code in Python, Go, or Rust. You’re as comfortable implementing the hardest parts of a system as you are designing it.
+
+ - Have hands-on experience building and operating Kubernetes infrastructure at scale. You might have managed cluster upgrades, built deployment controllers, or orchestrated rollouts across a fleet.
+
+ - Build with AI agents every day. You test new capabilities on hard engineering problems, turn promising experiments into workflows your team relies on, and measure how they improve speed and quality.
+
+ - Sweat the details of reliability. You test how systems behave at peak load and make sure the signals you use to judge a rollout reflect what users actually experience.
+
+
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. 
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. 
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.
+
+OpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.

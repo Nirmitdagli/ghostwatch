@@ -1,0 +1,66 @@
+ABOUT THE TEAM:
+
+OpenAI’s Hardware organization develops AI-native silicon and system-level solutions for the unique demands of advanced AI workloads. Building on efforts like Jalapeño, the team is developing future generations of AI-native silicon and tightly integrated systems to power the next generation of frontier models. By co-designing chips, systems, tools, and methodologies, the team helps deliver faster, more efficient, and production-ready hardware for OpenAI’s supercomputing platform.
+
+
+ABOUT THE ROLE:
+
+We’re looking for an Advanced Manufacturing Technology Lead to develop the processes and equipment that will enable next-generation AI compute trays and racks. You will own the manufacturing technology roadmap, anticipate what future architectures will require, and start developing critical capabilities before product designs are locked.
+
+This is a hands-on technical leadership role spanning early experiments, tooling and process development, pilot-line validation, and transfer to new product introduction (NPI) teams. You’ll partner with mechanical, thermal, electrical, and test engineers, equipment suppliers, and contract manufacturers to translate new manufacturing capabilities into practical design requirements and repeatable production processes.
+
+
+IN THIS ROLE, YOU WILL:
+
+ - Own the manufacturing technology roadmap for next-generation compute trays and racks, identifying capability gaps and prioritizing development around future architecture needs.
+
+ - Partner with mechanical, thermal, electrical, and test engineering to turn early experiments into design requirements for assembly access, tolerances, serviceability, and in-line test.
+
+ - Prototype and validate methods for precision assembly, automated fastening and handling, liquid-cooling integration and leak testing, and fiber routing and inspection.
+
+ - Lead tooling and process development with equipment suppliers and contract manufacturers, using pilot builds to establish process windows and prove capability.
+
+ - Define qualification criteria for yield, repeatability, reliability, cycle time, and cost, then transfer validated tooling, process controls, and supporting documentation to NPI teams.
+
+ - Serve as a technical lead for advanced tray and rack manufacturing, mentoring engineers and reviewing tooling and process designs.
+
+ - Lead cross-functional troubleshooting of complex assembly, cooling, and interconnect issues, translating root-cause findings into reusable design guidance and process controls.
+
+
+YOU MIGHT THRIVE IN THIS ROLE IF YOU:
+
+ - Have developed and qualified manufacturing processes and equipment for complex hardware assemblies, taking concepts from experiments through pilot validation and production transfer.
+
+ - Bring deep expertise in precision assembly, tooling, fixturing, tolerances, and automation, with a practical understanding of how product design affects process capability.
+
+ - Use structured experiments, measurement-system analysis, and process data to establish process windows, verify repeatability, and make qualification decisions.
+
+ - Can translate emerging product requirements into a manufacturing technology roadmap and make clear tradeoffs across technical risk, development time, quality, throughput, and cost.
+
+ - Have worked directly with equipment suppliers and contract manufacturers to develop tooling, resolve technical issues, and transfer robust processes.
+
+ - Lead through technical judgment and collaboration, with experience mentoring engineers and working across mechanical, thermal, electrical, and test disciplines.
+
+ - Bring relevant experience in liquid-cooling assembly and leak testing, fiber handling and inspection, or high-density compute tray and rack integration. Depth in one or more of these areas is especially valuable.
+
+To comply with U.S. export control laws and regulations, candidates for this role may need to meet certain legal status requirements as provided in those laws and regulations.
+
+
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. 
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. 
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.
+
+OpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.

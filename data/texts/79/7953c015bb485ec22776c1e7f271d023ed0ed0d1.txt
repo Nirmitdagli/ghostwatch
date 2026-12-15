@@ -1,0 +1,161 @@
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+
+
+
+ABOUT THE ROLE 
+
+Ramp is looking for a Senior Accountant to join our Finance team. In this role, you will report to the Revenue Accounting Manager and work closely with other members of the Finance team. This role will focus on product accounting for Ramp's Card and Travel products, from revenue recognition to gross margin, and related balance sheet accounts. You will be a key member of the accounting close process, preparing journal entries and account reconciliations, build subledgers that scale with billions of dollars of volume leveraging the latest and greatest AI tools, and helping the Finance, Product, and leadership teams understand financial results. The ideal candidate combines strong attention to detail with sound judgment, takes ownership of their work, and communicates clearly in a fast-paced environment.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Own assigned Card and Travel month-end close activities, including preparing journal entries, maintaining and reconciling general ledger accounts, coordinating required inputs, and communicating progress and risks to deadlines.
+
+ - Prepare monthly financial analyses and ad hoc reports, including investigating and explaining account movements and reconciliation differences.
+
+ - Contribute to accounting policies, process improvements, and financial controls for Card and Travel activity, including identifying opportunities to make recurring work more accurate and efficient.
+
+ - Collaborate with FP&A to monitor the budget and prepare the budget vs actuals monthly flux completed as part of month end close.
+
+ - Participate in other ad hoc projects, system integrations, partnering with Finance, Engineering, and other teams to understand transaction flows to build scalable tooling to meet business and accounting requirements.
+
+ - Work closely with the team to ensure policies and procedures comply with professional standards and audit and regulatory requirements.
+
+
+
+
+WHAT YOU NEED
+
+ - Bachelor’s degree in Accounting.
+
+ - 4+ years of experience in Accounting.
+
+ - Working knowledge of US GAAP and international accounting standards.
+
+ - Excellent written and verbal communication, including the ability to manage competing priorities, identify dependencies, and raise risks or questions early with a clear proposed next step.
+
+ - Extreme attention to detail and high regard for precision.
+
+ - Experience preparing account reconciliations and journal entries, investigating differences using supporting data, and documenting conclusions for review.
+
+
+
+
+NICE-TO-HAVES
+
+ - Big 4 experience or valuable accounting experience with high-growth companies.
+
+ - CPA or other accounting designation.
+
+ - Experience with revenue recognition, product or revenue accounting, or auditing related revenue and balance sheet accounts, particularly in fintech, payments, or card programs.
+
+ - Exposure to accounting for card receivables, interchange, processor or network fees, rewards and breakage estimates, or related settlement and reserve balances.
+
+ - Experience in high-growth startups and/or high-growth technology companies.
+
+ - Experience with Netsuite, FloQast, Ramp.
+
+ - Experience automating manual accounting processes and tasks.
+
+ - Experience using AI or other tools to analyze data or improve accounting workflows, with appropriate validation of outputs and supporting evidence.
+
+
+
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+
+
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+   
+   
+
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+
+
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+
+
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+ 
+
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+ 
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+ 
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

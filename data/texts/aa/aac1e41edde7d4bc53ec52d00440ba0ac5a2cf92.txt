@@ -1,0 +1,78 @@
+LiveRamp is shaping the future of responsible data collaboration between the world’s leading brands, retailers, financial services providers, and healthcare innovators. As consumers embrace new AI-driven experiences, the LiveRamp data collaboration network exponentially expands the breadth and accuracy of the data on which marketing AI capabilities operate, powering deeper customer insight and measurable performance on a global scale. LiveRamp is headquartered in San Francisco, California, with offices worldwide. Learn more at LiveRamp.com http://LiveRamp.com.
+
+
+
+This is a player-coach role for an engineer who wants to lead a team without giving up the technical work. You will lead a team of five or more engineers building LiveRamp Marketplace, splitting your time roughly evenly between hands-on engineering and growing the people around you. You will own both what the team builds and how well they build it.
+
+
+
+Your team:
+
+The Marketplace engineering team builds the platform where data providers publish data and analytics products, and where brands, agencies, and platforms find, license, and activate them. The team owns the experience end to end: seller listings and pricing, search and discovery, licensing workflows, and the APIs that let partners build on Marketplace.
+
+
+
+The problems sit where distributed systems meet commerce and privacy. How do you make thousands of data products easy to search and compare? How do you enforce permissions and licensing terms across every downstream activation? How do you use AI to help a buyer find the right data in seconds? The team works with product, design, privacy, and customer-facing teams across a distributed group of engineers, and ships to some of the largest brands and data providers in the industry.
+
+
+
+
+YOU WILL:
+
+ - Lead and grow a team of five or more engineers building the services, APIs, and experiences that let customers discover, evaluate, license, and activate data and analytics products.
+
+ - Stay hands-on: write and review code in the hardest parts of the system, lead design reviews, and set the bar for quality and operational readiness.
+
+ - Shape the roadmap with product, turning customer needs and technical investments into a plan the team can deliver each quarter.
+
+ - Staff the team with the right mix of skills and seniority, and help engineers find the work where they can have the most impact.
+
+ - Give direct, regular feedback, coach each engineer on their next step, and address performance issues early.
+
+ - Work with partner teams across the data collaboration platform so dependencies are clear and work doesn't stall at team boundaries.
+
+
+
+
+ABOUT YOU:
+
+ - You have led engineers as a tech lead manager, engineering manager, or tech lead with people responsibilities, and you still want to write code.
+
+ - You have designed and shipped production distributed systems, APIs, or data platforms, and you can lead technical decisions that span several services.
+
+ - You have grown engineers: people on your teams have been promoted, taken on bigger scope, or become leads themselves.
+
+ - You give direct feedback, have hard conversations early, and build teams people want to stay on.
+
+ - You work well with product partners, push back with data when a plan doesn't add up, and explain technical tradeoffs clearly to non-technical stakeholders.
+
+ - You keep a team focused on a few priorities and delivering on time, even when requirements are still changing.
+
+ - Bachelor's in Computer Science, Engineering, or a related field.
+
+
+
+
+PREFERRED SKILLS:
+
+ - Building marketplaces, e-commerce, catalogs, or other two-sided platforms with listings, pricing, and licensing.
+
+ - Search, discovery, or recommendation systems, including AI-assisted search.
+
+ - Ad tech, data collaboration, identity, clean rooms, or privacy technology.
+
+ - Cloud data warehouses, event-driven architectures, and containerized services on a public cloud.
+
+ - Leading a team distributed across time zones.
+
+ - Hiring engineers and improving how a team interviews.
+
+
+
+The approximate annual base compensation range is $156,500 to $235,000. The actual offer, reflecting the total compensation package and benefits, will be determined by a number of factors including the applicant's experience, knowledge, skills, and abilities, geography, as well as internal equity among our team.
+
+
+
+We use automated decision systems (ADS) as part of our recruitment and hiring process. If you require an accommodation or believe that the use of an ADS may create a barrier to your application or participation in the hiring process due to a disability or other protected characteristic, please let us know. We are committed to providing reasonable accommodations and ensuring an equitable hiring experience for all candidates.
+
+To all recruitment agencies: LiveRamp does not accept agency resumes. Please do not forward resumes to our jobs alias, LiveRamp employees or any other company location. LiveRamp is not responsible for any fees related to unsolicited resumes.

@@ -1,0 +1,62 @@
+ABOUT THE TEAM
+
+Safety Research at OpenAI works to ensure that our most capable models can be deployed safely. The Safety Training team builds high-quality realistic evaluations and uses post-training to measure and ensure that our models behave safely in realistic deployment scenarios.
+
+The Frontier Risks and Robustness team is a pod in Safety Training that is especially focused on frontier risks and model robustness. We focus on areas where model misuse could cause significant harm, including cybersecurity, biology, violent activity, and many other emerging risks. Our goal is to develop approaches that generalize across domains and scale with increasingly capable models. We work closely with domain experts and the core post-training team to bring advances in safety research into OpenAI’s frontier models.
+
+
+ABOUT THE ROLE
+
+You’ll work directly on the research and large-scale training runs that shape the behavior of OpenAI’s frontier models. You’ll develop new post-training techniques to help models make sound judgments in complex, ambiguous, and adversarial situations while remaining useful to people doing legitimate work.
+
+One of the hardest problems in this space is teaching models to handle situations they rarely encounter during training. How do we generate realistic examples of high-stakes scenarios? How do we teach models to recognize when subtle changes in context should change their behavior? And how do we know whether those improvements will hold in unfamiliar settings?
+
+We’re looking for researchers and engineers who are excited to tackle these questions through hands-on experimentation. We’re particularly interested in candidates with strong LLM post-training background who want to apply that expertise to making frontier models robustly safe and aligned. While prior safety experience is preferred, it is certainly not required to succeed in this role and we encourage strong candidates to apply even if they have not worked on safety before.
+
+
+IN THIS ROLE, YOU WILL:
+
+ - Research and develop post-training algorithms that improve model robustness across a range of frontier and emerging risks.
+
+ - Build synthetic data pipelines and simulated environments that capture realistic interactions between users, models, and the world in high-stakes scenarios.
+
+ - Develop scalable oversight methods and training signals that help models learn appropriate behavior in complex situations.
+
+ - Work with domain experts to identify potential risks, design challenging evaluations, and understand where and why models fail.
+
+ - Analyze model behavior to distinguish genuine improvements in robustness from models learning shortcuts that perform well on evaluations.
+
+ - Partner with the core post-training team to bring promising research into large-scale training runs.
+
+
+YOU MIGHT THRIVE IN THIS ROLE IF YOU:
+
+ - Have hands-on experience with post-training, reinforcement learning, or fine-tuning LLMs.
+
+ - Enjoy working closely with domain experts to solve problems in frontier and emerging risk areas that span multiple disciplines.
+
+ - Are interested in how models generalize to unfamiliar situations.
+
+ - Have strong research instincts and enjoy turning open-ended questions into experiments, analyzing results, and using what you learn to guide the next training run.
+
+ - Are motivated to make increasingly capable AI systems safe and beneficial, whether you’ve worked on AI safety before or are coming to the field for the first time.
+
+
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. 
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. 
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.
+
+OpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.
