@@ -1,0 +1,124 @@
+Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.
+
+
+
+WHY REPLIT?
+
+More than 60 million people use Replit to turn ideas into real, working software. We started by teaching people to code, then helped developers build and ship apps faster. Today, we are building an agentic creation platform that gives every person and every business the ability to create production software — with or without code. From solo builders and founders to product, operations, and engineering teams at global enterprises, people rely on Replit Agent, hosted cloud infrastructure, databases, and native integrations to go from idea to live application in minutes.
+
+We are building a generational company headquartered in Foster City, with offices in New York, London, and Salt Lake City. We use Replit to build Replit across every team, and we hire people who think clearly, move decisively, and care deeply about craft and real-world impact. Our culture is built on high agency, low-ego collaboration, and shipping work that holds up at scale.
+
+
+
+
+THE ROLE
+
+We're hiring a Head of Product Partnerships in Foster City (HQ) to own Replit's technology partner strategy and build our product partnerships function from the ground up. You will architect, source, negotiate, and grow partnerships with the world's leading technology companies — from frontier AI labs and hyperscalers to developer tools, data platforms, payment networks, and SaaS/MCP connector ecosystems.
+
+These are Replit's most strategic and technically complex partnerships: the commercial structures are nuanced, the integrations require real engineering investment, and the decisions you make directly shape what millions of users and businesses can build on Replit. This is a high-agency player-coach leadership role — you will be deeply embedded with Product, Engineering, Legal, Finance, and GTM leadership, leading flagship deals hands-on while building the operating rhythm, ecosystem programs, and team to scale.
+
+
+
+
+WHAT YOU'LL DO
+
+▪  Set the product partnerships strategy: Define Replit's multi-year technology partner roadmap across frontier AI model providers, hyperscalers, cloud/database infrastructure, payments, and our native integrations and MCP connector ecosystem.
+
+▪  Lead flagship partnerships end to end: Personally source, structure, negotiate, and close Replit's highest-impact strategic agreements — from initial executive alignment through technical onboarding, launch, ramp, and renewal.
+
+▪  Architect complex commercial models: Design win-win commercial, API usage, billing, revenue-share, and co-investment terms in close partnership with Legal, Finance, Product, and Engineering.
+
+▪  Build and scale the function: Establish the partner operating rhythm — QBRs, executive touchpoints, KPI dashboards, and escalation paths — and hire, mentor, and scale a high-caliber Product Partnerships team as the ecosystem grows.
+
+▪  Drive joint GTM and ecosystem growth: Partner with Marketing and GTM leadership to launch high-visibility co-marketing campaigns, integration announcements, developer programs, and partner-led distribution motions.
+
+▪  Shape Replit's product roadmap: Serve as the internal voice of our partner ecosystem with Product and Engineering — surfacing technical opportunities, user demand, and blockers while advocating for Replit's priorities on our partners' roadmaps.
+
+
+
+
+WHAT WE'RE LOOKING FOR
+
+▪  10+ years in product partnerships, platform partnerships, or strategic business development at a high-growth software, AI, cloud, or developer-tools company, including experience owning a company-wide technology partner strategy or building a partnerships team.
+
+▪  Commercial and deal-making depth. You have structured and closed complex technical and commercial agreements (API/model licensing, cloud commits, marketplace/billing integrations, revenue share) and know how to marshal Product, Engineering, Legal, and Finance to get hard deals across the line.
+
+▪  Technically credible. You don't need to write production code, but you deeply understand modern software stacks — AI models, APIs, OAuth, MCP/connectors, cloud infrastructure, and developer workflows — and can hold your own with engineering leaders on both sides of the table.
+
+▪  Executive presence and relationship range. Equally comfortable negotiating with C-level executives at frontier AI labs and hyperscalers and rolling up your sleeves with working-level PMs and partner engineers in the same week.
+
+▪  Player-coach builder. You thrive in a fast-moving, talent-dense environment where you set the strategy, close the hardest deals yourself, and build repeatable systems and a world-class team around what works.
+
+▪  Data-driven and high agency. You define clear metrics for partner adoption, revenue impact, and ecosystem health, and use them to prioritize ruthlessly. You have a sharp point of view on which partnerships genuinely move the needle for Replit users and which are distractions.
+
+▪  Nice to have: A technical, product, or founder background — time spent on the building side of a partnership, not just the deal side. Direct experience with AI-native products, developer platforms, or large-scale integration ecosystems (APIs, webhooks, OAuth/MCP connectors, or app marketplaces) is a strong plus.
+
+
+
+
+HOW WE WORK & BENEFITS
+
+▪  Competitive salary & meaningful equity: Cash compensation paired with equity ownership and performance-based upside.
+
+▪  Comprehensive health coverage: Medical, dental, vision, and life insurance for you and your family.
+
+▪  401(k) program: 4% company match (US employees).
+
+▪  Built for builders: Modern equipment, workspace support, and full access to Replit and the AI tools you need to move fast.
+
+
+
+
+This is a full-time, hybrid role based out of our Foster City, CA headquarters, with an in-office schedule of Monday, Wednesday, and Friday. Time together helps us make faster decisions and do our best work, with flexibility built in.
+
+
+
+Full-Time Employee Benefits Include:
+
+💰 Competitive Salary & Equity
+
+💹 401(k) Program with a 4% match (US Only)
+
+⚕️ Health, Dental, Vision and Life Insurance
+
+🩼 Short Term and Long Term Disability
+
+🚼 Paid Parental, Medical, Caregiver Leave
+
+🏝 Flexible Time Off (FTO) + Holidays
+
+🚗 Commuter Benefits  (In-Office & US Only)
+
+📱 Monthly Wellness Stipend
+
+🧑‍💻 Autonomous Work Environment
+
+🖥 In Office Set-Up Reimbursement (In-Office Only)
+
+🚀 Quarterly Team Gatherings
+
+☕ In Office Amenities (In-Office Only)
+
+
+
+Want to learn more about what we are up to?
+
+ - Self-driving Company https://replit.com/blog/self-driving-company
+
+ - Replit Agent at Scale https://replit.com/blog/evaluating-and-improving-agent-at-scale
+
+ - AI Adoption https://replit.com/blog/ai-adoption
+
+ - Build Open-Source Apps https://replit.com/build/open-source-app-builder
+   
+    
+
+Interviewing + Culture at Replit
+
+ - Operating Principles https://blog.replit.com/operating-principles
+
+ - Reasons not to work at Replit https://blog.replit.com/reasons-not-to-join-replit
+
+
+
+To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.

@@ -1456,21 +1456,6 @@
  },
  {
   "board": "cohere",
-  "department": "People Operations / HR",
-  "employment_type": "FullTime",
-  "id": "33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7",
-  "is_remote": true,
-  "location": "United States",
-  "pay_summary": "$150K - $195K",
-  "published_at": "2026-11-23T23:38:59.446+00:00",
-  "source": "ashby",
-  "text_sha1": "c35b9f7d502b63b0a857b55bb27a583f8065f23b",
-  "title": "Global Benefits Manager",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/cohere/33dfe3cc-1fd2-4ba3-8c7c-e7e19cd477d7"
- },
- {
-  "board": "cohere",
   "department": "Revenue / Revenue",
   "employment_type": "FullTime",
   "id": "82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
@@ -1483,21 +1468,6 @@
   "title": "Account Executive Korea",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/cohere/82bd297a-9fc4-48f7-ac05-ea39e51c74d2"
- },
- {
-  "board": "cohere",
-  "department": "People Operations / Talent",
-  "employment_type": "FullTime",
-  "id": "f161c820-ad71-4be5-adff-2c51126e96d1",
-  "is_remote": true,
-  "location": "New York",
-  "pay_summary": "$150K - $195K",
-  "published_at": "2026-11-04T21:44:09.649+00:00",
-  "source": "ashby",
-  "text_sha1": "1d5e5056f16621d798a475520618459f907c0d13",
-  "title": "Talent Partner, GTM",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/cohere/f161c820-ad71-4be5-adff-2c51126e96d1"
  },
  {
   "board": "cohere",
@@ -1573,6 +1543,21 @@
   "title": "Talent Partner, G&A",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14"
+ },
+ {
+  "board": "cohere",
+  "department": "Modeling / Sovereign AI ",
+  "employment_type": "FullTime",
+  "id": "5260ff02-cbdb-4590-b0d3-d08705e22ae0",
+  "is_remote": false,
+  "location": "Prague",
+  "pay_summary": "",
+  "published_at": "2026-12-16T11:13:25.058+00:00",
+  "source": "ashby",
+  "text_sha1": "909fb0c3a80bf530c30f3fd1dbbbe4d92815214b",
+  "title": "Security Researcher",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0"
  },
  {
   "board": "cohere",
@@ -1708,21 +1693,6 @@
   "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a"
- },
- {
-  "board": "cohere",
-  "department": "Revenue / Revenue",
-  "employment_type": "FullTime",
-  "id": "6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2",
-  "is_remote": true,
-  "location": "Montreal",
-  "pay_summary": "CA$350K - CA$400K",
-  "published_at": "2026-12-12T18:40:50.901+00:00",
-  "source": "ashby",
-  "text_sha1": "b44fde38107cfeca27b6715be0ac65a64bb44bfe",
-  "title": "Senior Account Executive - Public Sector (Federal Civilian)",
-  "updated_at": null,
-  "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
  },
  {
   "board": "cohere",
@@ -1873,5 +1843,65 @@
   "title": "Business Development Representative",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d"
+ },
+ {
+  "board": "cohere",
+  "department": "Revenue / Revenue",
+  "employment_type": "FullTime",
+  "id": "34b9814a-4f06-4d30-91de-c16f8b8a01f7",
+  "is_remote": true,
+  "location": "Canada",
+  "pay_summary": "CA$350K - CA$400K",
+  "published_at": "2026-12-14T02:08:35.724+00:00",
+  "source": "ashby",
+  "text_sha1": "8e987dea66b9f95fc266adb933b091d545bd3d2c",
+  "title": "Senior Account Executive - Public Sector (Higher Education)",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/cohere/34b9814a-4f06-4d30-91de-c16f8b8a01f7"
+ },
+ {
+  "board": "cohere",
+  "department": "Revenue / Revenue",
+  "employment_type": "FullTime",
+  "id": "6e49d40c-c789-40cf-9032-9a9db986feeb",
+  "is_remote": true,
+  "location": "Ottawa",
+  "pay_summary": "CA$350K - CA$400K",
+  "published_at": "2026-12-12T15:03:18.753+00:00",
+  "source": "ashby",
+  "text_sha1": "b44fde38107cfeca27b6715be0ac65a64bb44bfe",
+  "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb"
+ },
+ {
+  "board": "cohere",
+  "department": "Revenue / Revenue",
+  "employment_type": "FullTime",
+  "id": "e9645806-e66f-467e-b6a7-0192e39e33f5",
+  "is_remote": true,
+  "location": "Toronto",
+  "pay_summary": "CA$350K - CA$400K",
+  "published_at": "2026-12-14T01:52:17.396+00:00",
+  "source": "ashby",
+  "text_sha1": "8d58b36559041721abf52ee9174645843e079842",
+  "title": "Senior Account Executive - Public Sector (Ontario)",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/cohere/e9645806-e66f-467e-b6a7-0192e39e33f5"
+ },
+ {
+  "board": "cohere",
+  "department": "Revenue / Revenue",
+  "employment_type": "FullTime",
+  "id": "29bab568-2304-4119-8e32-ae24b76aa0e8",
+  "is_remote": true,
+  "location": "Canada",
+  "pay_summary": "CA$350K - CA$400K",
+  "published_at": "2026-12-14T02:01:38.566+00:00",
+  "source": "ashby",
+  "text_sha1": "c53bc47a67270099e93874a0bfcf28fd290e4a3b",
+  "title": "Senior Account Executive - Public Sector Western Canada",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/cohere/29bab568-2304-4119-8e32-ae24b76aa0e8"
  }
 ]

@@ -67,6 +67,19 @@
  {
   "board": "togetherai",
   "department": "Customer Success",
+  "id": "5326799007",
+  "location": "San Francisco",
+  "pay_summary": "",
+  "published_at": "2026-12-16T14:35:20-05:00",
+  "source": "greenhouse",
+  "text_sha1": "93b536dc15532e7445eed6836d88065852865317",
+  "title": "CX Operations Technical Specialist",
+  "updated_at": "2026-12-16T14:35:20-05:00",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5326799007"
+ },
+ {
+  "board": "togetherai",
+  "department": "Customer Success",
   "id": "5292001007",
   "location": "San Francisco",
   "pay_summary": "",
@@ -612,16 +625,16 @@
  },
  {
   "board": "togetherai",
-  "department": "Engineering",
-  "id": "5309323007",
-  "location": "India",
+  "department": "People",
+  "id": "5247117007",
+  "location": "San Francisco",
   "pay_summary": "",
-  "published_at": "2026-12-01T12:19:59-05:00",
+  "published_at": "2026-09-24T17:29:26-04:00",
   "source": "greenhouse",
-  "text_sha1": "4e38e1b55713464fd61096990692d3e231b5cd25",
-  "title": "Senior Software Engineer - AI Compute, Together Cloud",
-  "updated_at": "2026-12-01T12:19:59-05:00",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007"
+  "text_sha1": "625e594d8f44ac2c3203aa3c034ea8529b0ad0ca",
+  "title": "Senior Recruiter, GTM & Business",
+  "updated_at": "2026-12-16T14:34:25-05:00",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5247117007"
  },
  {
   "board": "togetherai",
@@ -635,6 +648,19 @@
   "title": "Senior Software Engineer - AI Compute, Together Cloud",
   "updated_at": "2026-11-02T23:56:05-05:00",
   "url": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007"
+ },
+ {
+  "board": "togetherai",
+  "department": "Engineering",
+  "id": "5309323007",
+  "location": "India",
+  "pay_summary": "",
+  "published_at": "2026-12-01T12:19:59-05:00",
+  "source": "greenhouse",
+  "text_sha1": "4e38e1b55713464fd61096990692d3e231b5cd25",
+  "title": "Senior Software Engineer - AI Compute, Together Cloud",
+  "updated_at": "2026-12-01T12:19:59-05:00",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007"
  },
  {
   "board": "togetherai",
@@ -964,19 +990,6 @@
  {
   "board": "togetherai",
   "department": "Customer Success",
-  "id": "5311305007",
-  "location": "San Francisco ",
-  "pay_summary": "",
-  "published_at": "2026-11-30T23:01:26-05:00",
-  "source": "greenhouse",
-  "text_sha1": "3dc2a48d0fc589896875065f20b3df11caef4d55",
-  "title": "Technical Support Engineer (Inference) ",
-  "updated_at": "2026-11-30T23:01:26-05:00",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007"
- },
- {
-  "board": "togetherai",
-  "department": "Customer Success",
   "id": "5311304007",
   "location": "New York, NY ",
   "pay_summary": "",
@@ -986,6 +999,19 @@
   "title": "Technical Support Engineer (Inference) ",
   "updated_at": "2026-11-30T13:41:39-05:00",
   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311304007"
+ },
+ {
+  "board": "togetherai",
+  "department": "Customer Success",
+  "id": "5311305007",
+  "location": "San Francisco ",
+  "pay_summary": "",
+  "published_at": "2026-11-30T23:01:26-05:00",
+  "source": "greenhouse",
+  "text_sha1": "3dc2a48d0fc589896875065f20b3df11caef4d55",
+  "title": "Technical Support Engineer (Inference) ",
+  "updated_at": "2026-11-30T23:01:26-05:00",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311305007"
  },
  {
   "board": "togetherai",

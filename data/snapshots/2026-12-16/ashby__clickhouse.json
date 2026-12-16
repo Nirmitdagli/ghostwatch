@@ -3046,6 +3046,21 @@
  },
  {
   "board": "clickhouse",
+  "department": "Go-To-Market / Go-To-Market",
+  "employment_type": "FullTime",
+  "id": "87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
+  "is_remote": true,
+  "location": "South Korea",
+  "pay_summary": "",
+  "published_at": "2026-12-16T05:44:23.569+00:00",
+  "source": "ashby",
+  "text_sha1": "76082055dac6862178e4bbdaed482bb0d2449dbf",
+  "title": "Commercial Account Executive (Korea)",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/clickhouse/87d1ccb6-a4e0-4f01-b2ff-2f15e540f589"
+ },
+ {
+  "board": "clickhouse",
   "department": "Go-To-Market / Sales Operations",
   "employment_type": "FullTime",
   "id": "8b482d33-9aa4-487e-ba9e-129d2fd9139d",
@@ -3058,5 +3073,35 @@
   "title": "Director, APJ Field Operations",
   "updated_at": null,
   "url": "https://jobs.ashbyhq.com/clickhouse/8b482d33-9aa4-487e-ba9e-129d2fd9139d"
+ },
+ {
+  "board": "clickhouse",
+  "department": "Go-To-Market / Go-To-Market",
+  "employment_type": "FullTime",
+  "id": "ea70d072-40d5-48c9-a3cd-921a768cdbe1",
+  "is_remote": true,
+  "location": "Israel",
+  "pay_summary": "",
+  "published_at": "2026-12-16T10:56:42.093+00:00",
+  "source": "ashby",
+  "text_sha1": "445ddd748db8bb8a4b9ce76a099efc238214bc08",
+  "title": "Enterprise Account Executive - Israel",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/clickhouse/ea70d072-40d5-48c9-a3cd-921a768cdbe1"
+ },
+ {
+  "board": "clickhouse",
+  "department": "Go-To-Market / Go-To-Market",
+  "employment_type": "FullTime",
+  "id": "922afa03-58bc-4e1a-b563-9bc9db0ce029",
+  "is_remote": true,
+  "location": "Israel",
+  "pay_summary": "",
+  "published_at": "2026-12-16T10:55:48.219+00:00",
+  "source": "ashby",
+  "text_sha1": "b2f16670b4a2227fb018ce4f49715b85c67d02a3",
+  "title": "Commercial Account Executive - Israel",
+  "updated_at": null,
+  "url": "https://jobs.ashbyhq.com/clickhouse/922afa03-58bc-4e1a-b563-9bc9db0ce029"
  }
 ]

@@ -769,19 +769,6 @@
  {
   "board": "gleanwork",
   "department": "Product",
-  "id": "4525519005",
-  "location": "San Francisco Bay Area",
-  "pay_summary": "",
-  "published_at": "2025-02-05T12:42:31-05:00",
-  "source": "greenhouse",
-  "text_sha1": "b4698a2c46eb07016b7284d56e7cfc1e99216d46",
-  "title": "Product Manager, AI",
-  "updated_at": "2026-12-12T00:00:19-05:00",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005"
- },
- {
-  "board": "gleanwork",
-  "department": "Product",
   "id": "4694764005",
   "location": "Mountain View, CA",
   "pay_summary": "",
@@ -791,6 +778,19 @@
   "title": "Product Manager, AI",
   "updated_at": "2026-12-07T15:23:55-05:00",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005"
+ },
+ {
+  "board": "gleanwork",
+  "department": "Product",
+  "id": "4525519005",
+  "location": "San Francisco Bay Area",
+  "pay_summary": "",
+  "published_at": "2025-02-05T12:42:31-05:00",
+  "source": "greenhouse",
+  "text_sha1": "b4698a2c46eb07016b7284d56e7cfc1e99216d46",
+  "title": "Product Manager, AI",
+  "updated_at": "2026-12-12T00:00:19-05:00",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005"
  },
  {
   "board": "gleanwork",
@@ -834,19 +834,6 @@
  {
   "board": "gleanwork",
   "department": "Product",
-  "id": "4702151005",
-  "location": "San Francisco, CA",
-  "pay_summary": "",
-  "published_at": "2026-06-03T11:29:41-04:00",
-  "source": "greenhouse",
-  "text_sha1": "e3ac72ca0c7a1e44079c01c97676330218a022b5",
-  "title": "Product Manager, Growth",
-  "updated_at": "2026-10-22T20:50:47-04:00",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005"
- },
- {
-  "board": "gleanwork",
-  "department": "Product",
   "id": "4702367005",
   "location": "Mountain View, CA",
   "pay_summary": "",
@@ -856,6 +843,19 @@
   "title": "Product Manager, Growth",
   "updated_at": "2026-10-22T20:50:50-04:00",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005"
+ },
+ {
+  "board": "gleanwork",
+  "department": "Product",
+  "id": "4702151005",
+  "location": "San Francisco, CA",
+  "pay_summary": "",
+  "published_at": "2026-06-03T11:29:41-04:00",
+  "source": "greenhouse",
+  "text_sha1": "e3ac72ca0c7a1e44079c01c97676330218a022b5",
+  "title": "Product Manager, Growth",
+  "updated_at": "2026-10-22T20:50:47-04:00",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005"
  },
  {
   "board": "gleanwork",
@@ -1081,19 +1081,6 @@
  {
   "board": "gleanwork",
   "department": "Engineering",
-  "id": "4656281005",
-  "location": "Mountain View, CA",
-  "pay_summary": "",
-  "published_at": "2026-02-02T19:48:20-05:00",
-  "source": "greenhouse",
-  "text_sha1": "220c57189d8edc466c32b93dbc1067be4a1e4910",
-  "title": "Software Engineer, Consumption Billing & Revenue Platform",
-  "updated_at": "2026-10-20T23:44:07-04:00",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4656281005"
- },
- {
-  "board": "gleanwork",
-  "department": "Engineering",
   "id": "4637208005",
   "location": "Mountain View, CA",
   "pay_summary": "",
@@ -1197,6 +1184,19 @@
  },
  {
   "board": "gleanwork",
+  "department": "Support",
+  "id": "4536272005",
+  "location": "Bangalore, India",
+  "pay_summary": "",
+  "published_at": "2025-03-04T03:38:01-05:00",
+  "source": "greenhouse",
+  "text_sha1": "d685839dd8749be95938c22f6eb0d1d360cacd81",
+  "title": "Software Engineer - Support Tools ",
+  "updated_at": "2026-12-16T00:23:03-05:00",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005"
+ },
+ {
+  "board": "gleanwork",
   "department": "Customer Outcomes",
   "id": "4508312005",
   "location": "Remote - US",
@@ -1272,6 +1272,19 @@
   "title": "Sr. Technical GTM Recruiter",
   "updated_at": "2026-12-12T00:00:34-05:00",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756476005"
+ },
+ {
+  "board": "gleanwork",
+  "department": "Engineering",
+  "id": "4656281005",
+  "location": "Mountain View, CA",
+  "pay_summary": "",
+  "published_at": "2026-02-02T19:48:20-05:00",
+  "source": "greenhouse",
+  "text_sha1": "a8ebdb4d11788c17ca7a15e68db98df3a432c02f",
+  "title": "Staff Software Engineer, Billing & Revenue Platform",
+  "updated_at": "2026-12-16T02:10:10-05:00",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4656281005"
  },
  {
   "board": "gleanwork",
@@ -1367,19 +1380,6 @@
  {
   "board": "gleanwork",
   "department": "G&A",
-  "id": "4756360005",
-  "location": "Nashville, TN",
-  "pay_summary": "",
-  "published_at": "2026-11-19T13:05:57-05:00",
-  "source": "greenhouse",
-  "text_sha1": "1df04aedb78d299f897b0c89b7e845c43a4122f2",
-  "title": "Technical GTM Recruiter",
-  "updated_at": "2026-12-12T00:00:34-05:00",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756360005"
- },
- {
-  "board": "gleanwork",
-  "department": "G&A",
   "id": "4756358005",
   "location": "Mountain View, CA",
   "pay_summary": "",
@@ -1389,6 +1389,19 @@
   "title": "Technical GTM Recruiter",
   "updated_at": "2026-12-12T00:00:34-05:00",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756358005"
+ },
+ {
+  "board": "gleanwork",
+  "department": "G&A",
+  "id": "4756360005",
+  "location": "Nashville, TN",
+  "pay_summary": "",
+  "published_at": "2026-11-19T13:05:57-05:00",
+  "source": "greenhouse",
+  "text_sha1": "1df04aedb78d299f897b0c89b7e845c43a4122f2",
+  "title": "Technical GTM Recruiter",
+  "updated_at": "2026-12-12T00:00:34-05:00",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756360005"
  },
  {
   "board": "gleanwork",

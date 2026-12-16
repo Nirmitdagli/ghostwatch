@@ -9,7 +9,7 @@
   "source": "greenhouse",
   "text_sha1": "51ff9d76a8bccafcae1545ff1e32731f38f56ed0",
   "title": "Accountant",
-  "updated_at": "2026-12-15T13:30:10-05:00",
+  "updated_at": "2026-12-16T10:46:34-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6222299004"
  },
  {
@@ -132,19 +132,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "FSEE US",
-  "id": "6237074004",
-  "location": "United States, Aliso Viejo, CA",
-  "pay_summary": "53 - 79 USD",
-  "published_at": "2026-10-27T20:47:30-04:00",
-  "source": "greenhouse",
-  "text_sha1": "a81a9a3a29f0ca85bff4dc6c101f4ea5aae8fa60",
-  "title": "Contract Software Development Engineer in Test - Subscription Platform",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "FSEE US",
   "id": "6232183004",
   "location": "United States, San Diego, CA",
   "pay_summary": "53 - 79 USD",
@@ -154,6 +141,19 @@
   "title": "Contract Software Development Engineer in Test - Subscription Platform",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232183004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "FSEE US",
+  "id": "6237074004",
+  "location": "United States, Aliso Viejo, CA",
+  "pay_summary": "53 - 79 USD",
+  "published_at": "2026-10-27T20:47:30-04:00",
+  "source": "greenhouse",
+  "text_sha1": "a81a9a3a29f0ca85bff4dc6c101f4ea5aae8fa60",
+  "title": "Contract Software Development Engineer in Test - Subscription Platform",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -167,19 +167,6 @@
   "title": "Corporate Counsel, Privacy EMEA",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6275227004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Corporate Systems Services",
-  "id": "6097849004",
-  "location": "United Kingdom, London",
-  "pay_summary": "",
-  "published_at": "2026-06-24T08:35:47-04:00",
-  "source": "greenhouse",
-  "text_sha1": "05bcb711cf4782c07d1914dcccd4925eab61bb84",
-  "title": "COUPA Technical/Functional Lead",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6097849004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -223,19 +210,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Network / Core Engineering",
-  "id": "6250762004",
-  "location": "United States, San Mateo, CA",
-  "pay_summary": "163,700 - 245,500 USD",
-  "published_at": "2026-11-05T13:30:35-05:00",
-  "source": "greenhouse",
-  "text_sha1": "4201c8222cc013d3e0158aaa9db6fe50336c35bf",
-  "title": "Data Engineer II, JVM",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6250762004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Network / Core Engineering",
   "id": "6147069004",
   "location": "United States, Aliso Viejo, CA",
   "pay_summary": "150,100 - 225,100 USD",
@@ -258,6 +232,19 @@
   "title": "Data Engineer II, JVM",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6252099004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Network / Core Engineering",
+  "id": "6250762004",
+  "location": "United States, San Mateo, CA",
+  "pay_summary": "163,700 - 245,500 USD",
+  "published_at": "2026-11-05T13:30:35-05:00",
+  "source": "greenhouse",
+  "text_sha1": "4201c8222cc013d3e0158aaa9db6fe50336c35bf",
+  "title": "Data Engineer II, JVM",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6250762004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -573,19 +560,6 @@
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
-  "department": "San Diego Studio",
-  "id": "6223716004",
-  "location": "United States, San Diego, CA",
-  "pay_summary": "44 - 65 USD",
-  "published_at": "2026-10-15T18:47:51-04:00",
-  "source": "greenhouse",
-  "text_sha1": "4a0c1da35ccad042c78a7c4e25c509c54401e853",
-  "title": "Localization Audio Specialist \u2013 Spanish Commentary",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6223716004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
   "department": "D2C - Global Payment, Fraud & Decision Sciences",
   "id": "6240814004",
   "location": "Belgium, Zaventem",
@@ -641,12 +615,12 @@
   "department": "Admin (FSEE)",
   "id": "6281695004",
   "location": "Ireland, Dublin",
-  "pay_summary": "",
+  "pay_summary": "87,200 - 148,200 EUR",
   "published_at": "2026-12-08T12:05:30-05:00",
   "source": "greenhouse",
-  "text_sha1": "2bc1b41d6f81883a1f110c1a8f4f3ef492ee82af",
+  "text_sha1": "aaaf7d4e6502028a2b48c40073540169606b0674",
   "title": "Mgr ,Software Eng",
-  "updated_at": "2026-12-15T13:30:10-05:00",
+  "updated_at": "2026-12-16T05:40:00-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281695004"
  },
  {
@@ -886,19 +860,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Admin (PDS)",
-  "id": "6267284004",
-  "location": "United Kingdom, London",
-  "pay_summary": "",
-  "published_at": "2026-12-04T08:05:45-05:00",
-  "source": "greenhouse",
-  "text_sha1": "579d59aabf729f705113f21a84e16419bff19438",
-  "title": "Senior Business Analyst",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267284004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Admin (PDS)",
   "id": "6214091004",
   "location": "United Kingdom, London",
   "pay_summary": "",
@@ -908,6 +869,19 @@
   "title": "Senior Business Analyst - D2C",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6214091004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Corporate Systems Services",
+  "id": "6097849004",
+  "location": "United Kingdom, London",
+  "pay_summary": "",
+  "published_at": "2026-06-24T08:35:47-04:00",
+  "source": "greenhouse",
+  "text_sha1": "05bcb711cf4782c07d1914dcccd4925eab61bb84",
+  "title": "Senior Business Applications Analyst",
+  "updated_at": "2026-12-16T11:31:51-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6097849004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1081,19 +1055,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Commerce Services",
-  "id": "6223145004",
-  "location": "United States, Remote",
-  "pay_summary": "268,100 - 402,100 USD",
-  "published_at": "2026-10-13T11:47:00-04:00",
-  "source": "greenhouse",
-  "text_sha1": "1fd9874ded40857a25ab2718c7f599b125000dac",
-  "title": "Senior Director Marketing Technologies",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6223145004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Commerce Services",
   "id": "6207208004",
   "location": "United States, San Mateo, CA",
   "pay_summary": "268,100 - 402,100 USD",
@@ -1103,6 +1064,19 @@
   "title": "Senior Director Marketing Technologies",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6207208004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Commerce Services",
+  "id": "6223145004",
+  "location": "United States, Remote",
+  "pay_summary": "268,100 - 402,100 USD",
+  "published_at": "2026-10-13T11:47:00-04:00",
+  "source": "greenhouse",
+  "text_sha1": "1fd9874ded40857a25ab2718c7f599b125000dac",
+  "title": "Senior Director Marketing Technologies",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6223145004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1159,19 +1133,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Admin (Channel Sales)",
-  "id": "6279420004",
-  "location": "United States, Remote",
-  "pay_summary": "134,400 - 201,600 USD",
-  "published_at": "2026-12-07T14:09:16-05:00",
-  "source": "greenhouse",
-  "text_sha1": "9396afc3db04b2d7204a5a57389caa677bc3577e",
-  "title": "Senior Global Telco Planning Manager ",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279420004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Admin (Channel Sales)",
   "id": "6288445004",
   "location": "Canada, Remote",
   "pay_summary": "129,400 - 179,400 CAD",
@@ -1181,6 +1142,19 @@
   "title": "Senior Global Telco Planning Manager ",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6288445004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Admin (Channel Sales)",
+  "id": "6279420004",
+  "location": "United States, Remote",
+  "pay_summary": "134,400 - 201,600 USD",
+  "published_at": "2026-12-07T14:09:16-05:00",
+  "source": "greenhouse",
+  "text_sha1": "9396afc3db04b2d7204a5a57389caa677bc3577e",
+  "title": "Senior Global Telco Planning Manager ",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279420004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1224,19 +1198,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Admin (Marketing)",
-  "id": "6260709004",
-  "location": "United States, San Mateo, CA",
-  "pay_summary": "155,200 - 232,800 USD",
-  "published_at": "2026-12-07T14:27:34-05:00",
-  "source": "greenhouse",
-  "text_sha1": "a38573bab047275f2f4ed87aad6078ade5cd9680",
-  "title": "Senior Influencer Planning Manager",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6260709004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Admin (Marketing)",
   "id": "6199061004",
   "location": "United Kingdom, London",
   "pay_summary": "",
@@ -1246,6 +1207,19 @@
   "title": "Senior Influencer Planning Manager",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6199061004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Admin (Marketing)",
+  "id": "6260709004",
+  "location": "United States, San Mateo, CA",
+  "pay_summary": "155,200 - 232,800 USD",
+  "published_at": "2026-12-07T14:27:34-05:00",
+  "source": "greenhouse",
+  "text_sha1": "a38573bab047275f2f4ed87aad6078ade5cd9680",
+  "title": "Senior Influencer Planning Manager",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6260709004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1311,32 +1285,6 @@
   "title": "Senior Manager, Service Reliability/Software Engineering",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6240473004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "D2C",
-  "id": "6193117004",
-  "location": "United States, San Mateo, CA",
-  "pay_summary": "179,300 - 268,900 USD",
-  "published_at": "2026-12-04T08:41:57-05:00",
-  "source": "greenhouse",
-  "text_sha1": "5f0079983b7f91a2d73deafc58d44e63f0017a65",
-  "title": "Senior Manager, Store Promotions Strategy",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6193117004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "D2C",
-  "id": "6193115004",
-  "location": "United Kingdom, London",
-  "pay_summary": "",
-  "published_at": "2026-09-22T14:13:32-04:00",
-  "source": "greenhouse",
-  "text_sha1": "128cda85e753fcdb634c4c4d46ce1287930717f4",
-  "title": "Senior Manager, Store Promotions Strategy",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6193115004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1458,19 +1406,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "FSEE US",
-  "id": "6241733004",
-  "location": "Canada, Waterloo, ON",
-  "pay_summary": "114,000 - 143,000 CAD",
-  "published_at": "2026-11-03T03:14:52-05:00",
-  "source": "greenhouse",
-  "text_sha1": "7f1c0f23055171b1ca2f202ae879c9c6da39bf1d",
-  "title": "Senior Software Development Engineer in Test, ML",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6241733004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "FSEE US",
   "id": "6241732004",
   "location": "United States, Madison, WI",
   "pay_summary": "152,000 - 190,000 USD",
@@ -1480,6 +1415,19 @@
   "title": "Senior Software Development Engineer in Test, ML",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6241732004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "FSEE US",
+  "id": "6241733004",
+  "location": "Canada, Waterloo, ON",
+  "pay_summary": "114,000 - 143,000 CAD",
+  "published_at": "2026-11-03T03:14:52-05:00",
+  "source": "greenhouse",
+  "text_sha1": "7f1c0f23055171b1ca2f202ae879c9c6da39bf1d",
+  "title": "Senior Software Development Engineer in Test, ML",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6241733004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1679,19 +1627,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "FSEE US",
-  "id": "6206005004",
-  "location": "United States, Aliso Viejo, CA",
-  "pay_summary": "60 - 65 USD",
-  "published_at": "2026-10-07T15:19:02-04:00",
-  "source": "greenhouse",
-  "text_sha1": "92dd30239fd93f84631d4678031b8cc87db28dca",
-  "title": "Software Development Engineer in Test II",
-  "updated_at": "2026-12-15T20:57:32-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6206005004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "FSEE US",
   "id": "6235923004",
   "location": "Canada, Waterloo, ON",
   "pay_summary": "45 - 55 USD",
@@ -1705,15 +1640,15 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "FSEE US",
-  "id": "6269318004",
-  "location": "United States, San Diego, CA",
+  "id": "6206005004",
+  "location": "United States, Aliso Viejo, CA",
   "pay_summary": "60 - 65 USD",
-  "published_at": "2026-11-23T20:57:15-05:00",
+  "published_at": "2026-10-07T15:19:02-04:00",
   "source": "greenhouse",
   "text_sha1": "92dd30239fd93f84631d4678031b8cc87db28dca",
   "title": "Software Development Engineer in Test II",
-  "updated_at": "2026-12-15T20:58:49-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004"
+  "updated_at": "2026-12-15T20:57:32-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6206005004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1727,6 +1662,19 @@
   "title": "Software Development Engineer in Test II",
   "updated_at": "2026-12-15T20:58:07-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "FSEE US",
+  "id": "6269318004",
+  "location": "United States, San Diego, CA",
+  "pay_summary": "60 - 65 USD",
+  "published_at": "2026-11-23T20:57:15-05:00",
+  "source": "greenhouse",
+  "text_sha1": "92dd30239fd93f84631d4678031b8cc87db28dca",
+  "title": "Software Development Engineer in Test II",
+  "updated_at": "2026-12-15T20:58:49-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -1770,19 +1718,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Network / Core Engineering",
-  "id": "6279002004",
-  "location": "United States, Austin, TX",
-  "pay_summary": "163,700 - 245,500 USD",
-  "published_at": "2026-12-02T18:44:43-05:00",
-  "source": "greenhouse",
-  "text_sha1": "e1ce5654d29bf8f9fd43e1fefcfa8062b6d7834f",
-  "title": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Network / Core Engineering",
   "id": "6267314004",
   "location": "United States, San Diego, CA",
   "pay_summary": "163,700 - 245,500 USD",
@@ -1792,6 +1727,19 @@
   "title": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Network / Core Engineering",
+  "id": "6279002004",
+  "location": "United States, Austin, TX",
+  "pay_summary": "163,700 - 245,500 USD",
+  "published_at": "2026-12-02T18:44:43-05:00",
+  "source": "greenhouse",
+  "text_sha1": "e1ce5654d29bf8f9fd43e1fefcfa8062b6d7834f",
+  "title": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -2199,6 +2147,19 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Information Capital and Data Services (ICDS)",
+  "id": "6225845004",
+  "location": "United States, Remote",
+  "pay_summary": "198,200 - 297,400 USD",
+  "published_at": "2026-10-16T09:06:40-04:00",
+  "source": "greenhouse",
+  "text_sha1": "b7f6ba9a6506fd6b52a16a72f321cc2b36819803",
+  "title": "Staff Software Engineer \u2013 Data",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6225845004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Information Capital and Data Services (ICDS)",
   "id": "6141163004",
   "location": "United States, San Diego, CA",
   "pay_summary": "198,200 - 297,400 USD",
@@ -2221,19 +2182,6 @@
   "title": "Staff Software Engineer \u2013 Data",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6147288004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Information Capital and Data Services (ICDS)",
-  "id": "6225845004",
-  "location": "United States, Remote",
-  "pay_summary": "198,200 - 297,400 USD",
-  "published_at": "2026-10-16T09:06:40-04:00",
-  "source": "greenhouse",
-  "text_sha1": "b7f6ba9a6506fd6b52a16a72f321cc2b36819803",
-  "title": "Staff Software Engineer \u2013 Data",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6225845004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -2273,19 +2221,6 @@
   "title": "Staff Software Engineer \u2013 Network Automation",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6219259004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Architecture & Engineering",
-  "id": "6212849004",
-  "location": "Ireland, Dublin",
-  "pay_summary": "",
-  "published_at": "2026-10-08T13:13:09-04:00",
-  "source": "greenhouse",
-  "text_sha1": "ad5684e2b7566d13cd0dd291a35688a88360c120",
-  "title": "Staff Solutions Architect",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6212849004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
@@ -2342,19 +2277,6 @@
  {
   "board": "sonyinteractiveentertainmentglobal",
   "department": "Corporate Security",
-  "id": "6282010004",
-  "location": "United Kingdom, Liverpool",
-  "pay_summary": "",
-  "published_at": "2026-12-07T12:47:04-05:00",
-  "source": "greenhouse",
-  "text_sha1": "eabbc6c0eb87f03b2a3bec2eb9e0f73b6fcd810b",
-  "title": "Systems Security Analyst (18m FTC)",
-  "updated_at": "2026-12-15T13:30:10-05:00",
-  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6282010004"
- },
- {
-  "board": "sonyinteractiveentertainmentglobal",
-  "department": "Corporate Security",
   "id": "6260705004",
   "location": "United Kingdom, London",
   "pay_summary": "",
@@ -2364,6 +2286,19 @@
   "title": "Systems Security Analyst (18m FTC)",
   "updated_at": "2026-12-15T13:30:10-05:00",
   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6260705004"
+ },
+ {
+  "board": "sonyinteractiveentertainmentglobal",
+  "department": "Corporate Security",
+  "id": "6282010004",
+  "location": "United Kingdom, Liverpool",
+  "pay_summary": "",
+  "published_at": "2026-12-07T12:47:04-05:00",
+  "source": "greenhouse",
+  "text_sha1": "eabbc6c0eb87f03b2a3bec2eb9e0f73b6fcd810b",
+  "title": "Systems Security Analyst (18m FTC)",
+  "updated_at": "2026-12-15T13:30:10-05:00",
+  "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6282010004"
  },
  {
   "board": "sonyinteractiveentertainmentglobal",
