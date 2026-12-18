@@ -1,0 +1,78 @@
+                              DATA PLANE - CLOUD QA ENGINEER
+
+
+
+
+ABOUT THE TEAM
+
+The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud features and platform migrations must work on every cloud provider and across a wide range of customer workloads. As a Cloud QA Engineer you build the automation that catches problems before our customers do: end-to-end test suites, test infrastructure and AI-driven workflows that find, triage and follow up on regressions with minimal human effort. You will give product teams the frameworks and tooling to test their own work better. If you enjoy building the system that finds problems as much as digging into the problems it finds, this role is for you.
+
+
+WHAT YOU'LL DO
+
+ - Own the Data Plane end-to-end test suite and its framework, and automate when and where it runs so regressions surface quickly
+
+ - Turn test results into signals: automate analysis, eliminate flaky tests, and route failures to the team that can fix them
+
+ - Keep our staging environment reliable and production-like, with automated cleanup and alerting that catches regressions early
+
+ - Build the tooling and guidance that lets feature teams test cross-feature interactions (backups, encryption, access control) themselves
+
+ - Partner with the core database team to automatically validate the impact of ClickHouse changes on our cloud platform
+
+ - Design, build and operate AI agents and workflows that run tests, triage failures and investigate issues, taking on more of the running, analysis and follow-up over time
+
+
+ABOUT YOU
+
+ - 5+ years of software development, including test automation or test infrastructure for stateful distributed systems (databases, storage, queues)
+
+ - Software development experience in Go, Python or a similar language
+
+ - Experience with cloud infrastructure (AWS, GCP or Azure) and Kubernetes
+
+ - Experience maintaining large E2E or integration suites in CI
+
+ - Hands-on experience building with LLMs and agents
+
+ - Strong debugging skills: you can trace a failure across unfamiliar layers to root cause
+
+
+
+
+NICE TO HAVE
+
+ - Experience with ClickHouse as a user, operator or contributor
+
+#LI-Remote
+
+ 
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

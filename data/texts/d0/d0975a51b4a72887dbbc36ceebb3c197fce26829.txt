@@ -1,0 +1,60 @@
+Join the Product Marketing Engineering team at ClickHouse to help developers evaluate, adopt, and build with ClickHouse Managed Postgres.
+
+With our acquisition of Xata https://xata.io/blog/xata-is-joining-clickhouse, we’re building a Postgres platform that combines high-performance production databases with instant branching and serverless environments for developers and AI agents. Imagine giving every pull request and every coding agent its own isolated Postgres database, while running production workloads and real-time analytics on the same platform. You’ll help developers discover what’s possible as we bring these capabilities together.
+
+You’ll write code, run experiments, and explain what you learned, whether the application runs entirely on Postgres or uses ClickHouse alongside it for analytics. You’ll work directly with the Postgres engineering team and partner with the Postgres Product Marketing Manager, who leads sales-led positioning and enablement.
+
+
+
+You Will:
+
+ - Shape how we position ClickHouse Managed Postgres for developers. Work with Product, Engineering, and the Postgres Product Marketing Manager to identify which problems we solve particularly well and why developers should choose us. Use what you learn from building applications, running experiments, and talking to developers to shape our website, technical content, and demos.
+
+ - Drive the technical side of Postgres launches. Partner with Product and Engineering to turn new capabilities into working applications, technical launch posts, guides, demos, and videos that show developers what they can build and why it matters.
+
+ - Understand the competitive landscape. Stay on top of developments across the Postgres ecosystem. Get hands-on with competing offerings, investigate architectural differences, and design reproducible benchmarks. Develop credible technical comparisons that help developers evaluate their options and our sales team explain where we win and why. In PostgresBench https://clickhouse.com/blog/postgresbench, for example, developers can inspect the workload, configuration, scripts, and raw results. Explain what drives a result and where a different workload could change the conclusion.
+
+ - Build sample applications and publish technical deep dives. Create and maintain applications developers can run and adapt, and write technical content grounded in experiments you ran yourself. Our open-source Postgres and ClickHouse stack https://clickhouse.com/blog/postgres-clickhouse-oss shows how an application can start on Postgres and move analytical queries to ClickHouse as the workload grows. Follow the WAL https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics is an example of taking a developer’s question, tracing a write from Postgres into an analytical query, and showing exactly what was measured.
+
+ - Build interactive public demos and present them live at conference booths, meetups, webinars, and customer sessions. Give colleagues a working environment, a short walkthrough, and a reliable way to reset the demo for the next person.
+
+ - Use developer feedback to influence what we build next. Draw on developer questions and signals from trials, docs, and demos. When a developer gets stuck, reproduce the problem, work with Product and Engineering on a fix, and check whether it helped.
+
+You Bring:
+
+ - Five or more years of engineering or product marketing engineering experience, including hands-on work building or operating Postgres-backed systems. Engineers who enjoy teaching other engineers are encouraged to apply.
+
+ - Fluency in SQL and a programming language you use to build applications or automate tests. You can read a Postgres query plan, reason about indexes and transactions, and measure whether a change improved performance.
+
+ - Experience designing a test that others can reproduce and explaining technical trade-offs in writing and in a live conversation. You can explain why a technical difference matters to someone choosing between products. Experience with ClickHouse, change data capture, or managed database services is a plus.
+
+We’d love to hear about something you built and explained to others. You’re welcome to share a sample application, benchmark, article, or talk, or walk us through an internal project.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.
