@@ -1,0 +1,74 @@
+ClickHouse is hiring a Marketing Data Lead to be the go-to expert for marketing data and analytics across the company and a trusted partner to Marketing leaders. In this role, you'll own how we measure marketing, from campaign and pipeline attribution to sourced vs. influenced definitions, and partner with growth on the product-led side.
+
+
+
+
+IN THIS ROLE YOU WILL:
+
+ - Be the go-to person for marketing analytics, owning the measurement framework that ties marketing activity to pipeline, revenue, and product usage
+
+ - Own sales-led pipeline attribution and incrementality measurement, so Marketing knows how much pipeline each event and program produces and where to invest
+
+ - Define how we measure marketing-sourced and marketing-influenced pipeline, in agreement with Marketing and Sales
+
+ - Build lead and account scoring and MQL definitions that help sales focus on the right people
+
+ - Align MQL routing with Marketing Operations and Sales
+
+ - Build the marketing data models and dashboards that marketers and executives rely on, and work with data engineering to close data quality gaps
+
+ - Teach marketers and executives how the metrics work, so the framework becomes the shared source of truth for marketing decisions
+
+
+
+
+OUR IDEAL CANDIDATE:
+
+ - Has 6+ years of experience in marketing analytics, marketing data science, or analytics engineering within a B2B SaaS or technology company
+
+ - Has a track record of partnering with marketing leaders and changing decisions on budget, channels, or programs
+
+ - Has hands-on experience with sales-led pipeline attribution (sourced vs. influenced, and which campaigns and programs influenced an opportunity), incrementality testing, and marketing mix modeling
+
+ - Has built lead scoring, MQL, and pipeline measurement that marketing and sales teams rely on
+
+ - Has worked in a product-led growth business and combined product and marketing signals
+
+ - Has designed metrics from scratch and turns vague questions into clear, measurable definitions
+
+ - Is expert in SQL and dbt, proficient in Python, and experienced with modern data warehouses such as ClickHouse, Snowflake, or BigQuery
+
+ - Is highly fluent with AI tools and workflows, including LLMs, AI coding assistants, and agent frameworks, and applies them in analytical work
+
+ - Knows what excellent marketing measurement looks like and can explain tradeoffs to non-technical audiences
+
+ - Sets direction without waiting for a plan and finishes what they start
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

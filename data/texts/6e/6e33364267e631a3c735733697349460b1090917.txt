@@ -1,0 +1,91 @@
+ABOUT CLICKHOUSE
+
+ClickHouse is the company behind the open-source, column-oriented database built for real-time analytics. It runs at a huge scale for customers worldwide, and ClickHouse Cloud is available on AWS, GCP and Azure. We were named to the 2025 Forbes Cloud 100, we are growing fast, and we are a distributed, remote-first team.
+
+About the Role
+
+We are hiring a Senior Commissions Analyst to join Finance as an analyst on our commissions team. You will report to the Senior Commissions Manager and help run commissions end to end for a 200+ person go-to-market team, across Account Executives, Solution Architects, the Partner team and sales managers. This is a hands-on role for someone who wants to make the process more accurate and scalable, and help shape how commissions work at ClickHouse as we grow.
+
+Location: Remote, (US - west coast preferred).
+
+
+
+WHAT YOU WILL DO
+
+ - Calculate, validate and reconcile monthly commissions for 200+ reps and managers, including consumption-based plans and multi-currency payouts.
+
+ - Troubleshoot CaptivateIQ configuration issues, from plan rules and data loads to payout discrepancies, and work with the Senior Commissions Manager on fixes.
+
+ - Investigate and resolve rep and manager commission questions and disputes quickly, with clear written explanations of how each payout was calculated.
+
+ - Communicate directly with reps and sales leaders on attainment, statements, plan mechanics and monthly payout timelines.
+
+ - Create and maintain plan documents, FAQs and process documentation so plan rules and procedures are written down and easy to find.
+
+ - Partner with Sales Operations, Finance, Accounting and Payroll to confirm bookings and quota data, support month-end close and commission accruals, and keep payouts on schedule.
+
+ - Run quality checks and audits on commission data, and help build controls that keep payouts accurate as the team grows.
+
+ - Spot opportunities to automate and simplify the commissions process, and help roll out new or updated plans.
+
+ - Take on ad hoc analysis and special projects as the team scales.
+
+
+WHAT YOU BRING ALONG
+
+ - 3+ years of experience in a commissions or sales compensation role, ideally at a SaaS company.
+
+ - Experience supporting a team of 200+ sales employees.
+
+ - Hands-on experience with CaptivateIQ (strongly preferred). Experience with a comparable commissions platform such as Spiff, Xactly or Varicent is also welcome.
+
+ - Intermediate Google Sheets and Excel skills, including lookups, SUMIFS and pivot tables, to validate and reconcile large data sets.
+
+ - Working knowledge of Salesforce.
+
+ - Clear, confident communication. You can explain a payout to a rep or a sales leader in plain language.
+
+ - Strong attention to detail, and good judgment with confidential compensation data.
+
+ - Bachelor's degree preferred.
+
+Nice to have
+
+ - Experience with consumption-based or usage-based commission plans.
+
+ - Experience with multi-currency commission payouts.
+
+ - Familiarity with NetSuite.
+
+
+
+
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

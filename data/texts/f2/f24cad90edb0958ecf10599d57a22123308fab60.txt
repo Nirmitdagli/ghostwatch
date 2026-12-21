@@ -1,0 +1,74 @@
+ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day.
+
+
+
+
+IN THIS ROLE YOU WILL:
+
+ - Lead and grow the GTM data team, setting priorities, technical standards, and a roadmap tied to GTM outcomes, and hiring and developing the analysts and analytics engineers on it
+
+ - Own the GTM data foundation: the core models, metrics, and semantic layer for pipeline, bookings, consumption, attainment, and quota and territory data, as the single source of truth for Sales and RevOps
+
+ - Serve as the primary point of escalation for GTM data with Revenue Operations and Sales leadership, turning their open questions into a shared roadmap and redesigning upstream GTM processes with data in mind
+
+ - Build tools that put data in sellers' hands, from account and usage signals to the data behind routing, scoring, and territory planning, so GTM teams answer their own questions without a ticket
+
+ - Build an AI-ready GTM data foundation, with documentation, data contracts, and governance, and own the internal analytics agents and semantic context that let GTM teams ask questions in natural language, including their evals and ground-truth datasets
+
+ - Champion AI-assisted engineering across the team, using tools like Claude Code and reusable agent skills to speed up model development, code review, and root-cause analysis
+
+ - Act as customer zero for ClickHouse, running GTM analytics on our own product and feeding what you learn back to Product and Engineering
+
+
+
+
+OUR IDEAL CANDIDATE:
+
+ - Has 6+ years of experience in analytics engineering, data engineering, or GTM analytics within a SaaS or technology company, including leading a team of analysts or analytics engineers as a manager or technical lead
+
+ - Has deep experience partnering with Sales and Revenue Operations, and working directly with Salesforce and related GTM systems such as CPQ, sales engagement, enrichment, and product usage data
+
+ - Has built GTM data products that sellers and RevOps rely on, and can show how they changed the way those teams work
+
+ - Has a deep understanding of GTM and usage-based revenue metrics: pipeline, conversion, forecasting, bookings, consumption, quota attainment, and territories
+
+ - Has owned revenue-critical, deadline-driven pipelines where accuracy and auditability are not negotiable
+
+ - Is expert in SQL and dbt, including testing, CI/CD, and large multi-team projects, and proficient in Python
+
+ - Has experience with modern data warehouses such as ClickHouse, Snowflake, or BigQuery, and with orchestration tools such as Airflow
+
+ - Is highly fluent with AI tools and workflows, including LLMs, AI coding assistants, and agent frameworks, and has built AI-ready data models or analytics agents
+
+ - Is a systems thinker who sees how models, pipelines, and business processes connect, and designs for second-order effects
+
+ - Communicates clearly with executives and sellers alike, writes clear specs, and is comfortable owning open-ended problems in a fast-growing company
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.
