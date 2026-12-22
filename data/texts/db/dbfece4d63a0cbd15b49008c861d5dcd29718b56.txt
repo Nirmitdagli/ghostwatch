@@ -1,0 +1,69 @@
+About the Role
+
+We are seeking a relentlessly curious sourcer to identify and engage exceptional people who could have an outsized impact on OpenAI’s most important priorities. This person will partner closely with leaders and High Value Talent (HVT) recruiters to understand emerging talent needs, map unfamiliar domains, and build relationships with people whose contributions distinguish them in their field.
+
+The work spans across individual contributors, founders, technical experts, and leaders. Some searches will begin with a defined need; others will begin with an exceptional person and a hypothesis about what they could help OpenAI build. This role requires strong research, independent judgment, and the ability to turn an ambiguous starting point into a clear search and engagement strategy.
+
+In this role, you will:
+
+ - Conduct rigorous research and talent mapping to identify exceptional people across priority domains, grounding recommendations in what they have built, contributed, or led.
+
+ - Develop a clear perspective on why a person’s capabilities matter to OpenAI, what evidence supports that view, and what remains to be understood.
+
+ - Partner with leaders and HVT recruiters to calibrate talent, refine search priorities, and explore potential roles and organizational fit.
+
+ - Build thoughtful engagement strategies using personalized outreach, trusted introductions, and sustained relationship development.
+
+ - Own initial engagement and qualification, with clear candidate-facing ownership and handoffs agreed with recruiting partners.
+
+ - Document potential HVT signals and supporting evidence, and partner with HVT DRIs on triage and next steps.
+
+ - Maintain clear records of candidate relationships, search findings, ownership, and next actions.
+
+ - Use AI tools to deepen research and improve execution, applying judgment to verify findings and protect sensitive information.
+
+Skills and experience needed:
+
+ - 10+ years of sourcing, recruiting, or talent research experience, with a track record of finding and engaging exceptional people for difficult or ambiguous hiring needs.
+
+ - Strong qualitative research skills and the ability to quickly understand a new domain, its important work, and the people responsible for it.
+
+ - Demonstrated ability to assess a person’s contributions and potential relevance beyond their title, employer, or public profile.
+
+ - Experience sourcing scarce technical talent, founders, senior individual contributors, or leaders.
+
+ - Evidence of turning research into productive candidate conversations and hiring outcomes.
+
+ - Ability to build credibility with candidates and senior stakeholders through preparation, thoughtful questions, and clear communication.
+
+ - Comfort operating before a role, team, or search strategy is fully defined, while establishing clear ownership and next steps.
+
+ - Strong judgment, discretion, curiosity, and follow-through.
+
+Helpful, but not required:
+
+ - Experience in executive search, technical sourcing, founder recruiting, or talent intelligence.
+
+ - Experience building relationships with exceptional people over extended periods.
+
+ - Practical experience using AI tools in research and sourcing workflows.
+
+
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. 
+
+We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. 
+
+For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.
+
+Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.
+
+To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.
+
+We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.
+
+OpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf
+
+At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.
