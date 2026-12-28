@@ -1,0 +1,101 @@
+ABOUT THE TEAM
+
+The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on.
+
+
+
+
+ABOUT THE ROLE
+
+We are looking for a Senior Backend Engineer who treats an API as a product. You will design and build customer-facing interfaces, keep them consistent and backward compatible as the platform grows, and run the services behind them under high traffic.
+
+You will also help evolve the control plane architecture for the next stage of growth: stronger isolation between tenants, a smaller blast radius for failures, and reliable execution of long-running operations.
+
+You will own problems end to end: understand the need, write the design, ship the change and operate it in production.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Design, build and evolve public API features end to end: the contract, the implementation, authorization, documentation, versioning and deprecation, and the matching Terraform and CLI support.
+
+ - Build the standards and tooling that keep the API consistent across many contributing teams: spec-driven validation, compatibility checks and code generation.
+
+ - Scale and harden multi-tenant, multi-region services: rate limiting, caching, fair use between tenants and protection of shared dependencies.
+
+ - Contribute to the architecture of the control plane: tenant isolation, failure containment and reliable execution of long-running, multi-step operations.
+
+ - Run what you build: define service-level objectives, instrument your services, and take part in the on-call rotation and incident investigations.
+
+ - Use feedback from customers, partners and internal teams to decide what to build next, and write the RFCs that align several teams before a large change lands.
+
+
+WHAT YOU BRING
+
+ - 6+ years of backend engineering, including the design and operation of large distributed systems under high traffic, with a solid grasp of consistency, availability and failure modes.
+
+ - Strong TypeScript and Node.js skills, or the same depth in another backend language and the readiness to work in TypeScript.
+
+ - Experience building large public APIs and running them as highly available, fault-tolerant services, including OpenAPI-driven contracts, versioning and backward compatibility.
+
+ - Experience operating production services: the databases, caches and queues behind them, and the tracing, metrics and service-level objectives needed to run them.
+
+ - A data-driven approach. You define what success looks like, measure the impact of your work with operational and product metrics, and use the results to decide what to do next.
+
+ - Clear written communication. Most of our coordination happens in design documents, RFCs and code review.
+
+ - You use AI coding tools such as Claude Code or Cursor well and honestly.
+
+
+NICE TO HAVE
+
+ - Go or Rust, and experience building developer tooling: Terraform providers, CLIs, SDKs, or integrations for AI agents such as MCP servers. Open-source work is a plus.
+
+ - Experience at a SaaS company similar to ours: a managed database, a data platform, a developer platform or a cloud infrastructure provider.
+
+ - Experience making long-running, multi-step operations reliable: retries, idempotency, and reconciliation of desired and actual state.
+
+ - Experience isolating tenants in a large multi-tenant system, so that a failure or a noisy tenant affects only a small part of it.
+
+ - Experience with AWS, Kubernetes or ClickHouse.
+
+ - Basic frontend experience (React).
+
+
+WHY THIS ROLE
+
+ - The API is how customers, partners and AI agents automate ClickHouse Cloud. Your work reaches every one of them.
+
+ - You will shape the standards that every product team in ClickHouse Cloud follows when it exposes a feature.
+
+ - You will work on architecture-level problems while the platform grows fast, in a small team with high ownership. Part of your work is open source.
+
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.
